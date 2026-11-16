@@ -144,7 +144,8 @@ export const presentations = [
 export const experience = [
   {
     title: 'GPU-Accelerated Static Timing Analysis',
-    organization: 'ChipAgents · UCSB CS Capstone',
+    organization: 'ChipAgents',
+    affiliation: 'UCSB CS Capstone',
     period: 'Sept. 2026 – Present',
     description: 'Developing a CUDA-based timing-analysis pipeline, with GPU kernels for timing propagation, slack computation, and critical-path recovery, validated against OpenSTA reference results.',
   },
