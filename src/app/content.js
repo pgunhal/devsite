@@ -60,24 +60,28 @@ export const research = [
 export const publications = [
   {
     title: 'Understanding Role Switching in Human–AI Collaboration through Multimodal Behavioral Signals',
+    url: 'https://arxiv.org/abs/2509.20666',
     authors: 'Nargund, A. A., Caetano, A., Yang, K. S., Liu, R. Y., Gunhal, P., Tezaur, P., Shrestha, K., Pan, Q., Höllerer, T., & Sra, M.',
     venue: 'ACM IUI 2027',
     year: '2026',
   },
   {
     title: 'Tracing the Computer System Supply Chain',
+    url: 'https://hotethics.github.io/papers/2026-papers/tracing-the-computer-system-supply-chain.pdf',
     authors: 'Pranjali Jain, Pranav Gunhal, Jonathan Balkind, Timothy Sherwood',
     venue: 'HotEthics',
     year: '2026',
   },
   {
     title: 'Suffix-Aware AI-Driven Pronunciation Evaluation for Kannada Language Learning in Diaspora Student Education',
+    url: 'https://doi.org/10.1051/itmconf/20257901011',
     authors: 'Pranav Gunhal',
     venue: 'ITM Web of Conferences, Vol. 79, 01011',
     year: '2025',
   },
   {
     title: 'Stance Detection of Political Tweets with Transformer Architectures',
+    url: 'https://doi.org/10.1109/ICTC55196.2022.9952951',
     authors: 'Pranav Gunhal, Aditya Bashyam, Kelly Zhang, Alexandra Koster, Julianne Huang, Neha Haresh, Rudransh Singh, Michael Lutz',
     venue: '13th International Conference on Information and Communication Technology Convergence (ICTC), pp. 658–663, IEEE',
     year: '2022',
@@ -129,6 +133,7 @@ export const presentations = [
   },
   {
     title: 'Suffix-Aware AI-Driven Pronunciation Evaluation for Kannada Language Learning in Diaspora Student Education',
+    url: 'https://doi.org/10.1051/itmconf/20257901011',
     authors: 'Pranav Gunhal',
     venue: 'Oral presentation · KEIS · Seshadripuram College',
     year: '2025',

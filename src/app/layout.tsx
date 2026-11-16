@@ -5,7 +5,7 @@ export const metadata = {
   metadataBase: new URL('https://pgunhal.github.io'),
   alternates: { canonical: '/' },
   title: 'Pranav Gunhal | Human–AI Interaction Research',
-  description: 'Pranav Gunhal is a computer science undergraduate researcher at UC Santa Barbara studying human–AI interaction, intelligent user interfaces, and social computing.',
+  description: 'Pranav Gunhal studies computer science and education at UC Santa Barbara studying human–AI interaction, intelligent user interfaces, and social computing.',
   icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/favicon.ico` },
 };
 
