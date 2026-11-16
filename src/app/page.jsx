@@ -5,10 +5,8 @@ const asset = (path) => `${basePath}${path}`;
 const navigation = [
   ['updates', 'Updates'],
   ['publications', 'Publications'],
-  ['teaching', 'Teaching'],
   ['education', 'Education'],
   ['experience', 'Experience'],
-  ['service', 'Service'],
 ];
 
 function Authors({ names }) {
@@ -42,18 +40,18 @@ export default function HomePage() {
 
         <div className="about">
           <p>I study computer science and education at UC Santa Barbara. I am interested in the intersection of <strong>human-AI interaction, intelligent user interfaces, and social computing.</strong></p>
-          <p>I study how intelligent systems model human behavior and help people understand, evaluate, and control algorithmic decisions in learning environments.</p>
+          <p>My research explores how intelligent systems model human behavior and help people understand, evaluate, and control algorithmic decisions in learning environments.</p>
         </div>
 
         <section id="updates">
           <h2>Updates</h2>
           <ul className="updates">
-            <li><span className="update-date">2026:</span> Our paper, <a href={publications[0].url}>“Understanding Role Switching in Human–AI Collaboration through Multimodal Behavioral Signals,”</a> is part of ACM IUI 2027.</li>
-            <li><span className="update-date">2026:</span> Presented work on LLM attribution faithfulness and Unreel at the RIT Research Symposium.</li>
+            <li><span className="update-date">2026:</span> Our paper, <a href={publications[0].url}>“Understanding Role Switching in Human–AI Collaboration through Multimodal Behavioral Signals,”</a> was accepted to ACM IUI 2027.</li>
+            <li><span className="update-date">July 2026:</span> Gave a talk on “Benchmarking Attribution Faithfulness in LLMs for PII Detection” and presented the poster “Unreel – A Progressive Intervention System for Instagram Reels Scrolling” at the RIT Research Symposium.</li>
             <li><span className="update-date">June 2026:</span> Joined Rochester Institute of Technology as an REU researcher with Prof. Zhe Yu, studying the faithfulness of language model explanations.</li>
             <li><span className="update-date">March 2026:</span> Annika Damstedt and I presented “ML-Driven Course Articulation for California Community Colleges” at CCSC Southwest and received <strong>3rd Place, Best Poster Award.</strong></li>
-            <li><span className="update-date">2026:</span> Our paper, <a href={publications[1].url}>“Tracing the Computer System Supply Chain,”</a> appeared at HotEthics.</li>
-            <li><span className="update-date">2025:</span> Received <strong>Best Paper Presentation</strong> at KEIS for my work on AI-driven Kannada pronunciation feedback.</li>
+            <li><span className="update-date">March 2026:</span> Our paper, <a href={publications[1].url}>“Tracing the Computer System Supply Chain,”</a> appeared at HotEthics.</li>
+            <li><span className="update-date">August 2025:</span> Received <strong>Best Paper Presentation</strong> at KEIS for my work on AI-driven Kannada pronunciation feedback.</li>
           </ul>
         </section>
 
@@ -68,12 +66,6 @@ export default function HomePage() {
           </ul>
         </section>
 
-        <section id="teaching">
-          <h2>Teaching & educational tools</h2>
-          <h3>Bay Area Kannada Kali</h3>
-          <p>Built a Kannada learning platform for 400+ students, supporting guided reading, comprehension practice, pronunciation feedback, and teacher gradebook analytics. <span className="muted">2024–2026.</span></p>
-        </section>
-
         <section id="education">
           <h2>Education</h2>
           <p><strong>University of California, Santa Barbara</strong><br />B.S. in Computer Science, Minor in Education Studies<br /><span className="muted">2024 – June 2027 (expected)</span></p>
@@ -83,14 +75,6 @@ export default function HomePage() {
           <h2>Experience</h2>
           <ul className="plain-list">
             {experience.map(item => <li key={item.title}><strong>{item.organization}</strong><br />{item.title} <span className="muted">· {item.period}</span></li>)}
-          </ul>
-        </section>
-
-        <section id="service">
-          <h2>Service</h2>
-          <ul>
-            <li><strong>President, SBHacks.</strong> Organizing UCSB’s 24-hour hackathon for 400+ participants. <span className="muted">2024–present.</span></li>
-            <li><strong>Secretary–General & Chair, Model United Nations.</strong> UCSB and Future We Want MUN. <span className="muted">2023–present.</span></li>
           </ul>
         </section>
 
