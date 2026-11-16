@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pranav Gunhal — Research website
 
-## Getting Started
+Academic personal website built with Next.js. Content is adapted from the supplied November 2026 CV.
 
-First, run the development server:
+## Development
 
-```bash
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Editing content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/content.js`: research, publications, manuscripts, presentations, and technical experience.
+- `src/app/page.jsx`: bio, education, educational tools, leadership, and profile links.
+- `src/app/globals.css`: responsive layout and typography.
+- `docs/cv.tex`: current CV source, compiled with `tectonic docs/cv.tex --outdir public` to update `public/cv.pdf`.
 
-## Learn More
+Keep manuscript submission and review statuses separate from published papers. Update dates and the footer as the content changes.
 
-To learn more about Next.js, take a look at the following resources:
+## Static hosting / GitHub Pages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```sh
+npm run build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The generated `out/` directory can be hosted on GitHub Pages or any static host. For a project site such as `pgunhal.github.io/devsite/`, set the repository path at build time:
 
-## Deploy on Vercel
+```sh
+NEXT_PUBLIC_BASE_PATH=/devsite npm run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+For a user site (`pgunhal.github.io`) or custom domain, leave `NEXT_PUBLIC_BASE_PATH` unset. Deploy the contents of `out/` using the host's static publishing workflow. The website requires no server at runtime.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The live website is https://pgunhal.github.io/. Source lives in `pgunhal/devsite`; its static export is published to the root of `pgunhal/pgunhal.github.io` on `main`.

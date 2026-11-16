@@ -10,3 +10,6 @@ dist/
 # Ignore other OS-generated or editor files
 .DS_Store
 .vscode/
+
+# Static site export
+out/

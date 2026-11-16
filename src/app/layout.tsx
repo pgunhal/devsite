@@ -2,16 +2,17 @@ import './globals.css';
 import { ReactNode } from 'react';
 
 export const metadata = {
-  title: 'Pranav Gunhal | Developer Portfolio',
-  description: 'AI Developer & NLP Researcher Portfolio',
+  metadataBase: new URL('https://pgunhal.github.io'),
+  alternates: { canonical: '/' },
+  title: 'Pranav Gunhal | Human–AI Interaction Research',
+  description: 'Pranav Gunhal is a computer science undergraduate researcher at UC Santa Barbara studying human–AI interaction, intelligent user interfaces, and social computing.',
+  icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/favicon.ico` },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
-      <body style={{ margin: 0, padding: 0, background: '#0a0a0a' }}>
-        <main>{children}</main>
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
