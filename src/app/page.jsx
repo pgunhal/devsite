@@ -46,12 +46,12 @@ export default function HomePage() {
         <section id="updates">
           <h2>Updates</h2>
           <ul className="updates">
-            <li><span className="update-date">2026:</span> Our paper, <a href={publications[0].url}>“Understanding Role Switching in Human–AI Collaboration through Multimodal Behavioral Signals,”</a> was accepted to ACM IUI 2027.</li>
-            <li><span className="update-date">July 2026:</span> Gave a talk on “Benchmarking Attribution Faithfulness in LLMs for PII Detection” and presented the poster “Unreel – A Progressive Intervention System for Instagram Reels Scrolling” at the RIT Research Symposium. <a href={asset('/images/reu_pres.jpeg')}>Photo</a></li>
+            <li><span className="update-date">November 2026:</span> Our paper, <a href={publications[0].url}>“Understanding Role Switching in Human–AI Collaboration through Multimodal Behavioral Signals,”</a> was accepted to ACM IUI 2027.</li>
+            <li><span className="update-date">July 2026:</span> Gave a talk on “Benchmarking Attribution Faithfulness in LLMs for PII Detection” and presented the poster <a href={asset('/images/reu_pres.jpeg')}>“Unreel – A Progressive Intervention System for Instagram Reels Scrolling”</a> at the RIT Research Symposium.</li>
             <li><span className="update-date">June 2026:</span> Joined Rochester Institute of Technology as an REU researcher with Prof. Zhe Yu, studying the faithfulness of language model explanations.</li>
-            <li><span className="update-date">March 2026:</span> Annika Damstedt and I presented “ML-Driven Course Articulation for California Community Colleges” at CCSC Southwest and received <strong>3rd Place, Best Poster Award.</strong> <a href={asset('/images/ccsc.JPG')}>Photo</a></li>
+            <li><span className="update-date">March 2026:</span> I presented <a href={asset('/images/ccsc.JPG')}>“ML-Driven Course Articulation for California Community Colleges”</a> at CCSC Southwest and received <strong>3rd Place, Best Poster Award.</strong></li>
             <li><span className="update-date">March 2026:</span> Our paper, <a href={publications[1].url}>“Tracing the Computer System Supply Chain,”</a> appeared at HotEthics.</li>
-            <li><span className="update-date">August 2025:</span> Received <strong>Best Paper Presentation</strong> at KEIS for my work on AI-driven Kannada pronunciation feedback. <a href={asset('/images/keis.JPG')}>Photo</a></li>
+            <li><span className="update-date">August 2025:</span> Received <a href={asset('/images/keis.JPG')}><strong>Best Paper Presentation</strong></a> at KEIS for my work on AI-driven Kannada pronunciation feedback.</li>
           </ul>
         </section>
 
