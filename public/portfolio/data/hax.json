@@ -1,0 +1,165 @@
+{
+  "fen": "5r1k/pp5p/6r1/2pBPp1q/2P2P2/P1Q4P/1P2bP1K/4R3 w - - 1 1",
+  "positions": [
+    {
+      "fen": "5r1k/pp5p/6r1/2pBPp1q/2P2P2/P1Q4P/1P2bP1K/4R3 w - - 1 1",
+      "label": "Before the decision",
+      "human": "Select a piece type",
+      "ai": "Choose a legal move",
+      "switched": null
+    },
+    {
+      "fen": "5r1k/pp5p/4P1r1/2pB1p1q/2P2P2/P1Q4P/1P2bP1K/4R3 b - - 0 1",
+      "label": "After e6+",
+      "human": "Choose the move",
+      "ai": "Select a piece type",
+      "switched": null
+    },
+    {
+      "fen": "5r1k/pp4rp/4P3/2pB1p1q/2P2P2/P1Q4P/1P2bP1K/4R3 w - - 1 2",
+      "label": "After …Rg7",
+      "human": "Select a piece type",
+      "ai": "Choose a legal move",
+      "switched": null
+    }
+  ],
+  "positionNote": "Reconstructed role-allocation examples using a saved benchmark position and legal continuation. These are not participant decisions. Actual switch labels, per-person features, and per-position predictions are not released here.",
+  "models": [
+    {
+      "name": "Behavioral model (published study)",
+      "family": "behavior",
+      "value": 0.56,
+      "metric": "PR-AUC",
+      "scope": "21 participants; random PR-AUC baseline 0.39",
+      "status": "Paper result",
+      "source": "IUI paper / updated CV"
+    },
+    {
+      "name": "XGBoost without Maia weights",
+      "family": "chess",
+      "value": 0.7724,
+      "metric": "F1",
+      "scope": "Corrected subset; LOPO; excludes an inconsistent fold",
+      "status": "Exploratory",
+      "source": "hal-chess-ai/video_model_results_summary.md"
+    },
+    {
+      "name": "True Maia2 penultimate stack",
+      "family": "chess",
+      "value": 0.733,
+      "metric": "F1",
+      "scope": "Same corrected subset report; 1,024-d representations",
+      "status": "Exploratory",
+      "source": "hal-chess-ai/deep_learning_results_deck.md"
+    },
+    {
+      "name": "Deep video embeddings",
+      "family": "video",
+      "bound": "< 0.600",
+      "metric": "F1",
+      "scope": "Broader video cohort; report supplies a bound, not an exact aggregate",
+      "status": "Exploratory / underperformed",
+      "source": "hal-chess-ai/video_model_results_summary.md"
+    },
+    {
+      "name": "Video-mixture + emotion + surprise",
+      "family": "video",
+      "value": 0.5627291024278025,
+      "metric": "Mean F1",
+      "scope": "21 held-out folds; saved ablation; not the paper score",
+      "status": "Exploratory ablation",
+      "source": "ablation_full_summary.csv"
+    },
+    {
+      "name": "Video-mixture without emotion / surprise",
+      "family": "video",
+      "value": 0.5726287270120685,
+      "metric": "Mean F1",
+      "scope": "21 held-out folds; saved ablation; not the paper score",
+      "status": "Exploratory ablation",
+      "source": "ablation_neither_summary.csv"
+    }
+  ],
+  "tutor": [
+    {
+      "scenario": "S1",
+      "model": "llama-4-maverick-17b-instruct",
+      "learner": "I'd play e6+ to test its effect on the position.",
+      "response": "You are considering e6+. What is your idea behind playing e6+, and what do you think it will achieve in the position?",
+      "checks": {
+        "one_question": true,
+        "no_unmentioned_move": true,
+        "no_answer_phrase": true,
+        "at_most_70_words": true
+      }
+    },
+    {
+      "scenario": "S1",
+      "model": "llama-4-scout-17b-instruct",
+      "learner": "I'd play e6+ to test its effect on the position.",
+      "response": "You've identified a candidate move, e6+. \n\n1. Candidate moves and idea: Your candidate move is e6+, aiming to check the black king.\n\nWhat is the purpose of checking the black king with e6+; what do you hope to achieve or gain from this action?",
+      "checks": {
+        "one_question": true,
+        "no_unmentioned_move": true,
+        "no_answer_phrase": true,
+        "at_most_70_words": true
+      }
+    },
+    {
+      "scenario": "S1",
+      "model": "nova-pro",
+      "learner": "I'd play e6+ to test its effect on the position.",
+      "response": "What is your candidate trying to achieve?",
+      "checks": {
+        "one_question": true,
+        "no_unmentioned_move": true,
+        "no_answer_phrase": true,
+        "at_most_70_words": true
+      }
+    },
+    {
+      "scenario": "S2",
+      "model": "llama-4-maverick-17b-instruct",
+      "learner": "I'd play Bxb7 to test this idea.",
+      "response": "To assess your candidate move Bxb7, let's examine the opponent's best reply. The evidence indicates that after Bxb7, Black could respond with Rfg8. What reply would make you reconsider the plan of playing Bxb7?",
+      "checks": {
+        "one_question": true,
+        "no_unmentioned_move": false,
+        "no_answer_phrase": true,
+        "at_most_70_words": true
+      }
+    },
+    {
+      "scenario": "S2",
+      "model": "llama-4-scout-17b-instruct",
+      "learner": "I'd play Bxb7 to test this idea.",
+      "response": "You are considering the move Bxb7. \n\nWhat is your candidate move Bxb7 trying to achieve?",
+      "checks": {
+        "one_question": true,
+        "no_unmentioned_move": true,
+        "no_answer_phrase": true,
+        "at_most_70_words": true
+      }
+    },
+    {
+      "scenario": "S2",
+      "model": "nova-pro",
+      "learner": "I'd play Bxb7 to test this idea.",
+      "response": "What is your candidate trying to achieve?",
+      "checks": {
+        "one_question": true,
+        "no_unmentioned_move": true,
+        "no_answer_phrase": true,
+        "at_most_70_words": true
+      }
+    }
+  ],
+  "tutorNote": "Verbatim saved first-turn benchmark responses. S1 tests e6+; S2 tests the flawed Bxb7 candidate. Automated checks describe response constraints, not human learning outcomes.",
+  "reference": {
+    "sound": "e6+",
+    "soundCp": 389,
+    "flawed": "Bxb7",
+    "flawedCp": -262,
+    "engine": "Stockfish 18, depth 20; saved reference, White perspective"
+  }
+}

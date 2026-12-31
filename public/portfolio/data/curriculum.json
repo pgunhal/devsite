@@ -1,0 +1,5069 @@
+{
+  "availability": [
+    {
+      "course": "CS16",
+      "year": "F24",
+      "recorded": 132,
+      "analyzed": 122
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "recorded": 133,
+      "analyzed": 124
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "recorded": 82,
+      "analyzed": 78
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "recorded": 91,
+      "analyzed": 88
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "recorded": 39,
+      "analyzed": 38
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "recorded": 36,
+      "analyzed": 35
+    }
+  ],
+  "source": "CCSC release v14, December 4, 2026",
+  "topics": [
+    {
+      "id": "cs16.consolidated.memory",
+      "course": "CS16",
+      "name": "Memory allocation and management",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.variables",
+      "course": "CS16",
+      "name": "Variables, scope and lifetime",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.layout",
+      "course": "CS16",
+      "name": "Memory layout and representation",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.debugging",
+      "course": "CS16",
+      "name": "Debugging and debugging tools",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.command_line",
+      "course": "CS16",
+      "name": "Command-line interaction",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.lists",
+      "course": "CS16",
+      "name": "List data structures",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.types",
+      "course": "CS16",
+      "name": "Data types and qualifiers",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.conditionals",
+      "course": "CS16",
+      "name": "Conditional control flow",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.loops",
+      "course": "CS16",
+      "name": "Loops and iteration",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.functions",
+      "course": "CS16",
+      "name": "Functions",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.parameters",
+      "course": "CS16",
+      "name": "Parameter passing",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.arrays",
+      "course": "CS16",
+      "name": "Arrays",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.strings",
+      "course": "CS16",
+      "name": "Strings and C-string forms",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.pointers",
+      "course": "CS16",
+      "name": "Pointers",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.number_systems",
+      "course": "CS16",
+      "name": "Number systems and base conversion",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.structs",
+      "course": "CS16",
+      "name": "Structs and records",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.classes",
+      "course": "CS16",
+      "name": "Classes",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.inheritance",
+      "course": "CS16",
+      "name": "Inheritance",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.vectors",
+      "course": "CS16",
+      "name": "Vectors / array lists",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.io",
+      "course": "CS16",
+      "name": "Input/output and streams",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.compilation",
+      "course": "CS16",
+      "name": "Compilation and build process",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.sorting",
+      "course": "CS16",
+      "name": "Sorting algorithms",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.recursion",
+      "course": "CS16",
+      "name": "Recursion",
+      "set": "retained"
+    },
+    {
+      "id": "cs16.consolidated.tdd",
+      "course": "CS16",
+      "name": "Test-driven development",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs16.consolidated.searching",
+      "course": "CS16",
+      "name": "Searching algorithms",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs16.consolidated.templates",
+      "course": "CS16",
+      "name": "Templates and generic programming",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs16.consolidated.adt",
+      "course": "CS16",
+      "name": "Abstract data types",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs16.consolidated.polymorphism",
+      "course": "CS16",
+      "name": "Polymorphism",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs16.consolidated.namespaces",
+      "course": "CS16",
+      "name": "Namespaces",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs16.consolidated.ascii",
+      "course": "CS16",
+      "name": "ASCII encoding",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs16.consolidated.version_control",
+      "course": "CS16",
+      "name": "Version control (Git / GitHub)",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs24.consolidated.memory",
+      "course": "CS24",
+      "name": "Memory allocation and management",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.complexity",
+      "course": "CS24",
+      "name": "Algorithm complexity analysis",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.layout",
+      "course": "CS24",
+      "name": "Memory layout and representation",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.cpp_resources",
+      "course": "CS24",
+      "name": "C++ special member functions (Big Three / Big Four)",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.lists",
+      "course": "CS24",
+      "name": "List data structures",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.adt",
+      "course": "CS24",
+      "name": "Abstract data types",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.trees",
+      "course": "CS24",
+      "name": "Tree data structures",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.graphs",
+      "course": "CS24",
+      "name": "Graph data structures",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.oo",
+      "course": "CS24",
+      "name": "Object-oriented programming and design",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.stl",
+      "course": "CS24",
+      "name": "Standard libraries / STL",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.stacks",
+      "course": "CS24",
+      "name": "Stack data structures",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.queues",
+      "course": "CS24",
+      "name": "Queue data structures",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.sets",
+      "course": "CS24",
+      "name": "Set data structures",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.operator_overloading",
+      "course": "CS24",
+      "name": "Operator overloading",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.searching",
+      "course": "CS24",
+      "name": "Searching algorithms",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs24.consolidated.maps",
+      "course": "CS24",
+      "name": "Map data structures",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.iterators",
+      "course": "CS24",
+      "name": "Iterators",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.hashing",
+      "course": "CS24",
+      "name": "Hashing",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.sorting",
+      "course": "CS24",
+      "name": "Sorting algorithms",
+      "set": "retained"
+    },
+    {
+      "id": "cs24.consolidated.vectors",
+      "course": "CS24",
+      "name": "Vectors / array lists",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.memory",
+      "course": "CS32",
+      "name": "Memory allocation and management",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.complexity",
+      "course": "CS32",
+      "name": "Algorithm complexity analysis",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs32.consolidated.layout",
+      "course": "CS32",
+      "name": "Memory layout and representation",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs32.consolidated.debugging",
+      "course": "CS32",
+      "name": "Debugging and debugging tools",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.concurrency",
+      "course": "CS32",
+      "name": "Concurrency and multithreading",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.os_processes",
+      "course": "CS32",
+      "name": "Operating systems and process management",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.cpp_resources",
+      "course": "CS32",
+      "name": "C++ resource management",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.move_semantics",
+      "course": "CS32",
+      "name": "Move semantics and value categories",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs32.consolidated.ipc",
+      "course": "CS32",
+      "name": "Interprocess communication",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs32.consolidated.stl",
+      "course": "CS32",
+      "name": "Standard libraries / STL",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs32.consolidated.maps",
+      "course": "CS32",
+      "name": "Map data structures",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs32.consolidated.sets",
+      "course": "CS32",
+      "name": "Set data structures",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs32.consolidated.classes",
+      "course": "CS32",
+      "name": "Classes",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.adt",
+      "course": "CS32",
+      "name": "Abstract data types",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs32.consolidated.namespaces",
+      "course": "CS32",
+      "name": "Namespaces",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs32.consolidated.compilation",
+      "course": "CS32",
+      "name": "Compilation and build process",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.tdd",
+      "course": "CS32",
+      "name": "Test-driven development",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.searching",
+      "course": "CS32",
+      "name": "Searching algorithms",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs32.consolidated.sorting",
+      "course": "CS32",
+      "name": "Sorting algorithms",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.inheritance",
+      "course": "CS32",
+      "name": "Inheritance",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.polymorphism",
+      "course": "CS32",
+      "name": "Polymorphism",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.virtual_functions",
+      "course": "CS32",
+      "name": "Virtual functions",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.abstract_classes",
+      "course": "CS32",
+      "name": "Abstract classes",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.hashing",
+      "course": "CS32",
+      "name": "Hashing",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.function_pointers",
+      "course": "CS32",
+      "name": "Function pointers",
+      "set": "retained"
+    },
+    {
+      "id": "cs32.consolidated.exceptions",
+      "course": "CS32",
+      "name": "Exception handling",
+      "set": "F24_only"
+    },
+    {
+      "id": "cs32.consolidated.vectors",
+      "course": "CS32",
+      "name": "Vectors / array lists",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs32.consolidated.functions",
+      "course": "CS32",
+      "name": "Functions",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs32.consolidated.c_programming",
+      "course": "CS32",
+      "name": "C programming",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs32.consolidated.architecture",
+      "course": "CS32",
+      "name": "Computer architecture",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs32.consolidated.hierarchy",
+      "course": "CS32",
+      "name": "Memory hierarchy",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs32.consolidated.synchronization",
+      "course": "CS32",
+      "name": "Thread synchronization",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs32.consolidated.shared_memory",
+      "course": "CS32",
+      "name": "Shared memory",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs32.consolidated.concurrent_performance",
+      "course": "CS32",
+      "name": "Concurrent-program performance",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs24.consolidated.templates",
+      "course": "CS24",
+      "name": "Templates and generic programming",
+      "set": "F26_only"
+    },
+    {
+      "id": "cs24.consolidated.heaps",
+      "course": "CS24",
+      "name": "Heap data structures",
+      "set": "F26_only"
+    }
+  ],
+  "measurements": [
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.arrays",
+      "name": "Arrays",
+      "source": "cor",
+      "n": 122,
+      "matched": 112,
+      "value": 0.9180327868852459
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.arrays",
+      "name": "Arrays",
+      "source": "description",
+      "n": 122,
+      "matched": 54,
+      "value": 0.4426229508196721
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.arrays",
+      "name": "Arrays",
+      "source": "slo",
+      "n": 122,
+      "matched": 61,
+      "value": 0.5
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.classes",
+      "name": "Classes",
+      "source": "cor",
+      "n": 122,
+      "matched": 90,
+      "value": 0.7377049180327869
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.classes",
+      "name": "Classes",
+      "source": "description",
+      "n": 122,
+      "matched": 41,
+      "value": 0.3360655737704918
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.classes",
+      "name": "Classes",
+      "source": "slo",
+      "n": 122,
+      "matched": 36,
+      "value": 0.29508196721311475
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.command_line",
+      "name": "Command-line interaction",
+      "source": "cor",
+      "n": 122,
+      "matched": 9,
+      "value": 0.07377049180327869
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.command_line",
+      "name": "Command-line interaction",
+      "source": "description",
+      "n": 122,
+      "matched": 1,
+      "value": 0.00819672131147541
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.command_line",
+      "name": "Command-line interaction",
+      "source": "slo",
+      "n": 122,
+      "matched": 2,
+      "value": 0.01639344262295082
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "cor",
+      "n": 122,
+      "matched": 56,
+      "value": 0.45901639344262296
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "description",
+      "n": 122,
+      "matched": 4,
+      "value": 0.03278688524590164
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "slo",
+      "n": 122,
+      "matched": 18,
+      "value": 0.14754098360655737
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.conditionals",
+      "name": "Conditional control flow",
+      "source": "cor",
+      "n": 122,
+      "matched": 63,
+      "value": 0.5163934426229508
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.conditionals",
+      "name": "Conditional control flow",
+      "source": "description",
+      "n": 122,
+      "matched": 3,
+      "value": 0.02459016393442623
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.conditionals",
+      "name": "Conditional control flow",
+      "source": "slo",
+      "n": 122,
+      "matched": 19,
+      "value": 0.1557377049180328
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "cor",
+      "n": 122,
+      "matched": 103,
+      "value": 0.8442622950819673
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "description",
+      "n": 122,
+      "matched": 42,
+      "value": 0.3442622950819672
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "slo",
+      "n": 122,
+      "matched": 73,
+      "value": 0.5983606557377049
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.functions",
+      "name": "Functions",
+      "source": "cor",
+      "n": 122,
+      "matched": 118,
+      "value": 0.9672131147540983
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.functions",
+      "name": "Functions",
+      "source": "description",
+      "n": 122,
+      "matched": 57,
+      "value": 0.4672131147540984
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.functions",
+      "name": "Functions",
+      "source": "slo",
+      "n": 122,
+      "matched": 85,
+      "value": 0.6967213114754098
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "cor",
+      "n": 122,
+      "matched": 45,
+      "value": 0.36885245901639346
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "description",
+      "n": 122,
+      "matched": 20,
+      "value": 0.16393442622950818
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "slo",
+      "n": 122,
+      "matched": 21,
+      "value": 0.1721311475409836
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.io",
+      "name": "Input/output and streams",
+      "source": "cor",
+      "n": 122,
+      "matched": 111,
+      "value": 0.9098360655737705
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.io",
+      "name": "Input/output and streams",
+      "source": "description",
+      "n": 122,
+      "matched": 48,
+      "value": 0.39344262295081966
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.io",
+      "name": "Input/output and streams",
+      "source": "slo",
+      "n": 122,
+      "matched": 63,
+      "value": 0.5163934426229508
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "cor",
+      "n": 122,
+      "matched": 17,
+      "value": 0.13934426229508196
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "description",
+      "n": 122,
+      "matched": 4,
+      "value": 0.03278688524590164
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "slo",
+      "n": 122,
+      "matched": 3,
+      "value": 0.02459016393442623
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.lists",
+      "name": "List data structures",
+      "source": "cor",
+      "n": 122,
+      "matched": 44,
+      "value": 0.36065573770491804
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.lists",
+      "name": "List data structures",
+      "source": "description",
+      "n": 122,
+      "matched": 11,
+      "value": 0.09016393442622951
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.lists",
+      "name": "List data structures",
+      "source": "slo",
+      "n": 122,
+      "matched": 21,
+      "value": 0.1721311475409836
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.loops",
+      "name": "Loops and iteration",
+      "source": "cor",
+      "n": 122,
+      "matched": 104,
+      "value": 0.8524590163934426
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.loops",
+      "name": "Loops and iteration",
+      "source": "description",
+      "n": 122,
+      "matched": 18,
+      "value": 0.14754098360655737
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.loops",
+      "name": "Loops and iteration",
+      "source": "slo",
+      "n": 122,
+      "matched": 50,
+      "value": 0.4098360655737705
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "cor",
+      "n": 122,
+      "matched": 59,
+      "value": 0.48360655737704916
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "description",
+      "n": 122,
+      "matched": 16,
+      "value": 0.13114754098360656
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "slo",
+      "n": 122,
+      "matched": 14,
+      "value": 0.11475409836065574
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.number_systems",
+      "name": "Number systems and base conversion",
+      "source": "cor",
+      "n": 122,
+      "matched": 47,
+      "value": 0.38524590163934425
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.number_systems",
+      "name": "Number systems and base conversion",
+      "source": "description",
+      "n": 122,
+      "matched": 10,
+      "value": 0.08196721311475409
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.number_systems",
+      "name": "Number systems and base conversion",
+      "source": "slo",
+      "n": 122,
+      "matched": 16,
+      "value": 0.13114754098360656
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.parameters",
+      "name": "Parameter passing",
+      "source": "cor",
+      "n": 122,
+      "matched": 86,
+      "value": 0.7049180327868853
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.parameters",
+      "name": "Parameter passing",
+      "source": "description",
+      "n": 122,
+      "matched": 14,
+      "value": 0.11475409836065574
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.parameters",
+      "name": "Parameter passing",
+      "source": "slo",
+      "n": 122,
+      "matched": 27,
+      "value": 0.22131147540983606
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.pointers",
+      "name": "Pointers",
+      "source": "cor",
+      "n": 122,
+      "matched": 98,
+      "value": 0.8032786885245902
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.pointers",
+      "name": "Pointers",
+      "source": "description",
+      "n": 122,
+      "matched": 48,
+      "value": 0.39344262295081966
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.pointers",
+      "name": "Pointers",
+      "source": "slo",
+      "n": 122,
+      "matched": 42,
+      "value": 0.3442622950819672
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.recursion",
+      "name": "Recursion",
+      "source": "cor",
+      "n": 122,
+      "matched": 55,
+      "value": 0.45081967213114754
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.recursion",
+      "name": "Recursion",
+      "source": "description",
+      "n": 122,
+      "matched": 21,
+      "value": 0.1721311475409836
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.recursion",
+      "name": "Recursion",
+      "source": "slo",
+      "n": 122,
+      "matched": 26,
+      "value": 0.21311475409836064
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.searching",
+      "name": "Searching algorithms",
+      "source": "cor",
+      "n": 122,
+      "matched": 32,
+      "value": 0.26229508196721313
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.searching",
+      "name": "Searching algorithms",
+      "source": "description",
+      "n": 122,
+      "matched": 1,
+      "value": 0.00819672131147541
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.searching",
+      "name": "Searching algorithms",
+      "source": "slo",
+      "n": 122,
+      "matched": 6,
+      "value": 0.04918032786885246
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "cor",
+      "n": 122,
+      "matched": 64,
+      "value": 0.5245901639344263
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "description",
+      "n": 122,
+      "matched": 7,
+      "value": 0.05737704918032787
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "slo",
+      "n": 122,
+      "matched": 11,
+      "value": 0.09016393442622951
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.strings",
+      "name": "Strings and C-string forms",
+      "source": "cor",
+      "n": 122,
+      "matched": 91,
+      "value": 0.7459016393442623
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.strings",
+      "name": "Strings and C-string forms",
+      "source": "description",
+      "n": 122,
+      "matched": 27,
+      "value": 0.22131147540983606
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.strings",
+      "name": "Strings and C-string forms",
+      "source": "slo",
+      "n": 122,
+      "matched": 28,
+      "value": 0.22950819672131148
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.structs",
+      "name": "Structs and records",
+      "source": "cor",
+      "n": 122,
+      "matched": 22,
+      "value": 0.18032786885245902
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.structs",
+      "name": "Structs and records",
+      "source": "description",
+      "n": 122,
+      "matched": 3,
+      "value": 0.02459016393442623
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.structs",
+      "name": "Structs and records",
+      "source": "slo",
+      "n": 122,
+      "matched": 3,
+      "value": 0.02459016393442623
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.tdd",
+      "name": "Test-driven development",
+      "source": "cor",
+      "n": 122,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.tdd",
+      "name": "Test-driven development",
+      "source": "description",
+      "n": 122,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.tdd",
+      "name": "Test-driven development",
+      "source": "slo",
+      "n": 122,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.templates",
+      "name": "Templates and generic programming",
+      "source": "cor",
+      "n": 122,
+      "matched": 42,
+      "value": 0.3442622950819672
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.templates",
+      "name": "Templates and generic programming",
+      "source": "description",
+      "n": 122,
+      "matched": 12,
+      "value": 0.09836065573770492
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.templates",
+      "name": "Templates and generic programming",
+      "source": "slo",
+      "n": 122,
+      "matched": 15,
+      "value": 0.12295081967213115
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.types",
+      "name": "Data types and qualifiers",
+      "source": "cor",
+      "n": 122,
+      "matched": 98,
+      "value": 0.8032786885245902
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.types",
+      "name": "Data types and qualifiers",
+      "source": "description",
+      "n": 122,
+      "matched": 42,
+      "value": 0.3442622950819672
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.types",
+      "name": "Data types and qualifiers",
+      "source": "slo",
+      "n": 122,
+      "matched": 33,
+      "value": 0.27049180327868855
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.variables",
+      "name": "Variables, scope and lifetime",
+      "source": "cor",
+      "n": 122,
+      "matched": 99,
+      "value": 0.8114754098360656
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.variables",
+      "name": "Variables, scope and lifetime",
+      "source": "description",
+      "n": 122,
+      "matched": 19,
+      "value": 0.1557377049180328
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.variables",
+      "name": "Variables, scope and lifetime",
+      "source": "slo",
+      "n": 122,
+      "matched": 46,
+      "value": 0.3770491803278688
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "cor",
+      "n": 122,
+      "matched": 36,
+      "value": 0.29508196721311475
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "description",
+      "n": 122,
+      "matched": 4,
+      "value": 0.03278688524590164
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "topic": "cs16.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "slo",
+      "n": 122,
+      "matched": 7,
+      "value": 0.05737704918032787
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "cor",
+      "n": 78,
+      "matched": 56,
+      "value": 0.717948717948718
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "description",
+      "n": 78,
+      "matched": 30,
+      "value": 0.38461538461538464
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "slo",
+      "n": 78,
+      "matched": 39,
+      "value": 0.5
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.complexity",
+      "name": "Algorithm complexity analysis",
+      "source": "cor",
+      "n": 78,
+      "matched": 64,
+      "value": 0.8205128205128205
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.complexity",
+      "name": "Algorithm complexity analysis",
+      "source": "description",
+      "n": 78,
+      "matched": 32,
+      "value": 0.41025641025641024
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.complexity",
+      "name": "Algorithm complexity analysis",
+      "source": "slo",
+      "n": 78,
+      "matched": 33,
+      "value": 0.4230769230769231
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.cpp_resources",
+      "name": "C++ special member functions (Big Three / Big Four)",
+      "source": "cor",
+      "n": 78,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.cpp_resources",
+      "name": "C++ special member functions (Big Three / Big Four)",
+      "source": "description",
+      "n": 78,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.cpp_resources",
+      "name": "C++ special member functions (Big Three / Big Four)",
+      "source": "slo",
+      "n": 78,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.graphs",
+      "name": "Graph data structures",
+      "source": "cor",
+      "n": 78,
+      "matched": 58,
+      "value": 0.7435897435897436
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.graphs",
+      "name": "Graph data structures",
+      "source": "description",
+      "n": 78,
+      "matched": 44,
+      "value": 0.5641025641025641
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.graphs",
+      "name": "Graph data structures",
+      "source": "slo",
+      "n": 78,
+      "matched": 28,
+      "value": 0.358974358974359
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.hashing",
+      "name": "Hashing",
+      "source": "cor",
+      "n": 78,
+      "matched": 68,
+      "value": 0.8717948717948718
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.hashing",
+      "name": "Hashing",
+      "source": "description",
+      "n": 78,
+      "matched": 34,
+      "value": 0.4358974358974359
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.hashing",
+      "name": "Hashing",
+      "source": "slo",
+      "n": 78,
+      "matched": 36,
+      "value": 0.46153846153846156
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.iterators",
+      "name": "Iterators",
+      "source": "cor",
+      "n": 78,
+      "matched": 36,
+      "value": 0.46153846153846156
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.iterators",
+      "name": "Iterators",
+      "source": "description",
+      "n": 78,
+      "matched": 1,
+      "value": 0.01282051282051282
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.iterators",
+      "name": "Iterators",
+      "source": "slo",
+      "n": 78,
+      "matched": 7,
+      "value": 0.08974358974358974
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "cor",
+      "n": 78,
+      "matched": 23,
+      "value": 0.2948717948717949
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "description",
+      "n": 78,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "slo",
+      "n": 78,
+      "matched": 2,
+      "value": 0.02564102564102564
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.lists",
+      "name": "List data structures",
+      "source": "cor",
+      "n": 78,
+      "matched": 75,
+      "value": 0.9615384615384616
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.lists",
+      "name": "List data structures",
+      "source": "description",
+      "n": 78,
+      "matched": 60,
+      "value": 0.7692307692307693
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.lists",
+      "name": "List data structures",
+      "source": "slo",
+      "n": 78,
+      "matched": 54,
+      "value": 0.6923076923076923
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.maps",
+      "name": "Map data structures",
+      "source": "cor",
+      "n": 78,
+      "matched": 9,
+      "value": 0.11538461538461539
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.maps",
+      "name": "Map data structures",
+      "source": "description",
+      "n": 78,
+      "matched": 2,
+      "value": 0.02564102564102564
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.maps",
+      "name": "Map data structures",
+      "source": "slo",
+      "n": 78,
+      "matched": 3,
+      "value": 0.038461538461538464
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "cor",
+      "n": 78,
+      "matched": 49,
+      "value": 0.6282051282051282
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "description",
+      "n": 78,
+      "matched": 11,
+      "value": 0.14102564102564102
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "slo",
+      "n": 78,
+      "matched": 20,
+      "value": 0.2564102564102564
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.oo",
+      "name": "Object-oriented programming and design",
+      "source": "cor",
+      "n": 78,
+      "matched": 60,
+      "value": 0.7692307692307693
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.oo",
+      "name": "Object-oriented programming and design",
+      "source": "description",
+      "n": 78,
+      "matched": 25,
+      "value": 0.32051282051282054
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.oo",
+      "name": "Object-oriented programming and design",
+      "source": "slo",
+      "n": 78,
+      "matched": 39,
+      "value": 0.5
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.operator_overloading",
+      "name": "Operator overloading",
+      "source": "cor",
+      "n": 78,
+      "matched": 18,
+      "value": 0.23076923076923078
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.operator_overloading",
+      "name": "Operator overloading",
+      "source": "description",
+      "n": 78,
+      "matched": 1,
+      "value": 0.01282051282051282
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.operator_overloading",
+      "name": "Operator overloading",
+      "source": "slo",
+      "n": 78,
+      "matched": 4,
+      "value": 0.05128205128205128
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.queues",
+      "name": "Queue data structures",
+      "source": "cor",
+      "n": 78,
+      "matched": 76,
+      "value": 0.9743589743589743
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.queues",
+      "name": "Queue data structures",
+      "source": "description",
+      "n": 78,
+      "matched": 59,
+      "value": 0.7564102564102564
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.queues",
+      "name": "Queue data structures",
+      "source": "slo",
+      "n": 78,
+      "matched": 53,
+      "value": 0.6794871794871795
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.searching",
+      "name": "Searching algorithms",
+      "source": "cor",
+      "n": 78,
+      "matched": 58,
+      "value": 0.7435897435897436
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.searching",
+      "name": "Searching algorithms",
+      "source": "description",
+      "n": 78,
+      "matched": 10,
+      "value": 0.1282051282051282
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.searching",
+      "name": "Searching algorithms",
+      "source": "slo",
+      "n": 78,
+      "matched": 31,
+      "value": 0.3974358974358974
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.sets",
+      "name": "Set data structures",
+      "source": "cor",
+      "n": 78,
+      "matched": 18,
+      "value": 0.23076923076923078
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.sets",
+      "name": "Set data structures",
+      "source": "description",
+      "n": 78,
+      "matched": 7,
+      "value": 0.08974358974358974
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.sets",
+      "name": "Set data structures",
+      "source": "slo",
+      "n": 78,
+      "matched": 7,
+      "value": 0.08974358974358974
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "cor",
+      "n": 78,
+      "matched": 64,
+      "value": 0.8205128205128205
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "description",
+      "n": 78,
+      "matched": 42,
+      "value": 0.5384615384615384
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "slo",
+      "n": 78,
+      "matched": 42,
+      "value": 0.5384615384615384
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.stacks",
+      "name": "Stack data structures",
+      "source": "cor",
+      "n": 78,
+      "matched": 74,
+      "value": 0.9487179487179487
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.stacks",
+      "name": "Stack data structures",
+      "source": "description",
+      "n": 78,
+      "matched": 59,
+      "value": 0.7564102564102564
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.stacks",
+      "name": "Stack data structures",
+      "source": "slo",
+      "n": 78,
+      "matched": 51,
+      "value": 0.6538461538461539
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.stl",
+      "name": "Standard libraries / STL",
+      "source": "cor",
+      "n": 78,
+      "matched": 32,
+      "value": 0.41025641025641024
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.stl",
+      "name": "Standard libraries / STL",
+      "source": "description",
+      "n": 78,
+      "matched": 6,
+      "value": 0.07692307692307693
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.stl",
+      "name": "Standard libraries / STL",
+      "source": "slo",
+      "n": 78,
+      "matched": 12,
+      "value": 0.15384615384615385
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.trees",
+      "name": "Tree data structures",
+      "source": "cor",
+      "n": 78,
+      "matched": 75,
+      "value": 0.9615384615384616
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.trees",
+      "name": "Tree data structures",
+      "source": "description",
+      "n": 78,
+      "matched": 61,
+      "value": 0.782051282051282
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.trees",
+      "name": "Tree data structures",
+      "source": "slo",
+      "n": 78,
+      "matched": 53,
+      "value": 0.6794871794871795
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "cor",
+      "n": 78,
+      "matched": 23,
+      "value": 0.2948717948717949
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "description",
+      "n": 78,
+      "matched": 3,
+      "value": 0.038461538461538464
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "topic": "cs24.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "slo",
+      "n": 78,
+      "matched": 8,
+      "value": 0.10256410256410256
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.abstract_classes",
+      "name": "Abstract classes",
+      "source": "cor",
+      "n": 38,
+      "matched": 18,
+      "value": 0.47368421052631576
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.abstract_classes",
+      "name": "Abstract classes",
+      "source": "description",
+      "n": 38,
+      "matched": 3,
+      "value": 0.07894736842105263
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.abstract_classes",
+      "name": "Abstract classes",
+      "source": "slo",
+      "n": 38,
+      "matched": 5,
+      "value": 0.13157894736842105
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "cor",
+      "n": 38,
+      "matched": 19,
+      "value": 0.5
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "description",
+      "n": 38,
+      "matched": 4,
+      "value": 0.10526315789473684
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "slo",
+      "n": 38,
+      "matched": 12,
+      "value": 0.3157894736842105
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.classes",
+      "name": "Classes",
+      "source": "cor",
+      "n": 38,
+      "matched": 37,
+      "value": 0.9736842105263158
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.classes",
+      "name": "Classes",
+      "source": "description",
+      "n": 38,
+      "matched": 18,
+      "value": 0.47368421052631576
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.classes",
+      "name": "Classes",
+      "source": "slo",
+      "n": 38,
+      "matched": 22,
+      "value": 0.5789473684210527
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "cor",
+      "n": 38,
+      "matched": 18,
+      "value": 0.47368421052631576
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "description",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "slo",
+      "n": 38,
+      "matched": 5,
+      "value": 0.13157894736842105
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.concurrency",
+      "name": "Concurrency and multithreading",
+      "source": "cor",
+      "n": 38,
+      "matched": 1,
+      "value": 0.02631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.concurrency",
+      "name": "Concurrency and multithreading",
+      "source": "description",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.concurrency",
+      "name": "Concurrency and multithreading",
+      "source": "slo",
+      "n": 38,
+      "matched": 1,
+      "value": 0.02631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.cpp_resources",
+      "name": "C++ resource management",
+      "source": "cor",
+      "n": 38,
+      "matched": 7,
+      "value": 0.18421052631578946
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.cpp_resources",
+      "name": "C++ resource management",
+      "source": "description",
+      "n": 38,
+      "matched": 1,
+      "value": 0.02631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.cpp_resources",
+      "name": "C++ resource management",
+      "source": "slo",
+      "n": 38,
+      "matched": 1,
+      "value": 0.02631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "cor",
+      "n": 38,
+      "matched": 22,
+      "value": 0.5789473684210527
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "description",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "slo",
+      "n": 38,
+      "matched": 20,
+      "value": 0.5263157894736842
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.exceptions",
+      "name": "Exception handling",
+      "source": "cor",
+      "n": 38,
+      "matched": 30,
+      "value": 0.7894736842105263
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.exceptions",
+      "name": "Exception handling",
+      "source": "description",
+      "n": 38,
+      "matched": 18,
+      "value": 0.47368421052631576
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.exceptions",
+      "name": "Exception handling",
+      "source": "slo",
+      "n": 38,
+      "matched": 21,
+      "value": 0.5526315789473685
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.function_pointers",
+      "name": "Function pointers",
+      "source": "cor",
+      "n": 38,
+      "matched": 1,
+      "value": 0.02631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.function_pointers",
+      "name": "Function pointers",
+      "source": "description",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.function_pointers",
+      "name": "Function pointers",
+      "source": "slo",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.hashing",
+      "name": "Hashing",
+      "source": "cor",
+      "n": 38,
+      "matched": 12,
+      "value": 0.3157894736842105
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.hashing",
+      "name": "Hashing",
+      "source": "description",
+      "n": 38,
+      "matched": 3,
+      "value": 0.07894736842105263
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.hashing",
+      "name": "Hashing",
+      "source": "slo",
+      "n": 38,
+      "matched": 9,
+      "value": 0.23684210526315788
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "cor",
+      "n": 38,
+      "matched": 37,
+      "value": 0.9736842105263158
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "description",
+      "n": 38,
+      "matched": 24,
+      "value": 0.631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "slo",
+      "n": 38,
+      "matched": 28,
+      "value": 0.7368421052631579
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.maps",
+      "name": "Map data structures",
+      "source": "cor",
+      "n": 38,
+      "matched": 2,
+      "value": 0.05263157894736842
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.maps",
+      "name": "Map data structures",
+      "source": "description",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.maps",
+      "name": "Map data structures",
+      "source": "slo",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "cor",
+      "n": 38,
+      "matched": 25,
+      "value": 0.6578947368421053
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "description",
+      "n": 38,
+      "matched": 7,
+      "value": 0.18421052631578946
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "slo",
+      "n": 38,
+      "matched": 15,
+      "value": 0.39473684210526316
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.move_semantics",
+      "name": "Move semantics and value categories",
+      "source": "cor",
+      "n": 38,
+      "matched": 1,
+      "value": 0.02631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.move_semantics",
+      "name": "Move semantics and value categories",
+      "source": "description",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.move_semantics",
+      "name": "Move semantics and value categories",
+      "source": "slo",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.namespaces",
+      "name": "Namespaces",
+      "source": "cor",
+      "n": 38,
+      "matched": 3,
+      "value": 0.07894736842105263
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.namespaces",
+      "name": "Namespaces",
+      "source": "description",
+      "n": 38,
+      "matched": 1,
+      "value": 0.02631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.namespaces",
+      "name": "Namespaces",
+      "source": "slo",
+      "n": 38,
+      "matched": 1,
+      "value": 0.02631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.os_processes",
+      "name": "Operating systems and process management",
+      "source": "cor",
+      "n": 38,
+      "matched": 5,
+      "value": 0.13157894736842105
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.os_processes",
+      "name": "Operating systems and process management",
+      "source": "description",
+      "n": 38,
+      "matched": 2,
+      "value": 0.05263157894736842
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.os_processes",
+      "name": "Operating systems and process management",
+      "source": "slo",
+      "n": 38,
+      "matched": 3,
+      "value": 0.07894736842105263
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.polymorphism",
+      "name": "Polymorphism",
+      "source": "cor",
+      "n": 38,
+      "matched": 37,
+      "value": 0.9736842105263158
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.polymorphism",
+      "name": "Polymorphism",
+      "source": "description",
+      "n": 38,
+      "matched": 19,
+      "value": 0.5
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.polymorphism",
+      "name": "Polymorphism",
+      "source": "slo",
+      "n": 38,
+      "matched": 26,
+      "value": 0.6842105263157895
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.searching",
+      "name": "Searching algorithms",
+      "source": "cor",
+      "n": 38,
+      "matched": 8,
+      "value": 0.21052631578947367
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.searching",
+      "name": "Searching algorithms",
+      "source": "description",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.searching",
+      "name": "Searching algorithms",
+      "source": "slo",
+      "n": 38,
+      "matched": 3,
+      "value": 0.07894736842105263
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.sets",
+      "name": "Set data structures",
+      "source": "cor",
+      "n": 38,
+      "matched": 10,
+      "value": 0.2631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.sets",
+      "name": "Set data structures",
+      "source": "description",
+      "n": 38,
+      "matched": 1,
+      "value": 0.02631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.sets",
+      "name": "Set data structures",
+      "source": "slo",
+      "n": 38,
+      "matched": 3,
+      "value": 0.07894736842105263
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "cor",
+      "n": 38,
+      "matched": 11,
+      "value": 0.2894736842105263
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "description",
+      "n": 38,
+      "matched": 3,
+      "value": 0.07894736842105263
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "slo",
+      "n": 38,
+      "matched": 4,
+      "value": 0.10526315789473684
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.stl",
+      "name": "Standard libraries / STL",
+      "source": "cor",
+      "n": 38,
+      "matched": 24,
+      "value": 0.631578947368421
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.stl",
+      "name": "Standard libraries / STL",
+      "source": "description",
+      "n": 38,
+      "matched": 9,
+      "value": 0.23684210526315788
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.stl",
+      "name": "Standard libraries / STL",
+      "source": "slo",
+      "n": 38,
+      "matched": 14,
+      "value": 0.3684210526315789
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.tdd",
+      "name": "Test-driven development",
+      "source": "cor",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.tdd",
+      "name": "Test-driven development",
+      "source": "description",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.tdd",
+      "name": "Test-driven development",
+      "source": "slo",
+      "n": 38,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.virtual_functions",
+      "name": "Virtual functions",
+      "source": "cor",
+      "n": 38,
+      "matched": 23,
+      "value": 0.6052631578947368
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.virtual_functions",
+      "name": "Virtual functions",
+      "source": "description",
+      "n": 38,
+      "matched": 14,
+      "value": 0.3684210526315789
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "topic": "cs32.consolidated.virtual_functions",
+      "name": "Virtual functions",
+      "source": "slo",
+      "n": 38,
+      "matched": 11,
+      "value": 0.2894736842105263
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "cor",
+      "n": 124,
+      "matched": 37,
+      "value": 0.29838709677419356
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "description",
+      "n": 124,
+      "matched": 8,
+      "value": 0.06451612903225806
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "slo",
+      "n": 124,
+      "matched": 9,
+      "value": 0.07258064516129033
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.arrays",
+      "name": "Arrays",
+      "source": "cor",
+      "n": 124,
+      "matched": 114,
+      "value": 0.9193548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.arrays",
+      "name": "Arrays",
+      "source": "description",
+      "n": 124,
+      "matched": 53,
+      "value": 0.4274193548387097
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.arrays",
+      "name": "Arrays",
+      "source": "slo",
+      "n": 124,
+      "matched": 62,
+      "value": 0.5
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.ascii",
+      "name": "ASCII encoding",
+      "source": "cor",
+      "n": 124,
+      "matched": 4,
+      "value": 0.03225806451612903
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.ascii",
+      "name": "ASCII encoding",
+      "source": "description",
+      "n": 124,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.ascii",
+      "name": "ASCII encoding",
+      "source": "slo",
+      "n": 124,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.classes",
+      "name": "Classes",
+      "source": "cor",
+      "n": 124,
+      "matched": 92,
+      "value": 0.7419354838709677
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.classes",
+      "name": "Classes",
+      "source": "description",
+      "n": 124,
+      "matched": 42,
+      "value": 0.3387096774193548
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.classes",
+      "name": "Classes",
+      "source": "slo",
+      "n": 124,
+      "matched": 34,
+      "value": 0.27419354838709675
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.command_line",
+      "name": "Command-line interaction",
+      "source": "cor",
+      "n": 124,
+      "matched": 9,
+      "value": 0.07258064516129033
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.command_line",
+      "name": "Command-line interaction",
+      "source": "description",
+      "n": 124,
+      "matched": 1,
+      "value": 0.008064516129032258
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.command_line",
+      "name": "Command-line interaction",
+      "source": "slo",
+      "n": 124,
+      "matched": 2,
+      "value": 0.016129032258064516
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "cor",
+      "n": 124,
+      "matched": 56,
+      "value": 0.45161290322580644
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "description",
+      "n": 124,
+      "matched": 4,
+      "value": 0.03225806451612903
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "slo",
+      "n": 124,
+      "matched": 18,
+      "value": 0.14516129032258066
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.conditionals",
+      "name": "Conditional control flow",
+      "source": "cor",
+      "n": 124,
+      "matched": 62,
+      "value": 0.5
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.conditionals",
+      "name": "Conditional control flow",
+      "source": "description",
+      "n": 124,
+      "matched": 3,
+      "value": 0.024193548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.conditionals",
+      "name": "Conditional control flow",
+      "source": "slo",
+      "n": 124,
+      "matched": 19,
+      "value": 0.1532258064516129
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "cor",
+      "n": 124,
+      "matched": 107,
+      "value": 0.8629032258064516
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "description",
+      "n": 124,
+      "matched": 42,
+      "value": 0.3387096774193548
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "slo",
+      "n": 124,
+      "matched": 75,
+      "value": 0.6048387096774194
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.functions",
+      "name": "Functions",
+      "source": "cor",
+      "n": 124,
+      "matched": 121,
+      "value": 0.9758064516129032
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.functions",
+      "name": "Functions",
+      "source": "description",
+      "n": 124,
+      "matched": 59,
+      "value": 0.47580645161290325
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.functions",
+      "name": "Functions",
+      "source": "slo",
+      "n": 124,
+      "matched": 88,
+      "value": 0.7096774193548387
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "cor",
+      "n": 124,
+      "matched": 48,
+      "value": 0.3870967741935484
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "description",
+      "n": 124,
+      "matched": 21,
+      "value": 0.1693548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "slo",
+      "n": 124,
+      "matched": 23,
+      "value": 0.18548387096774194
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.io",
+      "name": "Input/output and streams",
+      "source": "cor",
+      "n": 124,
+      "matched": 114,
+      "value": 0.9193548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.io",
+      "name": "Input/output and streams",
+      "source": "description",
+      "n": 124,
+      "matched": 48,
+      "value": 0.3870967741935484
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.io",
+      "name": "Input/output and streams",
+      "source": "slo",
+      "n": 124,
+      "matched": 65,
+      "value": 0.5241935483870968
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "cor",
+      "n": 124,
+      "matched": 16,
+      "value": 0.12903225806451613
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "description",
+      "n": 124,
+      "matched": 4,
+      "value": 0.03225806451612903
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "slo",
+      "n": 124,
+      "matched": 3,
+      "value": 0.024193548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.lists",
+      "name": "List data structures",
+      "source": "cor",
+      "n": 124,
+      "matched": 44,
+      "value": 0.3548387096774194
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.lists",
+      "name": "List data structures",
+      "source": "description",
+      "n": 124,
+      "matched": 11,
+      "value": 0.08870967741935484
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.lists",
+      "name": "List data structures",
+      "source": "slo",
+      "n": 124,
+      "matched": 21,
+      "value": 0.1693548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.loops",
+      "name": "Loops and iteration",
+      "source": "cor",
+      "n": 124,
+      "matched": 105,
+      "value": 0.8467741935483871
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.loops",
+      "name": "Loops and iteration",
+      "source": "description",
+      "n": 124,
+      "matched": 20,
+      "value": 0.16129032258064516
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.loops",
+      "name": "Loops and iteration",
+      "source": "slo",
+      "n": 124,
+      "matched": 52,
+      "value": 0.41935483870967744
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "cor",
+      "n": 124,
+      "matched": 57,
+      "value": 0.4596774193548387
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "description",
+      "n": 124,
+      "matched": 16,
+      "value": 0.12903225806451613
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "slo",
+      "n": 124,
+      "matched": 15,
+      "value": 0.12096774193548387
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.namespaces",
+      "name": "Namespaces",
+      "source": "cor",
+      "n": 124,
+      "matched": 9,
+      "value": 0.07258064516129033
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.namespaces",
+      "name": "Namespaces",
+      "source": "description",
+      "n": 124,
+      "matched": 3,
+      "value": 0.024193548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.namespaces",
+      "name": "Namespaces",
+      "source": "slo",
+      "n": 124,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.number_systems",
+      "name": "Number systems and base conversion",
+      "source": "cor",
+      "n": 124,
+      "matched": 47,
+      "value": 0.3790322580645161
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.number_systems",
+      "name": "Number systems and base conversion",
+      "source": "description",
+      "n": 124,
+      "matched": 10,
+      "value": 0.08064516129032258
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.number_systems",
+      "name": "Number systems and base conversion",
+      "source": "slo",
+      "n": 124,
+      "matched": 17,
+      "value": 0.13709677419354838
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.parameters",
+      "name": "Parameter passing",
+      "source": "cor",
+      "n": 124,
+      "matched": 87,
+      "value": 0.7016129032258065
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.parameters",
+      "name": "Parameter passing",
+      "source": "description",
+      "n": 124,
+      "matched": 14,
+      "value": 0.11290322580645161
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.parameters",
+      "name": "Parameter passing",
+      "source": "slo",
+      "n": 124,
+      "matched": 27,
+      "value": 0.21774193548387097
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.pointers",
+      "name": "Pointers",
+      "source": "cor",
+      "n": 124,
+      "matched": 96,
+      "value": 0.7741935483870968
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.pointers",
+      "name": "Pointers",
+      "source": "description",
+      "n": 124,
+      "matched": 46,
+      "value": 0.3709677419354839
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.pointers",
+      "name": "Pointers",
+      "source": "slo",
+      "n": 124,
+      "matched": 41,
+      "value": 0.33064516129032256
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.polymorphism",
+      "name": "Polymorphism",
+      "source": "cor",
+      "n": 124,
+      "matched": 41,
+      "value": 0.33064516129032256
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.polymorphism",
+      "name": "Polymorphism",
+      "source": "description",
+      "n": 124,
+      "matched": 16,
+      "value": 0.12903225806451613
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.polymorphism",
+      "name": "Polymorphism",
+      "source": "slo",
+      "n": 124,
+      "matched": 21,
+      "value": 0.1693548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.recursion",
+      "name": "Recursion",
+      "source": "cor",
+      "n": 124,
+      "matched": 55,
+      "value": 0.4435483870967742
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.recursion",
+      "name": "Recursion",
+      "source": "description",
+      "n": 124,
+      "matched": 21,
+      "value": 0.1693548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.recursion",
+      "name": "Recursion",
+      "source": "slo",
+      "n": 124,
+      "matched": 26,
+      "value": 0.20967741935483872
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "cor",
+      "n": 124,
+      "matched": 64,
+      "value": 0.5161290322580645
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "description",
+      "n": 124,
+      "matched": 7,
+      "value": 0.056451612903225805
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "slo",
+      "n": 124,
+      "matched": 11,
+      "value": 0.08870967741935484
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.strings",
+      "name": "Strings and C-string forms",
+      "source": "cor",
+      "n": 124,
+      "matched": 90,
+      "value": 0.7258064516129032
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.strings",
+      "name": "Strings and C-string forms",
+      "source": "description",
+      "n": 124,
+      "matched": 27,
+      "value": 0.21774193548387097
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.strings",
+      "name": "Strings and C-string forms",
+      "source": "slo",
+      "n": 124,
+      "matched": 28,
+      "value": 0.22580645161290322
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.structs",
+      "name": "Structs and records",
+      "source": "cor",
+      "n": 124,
+      "matched": 21,
+      "value": 0.1693548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.structs",
+      "name": "Structs and records",
+      "source": "description",
+      "n": 124,
+      "matched": 3,
+      "value": 0.024193548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.structs",
+      "name": "Structs and records",
+      "source": "slo",
+      "n": 124,
+      "matched": 3,
+      "value": 0.024193548387096774
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.types",
+      "name": "Data types and qualifiers",
+      "source": "cor",
+      "n": 124,
+      "matched": 101,
+      "value": 0.8145161290322581
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.types",
+      "name": "Data types and qualifiers",
+      "source": "description",
+      "n": 124,
+      "matched": 44,
+      "value": 0.3548387096774194
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.types",
+      "name": "Data types and qualifiers",
+      "source": "slo",
+      "n": 124,
+      "matched": 34,
+      "value": 0.27419354838709675
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.variables",
+      "name": "Variables, scope and lifetime",
+      "source": "cor",
+      "n": 124,
+      "matched": 101,
+      "value": 0.8145161290322581
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.variables",
+      "name": "Variables, scope and lifetime",
+      "source": "description",
+      "n": 124,
+      "matched": 18,
+      "value": 0.14516129032258066
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.variables",
+      "name": "Variables, scope and lifetime",
+      "source": "slo",
+      "n": 124,
+      "matched": 48,
+      "value": 0.3870967741935484
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "cor",
+      "n": 124,
+      "matched": 35,
+      "value": 0.28225806451612906
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "description",
+      "n": 124,
+      "matched": 4,
+      "value": 0.03225806451612903
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "slo",
+      "n": 124,
+      "matched": 7,
+      "value": 0.056451612903225805
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.version_control",
+      "name": "Version control (Git / GitHub)",
+      "source": "cor",
+      "n": 124,
+      "matched": 1,
+      "value": 0.008064516129032258
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.version_control",
+      "name": "Version control (Git / GitHub)",
+      "source": "description",
+      "n": 124,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "topic": "cs16.consolidated.version_control",
+      "name": "Version control (Git / GitHub)",
+      "source": "slo",
+      "n": 124,
+      "matched": 1,
+      "value": 0.008064516129032258
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "cor",
+      "n": 88,
+      "matched": 60,
+      "value": 0.6818181818181818
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "description",
+      "n": 88,
+      "matched": 32,
+      "value": 0.36363636363636365
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.adt",
+      "name": "Abstract data types",
+      "source": "slo",
+      "n": 88,
+      "matched": 41,
+      "value": 0.4659090909090909
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.complexity",
+      "name": "Algorithm complexity analysis",
+      "source": "cor",
+      "n": 88,
+      "matched": 71,
+      "value": 0.8068181818181818
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.complexity",
+      "name": "Algorithm complexity analysis",
+      "source": "description",
+      "n": 88,
+      "matched": 35,
+      "value": 0.3977272727272727
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.complexity",
+      "name": "Algorithm complexity analysis",
+      "source": "slo",
+      "n": 88,
+      "matched": 37,
+      "value": 0.42045454545454547
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.cpp_resources",
+      "name": "C++ special member functions (Big Three / Big Four)",
+      "source": "cor",
+      "n": 88,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.cpp_resources",
+      "name": "C++ special member functions (Big Three / Big Four)",
+      "source": "description",
+      "n": 88,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.cpp_resources",
+      "name": "C++ special member functions (Big Three / Big Four)",
+      "source": "slo",
+      "n": 88,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.graphs",
+      "name": "Graph data structures",
+      "source": "cor",
+      "n": 88,
+      "matched": 66,
+      "value": 0.75
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.graphs",
+      "name": "Graph data structures",
+      "source": "description",
+      "n": 88,
+      "matched": 50,
+      "value": 0.5681818181818182
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.graphs",
+      "name": "Graph data structures",
+      "source": "slo",
+      "n": 88,
+      "matched": 31,
+      "value": 0.3522727272727273
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.hashing",
+      "name": "Hashing",
+      "source": "cor",
+      "n": 88,
+      "matched": 78,
+      "value": 0.8863636363636364
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.hashing",
+      "name": "Hashing",
+      "source": "description",
+      "n": 88,
+      "matched": 41,
+      "value": 0.4659090909090909
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.hashing",
+      "name": "Hashing",
+      "source": "slo",
+      "n": 88,
+      "matched": 40,
+      "value": 0.45454545454545453
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.heaps",
+      "name": "Heap data structures",
+      "source": "cor",
+      "n": 88,
+      "matched": 4,
+      "value": 0.045454545454545456
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.heaps",
+      "name": "Heap data structures",
+      "source": "description",
+      "n": 88,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.heaps",
+      "name": "Heap data structures",
+      "source": "slo",
+      "n": 88,
+      "matched": 2,
+      "value": 0.022727272727272728
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.iterators",
+      "name": "Iterators",
+      "source": "cor",
+      "n": 88,
+      "matched": 41,
+      "value": 0.4659090909090909
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.iterators",
+      "name": "Iterators",
+      "source": "description",
+      "n": 88,
+      "matched": 1,
+      "value": 0.011363636363636364
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.iterators",
+      "name": "Iterators",
+      "source": "slo",
+      "n": 88,
+      "matched": 7,
+      "value": 0.07954545454545454
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "cor",
+      "n": 88,
+      "matched": 27,
+      "value": 0.3068181818181818
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "description",
+      "n": 88,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "slo",
+      "n": 88,
+      "matched": 2,
+      "value": 0.022727272727272728
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.lists",
+      "name": "List data structures",
+      "source": "cor",
+      "n": 88,
+      "matched": 85,
+      "value": 0.9659090909090909
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.lists",
+      "name": "List data structures",
+      "source": "description",
+      "n": 88,
+      "matched": 68,
+      "value": 0.7727272727272727
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.lists",
+      "name": "List data structures",
+      "source": "slo",
+      "n": 88,
+      "matched": 61,
+      "value": 0.6931818181818182
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.maps",
+      "name": "Map data structures",
+      "source": "cor",
+      "n": 88,
+      "matched": 11,
+      "value": 0.125
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.maps",
+      "name": "Map data structures",
+      "source": "description",
+      "n": 88,
+      "matched": 2,
+      "value": 0.022727272727272728
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.maps",
+      "name": "Map data structures",
+      "source": "slo",
+      "n": 88,
+      "matched": 5,
+      "value": 0.056818181818181816
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "cor",
+      "n": 88,
+      "matched": 55,
+      "value": 0.625
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "description",
+      "n": 88,
+      "matched": 12,
+      "value": 0.13636363636363635
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "slo",
+      "n": 88,
+      "matched": 23,
+      "value": 0.26136363636363635
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.oo",
+      "name": "Object-oriented programming and design",
+      "source": "cor",
+      "n": 88,
+      "matched": 69,
+      "value": 0.7840909090909091
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.oo",
+      "name": "Object-oriented programming and design",
+      "source": "description",
+      "n": 88,
+      "matched": 29,
+      "value": 0.32954545454545453
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.oo",
+      "name": "Object-oriented programming and design",
+      "source": "slo",
+      "n": 88,
+      "matched": 44,
+      "value": 0.5
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.operator_overloading",
+      "name": "Operator overloading",
+      "source": "cor",
+      "n": 88,
+      "matched": 22,
+      "value": 0.25
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.operator_overloading",
+      "name": "Operator overloading",
+      "source": "description",
+      "n": 88,
+      "matched": 3,
+      "value": 0.03409090909090909
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.operator_overloading",
+      "name": "Operator overloading",
+      "source": "slo",
+      "n": 88,
+      "matched": 6,
+      "value": 0.06818181818181818
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.queues",
+      "name": "Queue data structures",
+      "source": "cor",
+      "n": 88,
+      "matched": 86,
+      "value": 0.9772727272727273
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.queues",
+      "name": "Queue data structures",
+      "source": "description",
+      "n": 88,
+      "matched": 68,
+      "value": 0.7727272727272727
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.queues",
+      "name": "Queue data structures",
+      "source": "slo",
+      "n": 88,
+      "matched": 61,
+      "value": 0.6931818181818182
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.sets",
+      "name": "Set data structures",
+      "source": "cor",
+      "n": 88,
+      "matched": 21,
+      "value": 0.23863636363636365
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.sets",
+      "name": "Set data structures",
+      "source": "description",
+      "n": 88,
+      "matched": 8,
+      "value": 0.09090909090909091
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.sets",
+      "name": "Set data structures",
+      "source": "slo",
+      "n": 88,
+      "matched": 9,
+      "value": 0.10227272727272728
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "cor",
+      "n": 88,
+      "matched": 72,
+      "value": 0.8181818181818182
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "description",
+      "n": 88,
+      "matched": 48,
+      "value": 0.5454545454545454
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "slo",
+      "n": 88,
+      "matched": 48,
+      "value": 0.5454545454545454
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.stacks",
+      "name": "Stack data structures",
+      "source": "cor",
+      "n": 88,
+      "matched": 84,
+      "value": 0.9545454545454546
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.stacks",
+      "name": "Stack data structures",
+      "source": "description",
+      "n": 88,
+      "matched": 68,
+      "value": 0.7727272727272727
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.stacks",
+      "name": "Stack data structures",
+      "source": "slo",
+      "n": 88,
+      "matched": 59,
+      "value": 0.6704545454545454
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.stl",
+      "name": "Standard libraries / STL",
+      "source": "cor",
+      "n": 88,
+      "matched": 37,
+      "value": 0.42045454545454547
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.stl",
+      "name": "Standard libraries / STL",
+      "source": "description",
+      "n": 88,
+      "matched": 10,
+      "value": 0.11363636363636363
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.stl",
+      "name": "Standard libraries / STL",
+      "source": "slo",
+      "n": 88,
+      "matched": 15,
+      "value": 0.17045454545454544
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.templates",
+      "name": "Templates and generic programming",
+      "source": "cor",
+      "n": 88,
+      "matched": 63,
+      "value": 0.7159090909090909
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.templates",
+      "name": "Templates and generic programming",
+      "source": "description",
+      "n": 88,
+      "matched": 11,
+      "value": 0.125
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.templates",
+      "name": "Templates and generic programming",
+      "source": "slo",
+      "n": 88,
+      "matched": 17,
+      "value": 0.19318181818181818
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.trees",
+      "name": "Tree data structures",
+      "source": "cor",
+      "n": 88,
+      "matched": 85,
+      "value": 0.9659090909090909
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.trees",
+      "name": "Tree data structures",
+      "source": "description",
+      "n": 88,
+      "matched": 70,
+      "value": 0.7954545454545454
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.trees",
+      "name": "Tree data structures",
+      "source": "slo",
+      "n": 88,
+      "matched": 59,
+      "value": 0.6704545454545454
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "cor",
+      "n": 88,
+      "matched": 27,
+      "value": 0.3068181818181818
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "description",
+      "n": 88,
+      "matched": 3,
+      "value": 0.03409090909090909
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "topic": "cs24.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "slo",
+      "n": 88,
+      "matched": 8,
+      "value": 0.09090909090909091
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.abstract_classes",
+      "name": "Abstract classes",
+      "source": "cor",
+      "n": 35,
+      "matched": 16,
+      "value": 0.45714285714285713
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.abstract_classes",
+      "name": "Abstract classes",
+      "source": "description",
+      "n": 35,
+      "matched": 2,
+      "value": 0.05714285714285714
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.abstract_classes",
+      "name": "Abstract classes",
+      "source": "slo",
+      "n": 35,
+      "matched": 4,
+      "value": 0.11428571428571428
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.architecture",
+      "name": "Computer architecture",
+      "source": "cor",
+      "n": 35,
+      "matched": 2,
+      "value": 0.05714285714285714
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.architecture",
+      "name": "Computer architecture",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.architecture",
+      "name": "Computer architecture",
+      "source": "slo",
+      "n": 35,
+      "matched": 1,
+      "value": 0.02857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.c_programming",
+      "name": "C programming",
+      "source": "cor",
+      "n": 35,
+      "matched": 6,
+      "value": 0.17142857142857143
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.c_programming",
+      "name": "C programming",
+      "source": "description",
+      "n": 35,
+      "matched": 1,
+      "value": 0.02857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.c_programming",
+      "name": "C programming",
+      "source": "slo",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.classes",
+      "name": "Classes",
+      "source": "cor",
+      "n": 35,
+      "matched": 34,
+      "value": 0.9714285714285714
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.classes",
+      "name": "Classes",
+      "source": "description",
+      "n": 35,
+      "matched": 16,
+      "value": 0.45714285714285713
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.classes",
+      "name": "Classes",
+      "source": "slo",
+      "n": 35,
+      "matched": 20,
+      "value": 0.5714285714285714
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "cor",
+      "n": 35,
+      "matched": 17,
+      "value": 0.4857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.compilation",
+      "name": "Compilation and build process",
+      "source": "slo",
+      "n": 35,
+      "matched": 5,
+      "value": 0.14285714285714285
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.complexity",
+      "name": "Algorithm complexity analysis",
+      "source": "cor",
+      "n": 35,
+      "matched": 7,
+      "value": 0.2
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.complexity",
+      "name": "Algorithm complexity analysis",
+      "source": "description",
+      "n": 35,
+      "matched": 2,
+      "value": 0.05714285714285714
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.complexity",
+      "name": "Algorithm complexity analysis",
+      "source": "slo",
+      "n": 35,
+      "matched": 3,
+      "value": 0.08571428571428572
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.concurrency",
+      "name": "Concurrency and multithreading",
+      "source": "cor",
+      "n": 35,
+      "matched": 1,
+      "value": 0.02857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.concurrency",
+      "name": "Concurrency and multithreading",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.concurrency",
+      "name": "Concurrency and multithreading",
+      "source": "slo",
+      "n": 35,
+      "matched": 1,
+      "value": 0.02857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.concurrent_performance",
+      "name": "Concurrent-program performance",
+      "source": "cor",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.concurrent_performance",
+      "name": "Concurrent-program performance",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.concurrent_performance",
+      "name": "Concurrent-program performance",
+      "source": "slo",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.cpp_resources",
+      "name": "C++ resource management",
+      "source": "cor",
+      "n": 35,
+      "matched": 6,
+      "value": 0.17142857142857143
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.cpp_resources",
+      "name": "C++ resource management",
+      "source": "description",
+      "n": 35,
+      "matched": 1,
+      "value": 0.02857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.cpp_resources",
+      "name": "C++ resource management",
+      "source": "slo",
+      "n": 35,
+      "matched": 1,
+      "value": 0.02857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "cor",
+      "n": 35,
+      "matched": 21,
+      "value": 0.6
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.debugging",
+      "name": "Debugging and debugging tools",
+      "source": "slo",
+      "n": 35,
+      "matched": 19,
+      "value": 0.5428571428571428
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.function_pointers",
+      "name": "Function pointers",
+      "source": "cor",
+      "n": 35,
+      "matched": 1,
+      "value": 0.02857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.function_pointers",
+      "name": "Function pointers",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.function_pointers",
+      "name": "Function pointers",
+      "source": "slo",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.functions",
+      "name": "Functions",
+      "source": "cor",
+      "n": 35,
+      "matched": 35,
+      "value": 1.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.functions",
+      "name": "Functions",
+      "source": "description",
+      "n": 35,
+      "matched": 19,
+      "value": 0.5428571428571428
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.functions",
+      "name": "Functions",
+      "source": "slo",
+      "n": 35,
+      "matched": 28,
+      "value": 0.8
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.hashing",
+      "name": "Hashing",
+      "source": "cor",
+      "n": 35,
+      "matched": 12,
+      "value": 0.34285714285714286
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.hashing",
+      "name": "Hashing",
+      "source": "description",
+      "n": 35,
+      "matched": 3,
+      "value": 0.08571428571428572
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.hashing",
+      "name": "Hashing",
+      "source": "slo",
+      "n": 35,
+      "matched": 9,
+      "value": 0.2571428571428571
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.hierarchy",
+      "name": "Memory hierarchy",
+      "source": "cor",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.hierarchy",
+      "name": "Memory hierarchy",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.hierarchy",
+      "name": "Memory hierarchy",
+      "source": "slo",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "cor",
+      "n": 35,
+      "matched": 34,
+      "value": 0.9714285714285714
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "description",
+      "n": 35,
+      "matched": 22,
+      "value": 0.6285714285714286
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.inheritance",
+      "name": "Inheritance",
+      "source": "slo",
+      "n": 35,
+      "matched": 25,
+      "value": 0.7142857142857143
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.ipc",
+      "name": "Interprocess communication",
+      "source": "cor",
+      "n": 35,
+      "matched": 1,
+      "value": 0.02857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.ipc",
+      "name": "Interprocess communication",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.ipc",
+      "name": "Interprocess communication",
+      "source": "slo",
+      "n": 35,
+      "matched": 1,
+      "value": 0.02857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "cor",
+      "n": 35,
+      "matched": 10,
+      "value": 0.2857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "description",
+      "n": 35,
+      "matched": 5,
+      "value": 0.14285714285714285
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.layout",
+      "name": "Memory layout and representation",
+      "source": "slo",
+      "n": 35,
+      "matched": 1,
+      "value": 0.02857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "cor",
+      "n": 35,
+      "matched": 24,
+      "value": 0.6857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "description",
+      "n": 35,
+      "matched": 6,
+      "value": 0.17142857142857143
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.memory",
+      "name": "Memory allocation and management",
+      "source": "slo",
+      "n": 35,
+      "matched": 15,
+      "value": 0.42857142857142855
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.os_processes",
+      "name": "Operating systems and process management",
+      "source": "cor",
+      "n": 35,
+      "matched": 5,
+      "value": 0.14285714285714285
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.os_processes",
+      "name": "Operating systems and process management",
+      "source": "description",
+      "n": 35,
+      "matched": 2,
+      "value": 0.05714285714285714
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.os_processes",
+      "name": "Operating systems and process management",
+      "source": "slo",
+      "n": 35,
+      "matched": 3,
+      "value": 0.08571428571428572
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.polymorphism",
+      "name": "Polymorphism",
+      "source": "cor",
+      "n": 35,
+      "matched": 34,
+      "value": 0.9714285714285714
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.polymorphism",
+      "name": "Polymorphism",
+      "source": "description",
+      "n": 35,
+      "matched": 17,
+      "value": 0.4857142857142857
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.polymorphism",
+      "name": "Polymorphism",
+      "source": "slo",
+      "n": 35,
+      "matched": 23,
+      "value": 0.6571428571428571
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.shared_memory",
+      "name": "Shared memory",
+      "source": "cor",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.shared_memory",
+      "name": "Shared memory",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.shared_memory",
+      "name": "Shared memory",
+      "source": "slo",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "cor",
+      "n": 35,
+      "matched": 11,
+      "value": 0.3142857142857143
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "description",
+      "n": 35,
+      "matched": 3,
+      "value": 0.08571428571428572
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.sorting",
+      "name": "Sorting algorithms",
+      "source": "slo",
+      "n": 35,
+      "matched": 4,
+      "value": 0.11428571428571428
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.synchronization",
+      "name": "Thread synchronization",
+      "source": "cor",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.synchronization",
+      "name": "Thread synchronization",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.synchronization",
+      "name": "Thread synchronization",
+      "source": "slo",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.tdd",
+      "name": "Test-driven development",
+      "source": "cor",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.tdd",
+      "name": "Test-driven development",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.tdd",
+      "name": "Test-driven development",
+      "source": "slo",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "cor",
+      "n": 35,
+      "matched": 15,
+      "value": 0.42857142857142855
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "description",
+      "n": 35,
+      "matched": 0,
+      "value": 0.0
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.vectors",
+      "name": "Vectors / array lists",
+      "source": "slo",
+      "n": 35,
+      "matched": 5,
+      "value": 0.14285714285714285
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.virtual_functions",
+      "name": "Virtual functions",
+      "source": "cor",
+      "n": 35,
+      "matched": 22,
+      "value": 0.6285714285714286
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.virtual_functions",
+      "name": "Virtual functions",
+      "source": "description",
+      "n": 35,
+      "matched": 14,
+      "value": 0.4
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "topic": "cs32.consolidated.virtual_functions",
+      "name": "Virtual functions",
+      "source": "slo",
+      "n": 35,
+      "matched": 11,
+      "value": 0.3142857142857143
+    }
+  ],
+  "summary": [
+    {
+      "course": "CS16",
+      "year": "F24",
+      "source": "description",
+      "value": 0.16614123581336698,
+      "low": 0.13606841687724036,
+      "high": 0.19495034118290233,
+      "n": 122,
+      "topics": 26
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "source": "slo",
+      "value": 0.22887767969735187,
+      "low": 0.20018896893090127,
+      "high": 0.2581496873340094,
+      "n": 122,
+      "topics": 26
+    },
+    {
+      "course": "CS16",
+      "year": "F24",
+      "source": "cor",
+      "value": 0.5362547288776797,
+      "low": 0.5084487203972498,
+      "high": 0.56280075098575,
+      "n": 122,
+      "topics": 26
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "source": "description",
+      "value": 0.1569700460829493,
+      "low": 0.1272888321995465,
+      "high": 0.1854297118847539,
+      "n": 124,
+      "topics": 28
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "source": "slo",
+      "value": 0.21601382488479257,
+      "low": 0.18885614754098362,
+      "high": 0.24353263995196092,
+      "n": 124,
+      "topics": 28
+    },
+    {
+      "course": "CS16",
+      "year": "F26",
+      "source": "cor",
+      "value": 0.49942396313364057,
+      "low": 0.4747374756509094,
+      "high": 0.5240049362028587,
+      "n": 124,
+      "topics": 28
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "source": "description",
+      "value": 0.3121794871794871,
+      "low": 0.27589791598827745,
+      "high": 0.34666776315789466,
+      "n": 78,
+      "topics": 20
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "source": "slo",
+      "value": 0.33461538461538465,
+      "low": 0.292249814677539,
+      "high": 0.37590475827360076,
+      "n": 78,
+      "topics": 20
+    },
+    {
+      "course": "CS24",
+      "year": "F24",
+      "source": "cor",
+      "value": 0.6,
+      "low": 0.5664244836488813,
+      "high": 0.6329113924050632,
+      "n": 78,
+      "topics": 20
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "source": "description",
+      "value": 0.3024891774891774,
+      "low": 0.26878215654077725,
+      "high": 0.3328043781615209,
+      "n": 88,
+      "topics": 21
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "source": "slo",
+      "value": 0.3111471861471861,
+      "low": 0.2723364177131526,
+      "high": 0.34921066252587973,
+      "n": 88,
+      "topics": 21
+    },
+    {
+      "course": "CS24",
+      "year": "F26",
+      "source": "cor",
+      "value": 0.5757575757575757,
+      "low": 0.5444630904570664,
+      "high": 0.6062091716749414,
+      "n": 88,
+      "topics": 21
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "source": "description",
+      "value": 0.14530892448512586,
+      "low": 0.10760869565217393,
+      "high": 0.18684798929364133,
+      "n": 38,
+      "topics": 23
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "source": "slo",
+      "value": 0.23340961098398166,
+      "low": 0.19444444444444445,
+      "high": 0.27090301003344486,
+      "n": 38,
+      "topics": 23
+    },
+    {
+      "course": "CS32",
+      "year": "F24",
+      "source": "cor",
+      "value": 0.4016018306636156,
+      "low": 0.3650145016231175,
+      "high": 0.43821510297482835,
+      "n": 38,
+      "topics": 23
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "source": "description",
+      "value": 0.12417582417582416,
+      "low": 0.09563335313335314,
+      "high": 0.15384615384615388,
+      "n": 35,
+      "topics": 26
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "source": "slo",
+      "value": 0.19670329670329673,
+      "low": 0.16153846153846155,
+      "high": 0.22973041361199256,
+      "n": 35,
+      "topics": 26
+    },
+    {
+      "course": "CS32",
+      "year": "F26",
+      "source": "cor",
+      "value": 0.3450549450549451,
+      "low": 0.3146853146853147,
+      "high": 0.37443438914027144,
+      "n": 35,
+      "topics": 26
+    }
+  ]
+}

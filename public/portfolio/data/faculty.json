@@ -1,0 +1,72 @@
+{
+  "source": "Saved course-held-out evaluation, split 0, all signals, ccset_prototype_logreg. Selected examples; not a live portal or final pooled evaluation.",
+  "examples": [
+    {
+      "key": "Mount San Antonio College|CISP 34 + CISP 34L",
+      "institution": "Mount San Antonio College",
+      "course": "CISP 34 + 34L",
+      "title": "Advanced C++ Programming + Advanced C++ Programming Laboratory",
+      "description": "Object-oriented programming in C++ concepts and principles. Covers data structures: vectors, linked lists, queues, stacks and hash tables, graphical-user interface (GUI), database access, and web services. Students must be enrolled in CISP 34L, a concurrent lab co-requisite. Laboratory for object-oriented programming in C++ concepts. Covers principles covers data structures: vectors, linked lists, queues, stacks and hash tables, graphical-user interface (GUI), database access, and web services. Students must be enrolled in CISP 34, a concurrent lecture co-requisite.",
+      "target": "CS24",
+      "score": 0.9006514747492239,
+      "recommendation": true,
+      "historicalMatch": true,
+      "targetDescription": "[Description] Intermediate building blocks for solving problems using computers. Topics include intermediate object-oriented programming, data structures, object-oriented design, algorithms for manipulating these data structures and their run-time analyses. Data structures introduced include stacks, queues, lists, trees, and sets. CS24 builds on CS16. You should be comfortable with basic C++ (data types, control structures, functions, parameter passing), arrays, C-strings, structs, classes, number systems/ memory, and recursion. Review CS16 materials or consult TAs if needed.\n\n[Course Outcomes] By the end of this course, students will be able to: • Explain the C++ memory model, including stack vs. heap allocation and memory management. • Design and implement abstract data types (e.g., lists, trees, graphs) using object-oriented principles. • Analyze algorithm and data structure efficiency using asymptotic notation (Big-O, Big-Theta, Big-Omega). • Apply appropriate data structures to solve computational problems efficiently. • Utilize the C++ Standard Template Library (STL) effectively in program development."
+    },
+    {
+      "key": "Chabot College|CSCI 15",
+      "institution": "Chabot College",
+      "course": "CSCI 15",
+      "title": "Object-Oriented Programming Methods",
+      "description": "Object-oriented programming methods employed to design, program, test and document intermediate level problems. Includes strings and string objects, multidimensional arrays, pointers, dynamic allocation, classes, overloaded functions, inheritance and polymorphism, introduction to linked lists. Designed to satisfy Association of Computing Machinery (ACM) guidelines for CS I as required for Computer Science and related transfer majors.",
+      "target": "CS32",
+      "score": 0.7438046215251738,
+      "recommendation": true,
+      "historicalMatch": false,
+      "targetDescription": "[Description] This course builds on the foundations introduced in CMPSC 16 and CMPSC 24. We will explore CMPSC 24 with a grade of C or better.\n\n[Course Outcomes] By the end of this course, you will: 1. Understand use of object-oriented programming and appreciate its value compared to procedural programming 2. Enhance your knowledge about the C++ programming language by learning some advanced 3. Learn some CS algorithm topics including sorting and hashing 4. Explain how modern operating systems manage processes and threads on multicore hardware, and design correct and efficient concurrent C programs using POSIX threads by reasoning about execution context, shared memory, synchronization, and performance trade-offs 5. Develop skills to identify and fix issues with your code by means of debugging and memory handling tools, and test-driven development Week Date Lecture Topics you learn taught here, you need to develop an intuition for them, so I suggest (1) prototyping your solutions constantly, (2) testing your understanding, and (3) refining your understanding when you change your design/approach/code/etc. Writing a lot of code this way will help you build an understanding on when and how to apply the techniques you learn in this class. Debugging memory bugs (or bugs in general) ca"
+    },
+    {
+      "key": "Las Positas College|CS 1",
+      "institution": "Las Positas College",
+      "course": "CS 1",
+      "title": "Computing Fundamentals I",
+      "description": "Introduction to programming and problem-solving using C++. Problem solving techniques and algorithms; program design, development, style, testing and debugging. C++ syntax covered includes: variables; data types; operators and expressions; control structures; library and user-defined functions; basic file input/output; binary file input/output; arrays; vectors; abstract data types including user-defined data structures and enumerated data types. (",
+      "target": "CS16",
+      "score": 0.9388859077240719,
+      "recommendation": true,
+      "historicalMatch": true,
+      "targetDescription": "[Description] Prerequisite: CMPSC 8 with a grade of C or better, or 4 or 5 score on AP CS. This is an intermediate class in computer science that will cover the basic building blocks for solving problems using computers. Specifically, you will learn how to use computational abstractions to solve problems and how to translate these computational abstractions into C++ programs. It’s assumed that you’ve taken both MATH 3A and CS 8/ENG 3 already and that you are familiar with introductory topics on computers and programming (e.g., AP CS). Learning how to program requires time, perseverance, and consistent practice: exactly like practicing a musical instrument, a field sport, or cooking a gourmet meal. There’s a science behind programming, but it is also about technique - and that requires you to “get your hands dirty” and practice, practice, and then practice some more! You are bound to make mistakes - and that’s ok because you will learn from them. Making mistakes means you are learning! Do not be afraid of trying something that you initially have no clue about! Remember that practicing early and often will make you a better programmer in the end. This means that you should not procrastinate and wait until the last moment to do your assignments and homework… but you knew that alread"
+    },
+    {
+      "key": "College of the Siskiyous|CSCI 2010",
+      "institution": "College of the Siskiyous",
+      "course": "CSCI 2010",
+      "title": "Discrete Structures",
+      "description": "This is an introduction to the discrete structures used in Computer Science, with an emphasis on their applications. Topics covered include functions, relations and sets, basic logic, proof techniques, basics of counting, graphs and trees, and discrete probability.",
+      "target": "CS16",
+      "score": 0.020799213967617972,
+      "recommendation": false,
+      "historicalMatch": false,
+      "targetDescription": "[Description] Prerequisite: CMPSC 8 with a grade of C or better, or 4 or 5 score on AP CS. This is an intermediate class in computer science that will cover the basic building blocks for solving problems using computers. Specifically, you will learn how to use computational abstractions to solve problems and how to translate these computational abstractions into C++ programs. It’s assumed that you’ve taken both MATH 3A and CS 8/ENG 3 already and that you are familiar with introductory topics on computers and programming (e.g., AP CS). Learning how to program requires time, perseverance, and consistent practice: exactly like practicing a musical instrument, a field sport, or cooking a gourmet meal. There’s a science behind programming, but it is also about technique - and that requires you to “get your hands dirty” and practice, practice, and then practice some more! You are bound to make mistakes - and that’s ok because you will learn from them. Making mistakes means you are learning! Do not be afraid of trying something that you initially have no clue about! Remember that practicing early and often will make you a better programmer in the end. This means that you should not procrastinate and wait until the last moment to do your assignments and homework… but you knew that alread"
+    },
+    {
+      "key": "College of the Desert|CS 007A",
+      "institution": "College of the Desert",
+      "course": "CS 007A",
+      "title": "Computer Science I CS 007a",
+      "description": "This course is an introduction to computer programming and is designed primarily for computer science and related transfer majors. Its main objective is to teach principles and practices of computer science, but students will also engage in problem solving using the C++ programming language. Topics include structured procedural programming with program control structures (sequence, selection, iteration), modular program structures (functions and parameter passing), data types (primitive types, arrays, files and structures) and an intro to object-oriented programming. Schedule Description An introduction to computer programming using the C++ language for students with no programming experience. Prerequisite: MATH 005 Lecture Units 3 Lecture Semester Hours 54 Lab Units 1 Lab Semester Hours 54 In-class Hours 108 CS 007A: Computer Science I 2 Out-of-class Hours 108 Total Course Units 4 Total Semester Hours 216 Prerequisite Course(s) MATH 005 Required Text and Other Instructional Materials Resource Type Book Open Educational Resource No Author Gaddis, Tony Title Starting Out with C++ from Control Structures to Objects Edition 9th Publisher Pearson Year 2018 College Level Yes ISBN # 9780134498379 Resource Type Book Open Educational Resource No",
+      "target": "CS32",
+      "score": 0.5389848276201762,
+      "recommendation": true,
+      "historicalMatch": false,
+      "targetDescription": "[Description] This course builds on the foundations introduced in CMPSC 16 and CMPSC 24. We will explore CMPSC 24 with a grade of C or better.\n\n[Course Outcomes] By the end of this course, you will: 1. Understand use of object-oriented programming and appreciate its value compared to procedural programming 2. Enhance your knowledge about the C++ programming language by learning some advanced 3. Learn some CS algorithm topics including sorting and hashing 4. Explain how modern operating systems manage processes and threads on multicore hardware, and design correct and efficient concurrent C programs using POSIX threads by reasoning about execution context, shared memory, synchronization, and performance trade-offs 5. Develop skills to identify and fix issues with your code by means of debugging and memory handling tools, and test-driven development Week Date Lecture Topics you learn taught here, you need to develop an intuition for them, so I suggest (1) prototyping your solutions constantly, (2) testing your understanding, and (3) refining your understanding when you change your design/approach/code/etc. Writing a lot of code this way will help you build an understanding on when and how to apply the techniques you learn in this class. Debugging memory bugs (or bugs in general) ca"
+    }
+  ],
+  "metrics": {
+    "courses": 628,
+    "colleges": 116,
+    "pooledF1": 0.872,
+    "withinDistributionF1": 0.926,
+    "source": "Updated docs/cv.tex; different evaluation scopes."
+  }
+}

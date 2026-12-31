@@ -1,0 +1,77 @@
+{
+  "stages": [
+    {
+      "id": "normal",
+      "label": "Normal activity",
+      "time": "0:00",
+      "description": "Messaging and other active use remain available."
+    },
+    {
+      "id": "detect",
+      "label": "Reels detected",
+      "time": "0:01",
+      "description": "Classifier confidence must be at least 0.90 for three consecutive detections."
+    },
+    {
+      "id": "vibration",
+      "label": "Vibration",
+      "time": "3:00",
+      "description": "Pilot threshold: 180 seconds. Vibration stage: 5 seconds."
+    },
+    {
+      "id": "sound",
+      "label": "Sound + vibration",
+      "time": "3:05",
+      "description": "Sound stage: 10 seconds. This browser demonstration stays silent."
+    },
+    {
+      "id": "puzzle",
+      "label": "Puzzle required",
+      "time": "3:15",
+      "description": "If scrolling continues, a puzzle must be resolved."
+    }
+  ],
+  "timingNote": "Manual step-through, not a real-time recording. Pilot thresholds come from the source comment and poster; the current Swift checkout uses 8-second / 3-second testing values. No Instagram activity is captured.",
+  "logs": [
+    {
+      "label": "Vibration",
+      "count": 5
+    },
+    {
+      "label": "Sound",
+      "count": 6
+    },
+    {
+      "label": "Puzzle",
+      "count": 3
+    },
+    {
+      "label": "Other ending",
+      "count": 2
+    }
+  ],
+  "sample": {
+    "participants": 5,
+    "days": "1–2",
+    "sessions": 16
+  },
+  "interviews": [
+    {
+      "id": "P1",
+      "quote": "Just having Unreel installed made me more aware of when I opened Instagram, even before it ever buzzed.",
+      "source": "Native-app research poster"
+    },
+    {
+      "id": "P2",
+      "quote": "The harsher sound worked way better than the default tone. I left almost right away when that one played.",
+      "source": "Native-app research poster"
+    },
+    {
+      "id": "P3",
+      "quote": "I only hit the puzzle once, but it definitely worked. Usually the sound was enough before I got that far.",
+      "source": "Native-app research poster"
+    }
+  ],
+  "substitution": "Some participants switched to other short-form video apps. Lower recorded Instagram use therefore did not necessarily mean lower overall short-form video consumption.",
+  "substitutionSource": "Researcher-provided interview synthesis in the redesign brief; no additional interview transcript is released."
+}

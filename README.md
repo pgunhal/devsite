@@ -38,4 +38,8 @@ The live website is https://pgunhal.github.io/. Source lives in `pgunhal/devsite
 
 ## UCSC portfolio
 
-The dedicated page at `/ucsc-portfolio/` is implemented in `src/app/ucsc-portfolio/page.jsx`. It keeps the homepage intact. Its images and writing sample are in `public/portfolio/`; the Unreel presentation photograph is reused from `public/images/`. The reading-tool screenshot comes from the project README. The HAX illustration is Figure 2 of the public arXiv paper; no private chess-tutor deployment or screenshot is included. Unreel interface and system diagrams are rendered from `insta-research/Scripts/poster.pdf`. The coverage figure is rendered from page 12 of the supplied CCSC manuscript. The user confirmed submission to CCSC Southwest 2027 and leadership of its research and writing. Update the manuscript status when a decision arrives.
+`/ucsc-portfolio/` is a light research console with three interactive exhibits: HAX, computing education, and Unreel. Its components are in `src/components/portfolio/`; its scoped stylesheet is `src/app/ucsc-portfolio/console.css`. The academic homepage is unchanged.
+
+Research presentation data lives in `src/data/portfolio/`. `scripts/export-portfolio-data.py` exports sanitized aggregates and saved benchmark examples from the local research checkouts; see [the implementation report](docs/ucsc-portfolio-implementation.md) for source inventory, conversion commands, limitations, media counts, and checks. Downloadable copies of these data are in `public/portfolio/data/`.
+
+The CCSC writing sample remains unchanged and submitted to CCSC Southwest 2027. The updated CV source is compiled into `public/cv.pdf`. Neither raw participant material nor the private chess-tutor deployment is published.

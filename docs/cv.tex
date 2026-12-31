@@ -18,12 +18,8 @@
 \ifdefined\pdfglyphtounicode\IfFileExists{glyphtounicode.tex}{\input{glyphtounicode}}{}\fi
 \ifdefined\pdfgentounicode\pdfgentounicode=1\fi
 
-
-\addtolength{\oddsidemargin}{-0.35in}
-\addtolength{\evensidemargin}{-0.35in}
-\addtolength{\textwidth}{0.7in}
-\addtolength{\topmargin}{-0.45in}
-\addtolength{\textheight}{0.8in}
+% General PhD CV for Northwestern, Georgia Tech, and CU Boulder
+\usepackage[margin=1in]{geometry}
 \setlength{\footskip}{28pt}
 \pagestyle{fancy}
 \fancyhf{}
@@ -39,13 +35,13 @@
 \setlength{\emergencystretch}{2em}
 \clubpenalty=10000
 \widowpenalty=10000
-\hypersetup{pdftitle={Pranav Gunhal -- Academic Curriculum Vitae (Education-Focused)},
+\hypersetup{pdftitle={Pranav Gunhal -- Academic Curriculum Vitae},
   pdfauthor={Pranav Gunhal},
-  pdfsubject={Graduate School of Education PhD Application CV}}
+  pdfsubject={PhD Application Curriculum Vitae}}
 
 \titleformat{\section}{\scshape\raggedright\large}{}{0em}{}[
   \color{black}\titlerule]
-\titlespacing*{\section}{0pt}{11pt}{6pt}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
 
 \newcommand{\resumeItem}[1]{\item\small{#1}}
 \newcommand{\resumeSubheading}[4]{%
@@ -67,10 +63,10 @@
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}}
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 \newcommand{\resumeSubHeadingListStart}{%
-  \begin{itemize}[leftmargin=0.12in,label={},itemsep=7pt,topsep=2pt,parsep=0pt]}
+  \begin{itemize}[leftmargin=0.12in,label={},itemsep=4pt,topsep=1pt,parsep=0pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{%
-  \begin{itemize}[leftmargin=0.17in,itemsep=2pt,topsep=3pt,parsep=0pt]}
+  \begin{itemize}[leftmargin=0.17in,itemsep=1pt,topsep=2pt,parsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}}
 \newcommand{\fillin}[1]{\textit{[#1]}}
 \newcommand{\cvpub}[1]{\item\small #1}
@@ -81,7 +77,7 @@
   \textbf{\Huge Pranav Gunhal}\\[4pt]
   \small Santa Barbara, CA $|$ 669-270-9176 $|$
   \href{mailto:pgunhal@ucsb.edu}{\underline{pgunhal@ucsb.edu}}\\[3pt]
-  \href{https://pgunhal.github.io}{\underline{pgunhal.github.io}} $|$
+  \href{https://pgunhal.netlify.app}{\underline{pgunhal.netlify.app}} $|$
   \href{https://linkedin.com/in/pranav-gunhal}{\underline{linkedin.com/in/pranav-gunhal}} $|$
   \href{https://github.com/pgunhal}{\underline{github.com/pgunhal}}
 \end{center}
@@ -89,15 +85,29 @@
 \section{Education}
 \resumeSubHeadingListStart
   \resumeSubheading
-    {University of California, Santa Barbara}{2024 -- June 2027}
-    {Bachelor of Science (B.S.) in Computer Science, Minor in Education Studies}{Santa Barbara, CA}
+    {University of California, Santa Barbara}{Sep. 2024 -- Jun. 2027}
+   {\textbf{B.S. in Computer Science}, Minor in Education Studies}{Santa Barbara, CA}
   \resumeItemListStart
     \resumeItem{\textbf{GPA:} 3.96/4.00}
   \resumeItemListEnd
 \resumeSubHeadingListEnd
 
-\section{Research Interests}
-{\small My research lies at the intersection of human--AI interaction, intelligent user interfaces, and social computing. I combine behavioral modeling, machine learning, and human-centered methods to study how people understand, evaluate, and exercise control over intelligent systems, particularly in learning and decision-making contexts.}
+\section{Research Interests and Technical Skills}
+{\small
+\textbf{Research Interests:} Human--AI interaction,
+computational user modeling, intelligent tutoring systems,
+adaptive AI scaffolding, learning sciences,
+human-centered AI, and learner agency.\\
+\textbf{Research Methods:} Behavioral modeling,
+multimodal data analysis, machine learning,
+natural language processing, causal attribution,
+human-subjects studies, and qualitative interviews.\\
+\textbf{ML Frameworks:} PyTorch, TensorFlow,
+scikit-learn, XGBoost, LightGBM, Hugging Face.\\
+\textbf{Programming and Development:} Python,
+C++, Java, JavaScript, React,
+FastAPI, SQL, Firebase.
+}
 
 \section{Research Experience}
 \resumeSubHeadingListStart
@@ -108,18 +118,44 @@
 \resumeItemListStart
 \resumeItem{Engineered move-level features from gaze, emotion estimates, chess state, and decision history across 1,100+ role-selection decisions from 21 participants, enabling multimodal prediction of human--AI role switching.}
 \resumeItem{Adapted Maia 2 to extract 1,024-dimensional board-state representations and benchmarked XGBoost, LightGBM, MLP, LSTM, and GRU models; the final behavioral model achieved PR-AUC~=~0.56 versus a 0.39 random baseline.}
+% \resumeItem{Built participant-held-out evaluation pipelines with move-level aggregation, feature ablations, threshold tuning, and leave-one-participant-out validation, exposing leakage from move-dependent features and improving the rigor of generalization estimates.}
+\resumeItem{Develop a Socratic LLM chess tutor and evaluation scenarios to test whether models identify flawed reasoning and ask guiding questions without revealing solutions.}
 
-\resumeItem{Built participant-held-out evaluation pipelines with move-level aggregation, feature ablations, threshold tuning, and leave-one-participant-out validation, exposing leakage from move-dependent features and improving the rigor of generalization estimates.}
-\resumeItem{Developing an LLM-based chess tutor and benchmarking models for explanation quality, grounding in student reasoning, and adherence to conversational and pedagogical interaction constraints.}
+% \resumeItem{Audited gaze, emotion, and video pipelines across heterogeneous recording setups, identifying timestamp misalignment and cohort-specific camera effects that prevented unreliable modalities from being carried into the final analysis.}
+% \resumeItem{Analyzed gaze and interview data to examine how uncertainty, curiosity, and trust shape decisions to delegate control to AI.}
 \resumeItemListEnd
+
 \resumeSubheading
-  {Modeling Community College Transfer Pathways with Machine Learning}{Jan. 2026 -- Present}
+  {AI Scaffolding Tutor for Programming Education}
+  {Nov. 2026 -- Present}
+  {Undergraduate Researcher, Advisor: Prof. Nabeel Nasir}
+  {UC Santa Barbara}
+\resumeItemListStart
+  \resumeItem{Develop a VS Code-based AI tutoring system
+  that integrates instructor-provided starter code,
+  learning objectives, assignment instructions,
+  autograder tests, and assessment feedback.}
+
+  \resumeItem{Design staged instructional checkpoints
+  and prompt-based guardrails to guide students
+  through programming problems without directly
+  revealing solutions.}
+
+  \resumeItem{Build a local interaction-logging pipeline
+  to capture tutoring conversations and student
+  activity, supporting future studies of learning
+  progression, assistance-seeking behavior, and
+  independent performance on lab assessments.}
+\resumeItemListEnd
+
+
+\resumeSubheading
+  {Modeling Community College Transfer Pathways with Machine Learning}{Jan. 2026 -- Nov. 2026}
   {Undergraduate Researcher, Advisors: Prof. Nabeel Nasir, Prof. Phill Conrad}{UC Santa Barbara}
 \resumeItemListStart
-  \resumeItem{Built a course-articulation benchmark spanning 598 CS courses from 116 California community colleges, representing titles, descriptions, and Course Outlines of Record with BGE-large embeddings to study transfer prediction from publicly available data.}
-  \resumeItem{Developed Cross-Institutional Consensus (CIC), augmenting pairwise similarity with features derived from previously approved transfer pathways; across 20 repeated splits, CIC achieved F1~=~0.926 and significantly outperformed pairwise baselines.}
+  \resumeItem{Built a course-articulation benchmark spanning 628 CS courses from 116 California community colleges, representing titles, descriptions, and Course Outlines of Record with BGE-large embeddings to study transfer prediction from publicly available data.}
+  \resumeItem{Developed Cross-Institutional Consensus (CIC), augmenting pairwise similarity with previously approved transfer pathways; achieved pooled F1~=~0.872 and within-distribution F1~=~0.926.}
   \resumeItem{Deployed the modeling pipeline as an internal UCSB CS articulation tool that predicts likely course equivalencies from course descriptions to support departmental articulation review.}
-  \resumeItem{Designing an articulation-aware course-design framework that performs topic-level counterfactual analysis to estimate how adding or removing curricular content changes predicted transfer equivalencies.}
 \resumeItemListEnd
 \resumeSubheading
   {Evaluating Faithfulness of Large Language Models}{Jun. 2026 -- Aug. 2026}
@@ -143,9 +179,9 @@
 {College Admissions Stress in Online Communities}{Apr. 2026 -- Present}
   {Undergraduate Researcher, Advisor: Prof. Jason Duque}{UC Santa Barbara}
 \resumeItemListStart
- \resumeItem{Developing a longitudinal computational study of college-admissions discourse across Reddit communities including r/ApplyingToCollege and r/CollegeResults, constructing a taxonomy of perceived success and failure around prestige, financial aid, peer comparison, parental expectations, major fit, and personal values.}
+ \resumeItem{Develop a longitudinal computational study of college-admissions discourse across Reddit communities including r/ApplyingToCollege and r/CollegeResults, constructing a taxonomy of perceived success and failure around prestige, financial aid, peer comparison, parental expectations, major fit, and personal values.}
 \resumeItem{Built NLP pipelines using semantic clustering, topic modeling, sentiment and emotion classification, and temporal analysis to identify recurring admissions-outcome narratives and quantify how their prevalence and emotional framing change across the application cycle.}
-\resumeItem{Triangulated large-scale discourse patterns with student interviews to examine how online communities, peer validation, and individual priorities mediate whether objectively similar admissions outcomes are experienced as success, disappointment, or stress.}
+\resumeItem{Design complementary student interviews to examine how online communities, peer validation, and individual priorities shape perceptions of admissions success, disappointment, and stress.}
 \resumeItemListEnd
 \resumeSubheading
   {Supply Chains and E-Waste Flow of Electronics}{Jan. 2025 -- Mar. 2026}
@@ -157,17 +193,15 @@
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 
-
-
 \section{Publications}
 
-\begin{enumerate}[leftmargin=0.27in,label={[\arabic*]},itemsep=6pt,topsep=2pt]
+\begin{enumerate}[leftmargin=0.27in,label={[\arabic*]},itemsep=4pt,topsep=1pt]
 
   \cvpub{{Understanding Role Switching in Human--AI Collaboration through Multimodal Behavioral Signals.}
 Nargund, A. A., Caetano, A., Yang, K. S., Liu, R. Y.,
 \textbf{Gunhal, P.}, Tezaur, P., Shrestha, K., Pan, Q.,
 Höllerer, T., \& Sra, M.
- \textit{ACM IUI 2027}, 2026.}
+ \textit{ACM IUI 2027}. Accepted, forthcoming.}
 
 
   \cvpub{{Tracing the Computer System Supply Chain.}
@@ -187,20 +221,20 @@ Höllerer, T., \& Sra, M.
 \end{enumerate}
 
 
-\section{Manuscripts and Works in Progress}
+\section{Manuscripts submitted and in preparation}
 
-\begin{enumerate}[leftmargin=0.27in,label={[\arabic*]},itemsep=6pt,topsep=2pt]
+\begin{enumerate}[leftmargin=0.27in,label={[\arabic*]},itemsep=4pt,topsep=1pt]
   \cvpub{{Predicting Course Articulation with Cross-Institutional Consensus Using Publicly Available Data.}
   \textbf{Pranav Gunhal}, Noah Revell, Phill Conrad, Nabeel Nasir.
-  Manuscript in preparation for submission to \textit{ItiCSE 2027}.}
+  Manuscript in preparation for submission to \textit{ACM ITiCSE 2027}.}
 
   \cvpub{{Designing for Transfer: Predicting Articulation Outcomes from Curricular Changes.}
 \textbf{Pranav Gunhal}, Nabeel Nasir.
-Manuscript in preparation for submission to \textit{CCSC Southwest 2027}.}
+Manuscript submitted to \textit{CCSC Southwest 2027}.}
 
   \cvpub{{Mixed Signals: A Systematic Review of Algorithmic Personalization and User Control in TikTok's Mental Health Content.}
   \textbf{Pranav Gunhal}.
-  Manuscript in preparation for submission to \textit{ACM WebSci 2027}.}
+  Manuscript in preparation for submission to \textit{ACM CSCW 2027}.}
 
   \cvpub{{Evaluating Attribution and Instruction Faithfulness of Large Language Models.}
   \textbf{Pranav Gunhal}, Siyuan Fan, Zhe Yu.
@@ -212,11 +246,15 @@ Manuscript in preparation for submission to \textit{CCSC Southwest 2027}.}
 
 \section{Posters and Presentations}
 
-\begin{enumerate}[leftmargin=0.27in,label={[\arabic*]},itemsep=6pt,topsep=2pt]
+\begin{enumerate}[leftmargin=0.27in,label={[\arabic*]},itemsep=4pt,topsep=1pt]
 
-\cvpub{{ML-Driven Course Articulation for California Community Colleges.}
+\cvpub{{ML-Driven Course Articulation for California
+Community Colleges.}
 \textbf{Pranav Gunhal}, Annika Damstedt.
-Poster presented at the \textit{19th CCSC Southwest Region Conference}, University of California, Riverside, 2026;
+Poster presented at the \textit{19th Annual Southwestern
+Conference of the Consortium for Computing Sciences
+in Colleges (CCSC)}, University of California,
+Riverside, 2026;
 \textbf{3rd Place, Best Poster Award}.}
 
 \cvpub{{Benchmarking Attribution Faithfulness in LLMs for PII Detection.}
@@ -229,9 +267,13 @@ Rochester Institute of Technology, 2026.}
 Poster presented at the \textit{35th Annual RIT Undergraduate Research Symposium},
 Rochester Institute of Technology, 2026.}
 
-  \cvpub{{Suffix-Aware AI-Driven Pronunciation Evaluation for Kannada Language Learning in Diaspora Student Education.}
-  \textbf{Pranav Gunhal}.
-  Oral presentation at \textit{KEIS 2025}, Seshadripuram College; \textbf{Best Paper Presentation.}}
+\cvpub{{Suffix-Aware AI-Driven Pronunciation Evaluation
+for Kannada Language Learning in Diaspora Student Education.}
+\textbf{Pranav Gunhal}.
+Oral presentation at the \textit{International Conference on
+Knowledge Engineering and Information Systems (KEIS 2025)},
+Seshadripuram College;
+\textbf{Best Paper Presentation Award}.}
 
 \end{enumerate}
 
@@ -242,14 +284,6 @@ Rochester Institute of Technology, 2026.}
 
 \section{Technical Experience}
 \resumeSubHeadingListStart
-
-\resumeSubheading
-  {GPU-Accelerated Static Timing Analysis}{Sept. 2026 -- Present}
-  {ChipAgents -- UCSB CS Capstone Project}{Santa Barbara, CA}
-\resumeItemListStart
-  \resumeItem{Developing a CUDA-based static timing analysis pipeline that converts OpenSTA timing graphs into GPU-friendly representations and parallelizes timing propagation across topological levels.}
-  \resumeItem{Implementing and validating GPU kernels for arrival-time and required-time propagation, slack computation, and critical-path recovery against CPU/OpenSTA reference results.}
-\resumeItemListEnd
 
 \resumeSubheading
   {Software Engineer}{Jan. 2026 -- Apr. 2026}
@@ -273,7 +307,7 @@ Rochester Institute of Technology, 2026.}
   {Kannada Kali Learning Platform}{Jan. 2024 -- Sept. 2026}
   {Bay Area Kannada Kali}{Cupertino, CA}
 \resumeItemListStart
-  \resumeItem{Built and iteratively redesigned a Kannada learning platform from scratch for 400+  students, from a reading tool to a structured system for guided practice, randomized comprehension assessment, retries, and longitudinal progress tracking.}
+  \resumeItem{Built and iteratively redesigned a Kannada learning platform from scratch for 100+  students, from a reading tool to a structured system for guided practice, randomized comprehension assessment, retries, and longitudinal progress tracking.}
   \resumeItem{Engineered the React/Firebase assessment infrastructure with authenticated student/teacher workflows, personalized question banks, difficulty-aware assignment, server-verified reading time, Cloud Function grading, and roster-level gradebook analytics.}
   \resumeItem{Developed a real-time Kannada pronunciation-feedback system using streaming speech-to-text, phoneme- and suffix-aware features, and a lightweight MLP, achieving RMSE~=~0.121 and end-to-end pronunciation feedback in under 600\,ms.}
 \resumeItemListEnd
@@ -281,28 +315,58 @@ Rochester Institute of Technology, 2026.}
 \resumeSubHeadingListEnd
 
 
-
-
-\section{Leadership and Service}
+\section{Teaching and Mentoring Experience}
 \resumeSubHeadingListStart
-
 \resumeSubheading
-  {President}{Sep. 2024 -- Present}
-  {SBHacks}{Santa Barbara, CA}
+  {Student Teacher, Elementary and Middle School Mathematics}{Winter 2026; Fall 2026}
+  {UCSB Department of Education -- ED 128 and ED 130}{Santa Barbara, CA}
 \resumeItemListStart
-  \resumeItem{Lead UCSB's 24-hour collegiate hackathon for 400+ participants, overseeing cross-functional teams spanning logistics, sponsorships, marketing, design, and technical operations.}
-  \resumeItem{Manage external partnerships and fundraising, securing approximately \$40,000 in sponsorships to support event programming, prizes, infrastructure, and participant experience.}
+  \resumeItem{Supported first-grade and seventh- and eighth-grade mathematics instruction through supervised classroom placements, including small-group work, individualized support, and mathematical discussion.}
+  \resumeItem{Designed and facilitated learning activities emphasizing conceptual understanding, graphical representations, and students' mathematical reasoning.}
 \resumeItemListEnd
 
 \resumeSubheading
-  {Secretary--General and Chair}{Jan. 2023 -- Present}
-  {Model United Nations at UCSB, Future We Want MUN}{Santa Barbara, CA / International}
+  {Undergraduate Learning Assistant, CMPSC 176A, CMPSC 64}{Fall 2026; Winter 2026}
+  {UC Santa Barbara -- Department of Computer Science}{Santa Barbara, CA}
 \resumeItemListStart
-  \resumeItem{Chaired 10+ committees on technology policy, artificial intelligence, education, digital wellbeing, and related global issues, facilitating structured debate and negotiation for secondary and university delegates.}
-  \resumeItem{Led committees of 150+ delegates and led workshops at the United Nations headquarters through Future We Want Model United Nations; also helped organize GauchoMUN and SBIMUN conferences serving 200+ participants over multiple years.}
+  \resumeItem{Hold office hours for undergraduate computer networking, helping students with course concepts and laboratory assignments.}
+  \resumeItem{Collaborate in weekly instructional planning meetings, help develop lab examinations, and provide feedback on teaching materials and assessments.}
 \resumeItemListEnd
 
+\resumeSubheading
+  {Undergraduate Peer Mentor, INSPIRE}{Sep. 2025 -- Present}
+  {UC Santa Barbara -- College of Engineering}{Santa Barbara, CA}
+\resumeItemListStart
+  \resumeItem{Mentor first-year engineering students through an NSF-funded program serving first-generation and income-eligible undergraduates; help students navigate coursework, campus resources, and the transition to college.}
+  \resumeItem{Provide individual guidance on connecting with faculty, pursuing research and internships, and navigating academic and personal challenges.}
+\resumeItemListEnd
+
+% \resumeSubheading
+%   {STEM Instructor}{May. 2025 -- Aug. 2025}
+%   {Young Gates}{}
+% \resumeItemListStart
+%   \resumeItem{Designed and taught hands-on robotics, science, and programming workshops for elementary and middle school students.}
+%   \resumeItem{Adapted project-based instruction for students with varying levels of STEM experience and learning needs.}
+% \resumeItemListEnd
+
+\resumeSubheading
+  {Kannada Language Instructor}{Sep. 2018 -- May 2025}
+  {Bay Area Kannada Kali}{Cupertino, CA}
+\resumeItemListStart
+  \resumeItem{Taught weekly Kannada literacy and language classes for heritage-language learners, adapting lessons to different proficiency levels and home-language exposure.}
+  \resumeItem{Developed learning activities incorporating reading comprehension, storytelling, and vocabulary practice.}
+\resumeItemListEnd
 \resumeSubHeadingListEnd
 
+
+% \section{Honors and Awards}
+% \begin{tabularx}{\linewidth}{@{}Xr@{}}
+% \small \textbf{Dean's Honors}, UC Santa Barbara
+%   & \small 2024--2026 \\[3pt]
+% \small \textbf{3rd Place, Best Poster Award},
+%   CCSC Southwestern Conference & \small 2026 \\[3pt]
+% \small \textbf{Best Paper Presentation Award},
+%   KEIS & \small 2025
+% \end{tabularx}
 
 \end{document}

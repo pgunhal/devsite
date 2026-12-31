@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "file": "assist-scraper/11_26_missing_ccsc/ccsc_release/results/topic_inventory.csv",
+      "sha256": "60ed15151a19ae38a3054204985c320d5a8ce19d25990a01778e4ff792f84df3"
+    },
+    {
+      "file": "assist-scraper/11_26_missing_ccsc/ccsc_release/results/mean_coverage.csv",
+      "sha256": "78794e61f7e3d635b69d3ae226a85acb67abd4f6f90f5c1e21430d6f8f10ea7c"
+    },
+    {
+      "file": "assist-scraper/11_26_missing_ccsc/ccsc_release/results/topic_prevalence.csv",
+      "sha256": "587f67766cce144f7a52ca7a78c090bd7a9bd5ca049f4b009231c546c832afbd"
+    },
+    {
+      "file": "assist-scraper/11_26_missing_ccsc/ccsc_release/results/cohort_verification.csv",
+      "sha256": "b15b0802ef0daef77e4aa6553d41e423cdc842fa47234f8cc4413b9320d49bfa"
+    },
+    {
+      "file": "assist-scraper/data_online_models/outputs/shared_subset_pairwise_12_random_fast_predictions_course_holdout_course_final.csv",
+      "sha256": "e1d56d6cee86124c6810da2d5d83030569ba232b578745d5122b78b09fdb6dae"
+    },
+    {
+      "file": "ucsb-articulation-app/artifacts/courses.csv",
+      "sha256": "fe951b1d9d6432e469c061478b598a2a1595414c2c9712826cc4628a72cc9809"
+    },
+    {
+      "file": "ucsb-articulation-app/artifacts/metadata.json",
+      "sha256": "d812248a79103dfcea4598165e6402c3dd7dbabd67a9f57c5b6a94db7f0e381d"
+    },
+    {
+      "file": "HAX chess tutor/chesscoach/results/single_turn_followup/first_turn_replies.json",
+      "sha256": "27b2922c4fb1b0f688952c729ef7c520534da81eac2f9b6d871ead040c707f95"
+    },
+    {
+      "file": "hal-chess-ai-repro/handoff_surprise_integration/data/results/ablation_full_summary.csv",
+      "sha256": "30932cfd36fd2b711f1f3829c36f168d5ff32881f3f973247e34b65fbc5c75ec"
+    },
+    {
+      "file": "hal-chess-ai-repro/handoff_surprise_integration/data/results/ablation_neither_summary.csv",
+      "sha256": "3fd131884b5bc9afb233acd977e61bac1a5645b44c484008f965d346752d9105"
+    },
+    {
+      "file": "hal-chess-ai/video_model_results_summary.md",
+      "sha256": "cda124fe7bc3ad58eec04a0c1e1c4d56e6e98efc6406ca571cc7cac07acd729f"
+    },
+    {
+      "file": "hal-chess-ai/deep_learning_results_deck.md",
+      "sha256": "f06e6728a1ee5308a928dfe6c430c5f97fcc786bd99e42432fe857c9475ed878"
+    },
+    {
+      "file": "HAX chess tutor/chesscoach/results/single_turn_followup/position_reference.md",
+      "sha256": "b622366b6604d583f675f5f8f9a81eff82e60c45f45e2f651fc111aa55a5f575"
+    },
+    {
+      "file": "insta-research/Scripts/poster.pdf",
+      "sha256": "57d8c0644d05b8e91aca4e38d07afe52b62e912a0f697726ebdc12ad43501626"
+    },
+    {
+      "file": "insta-research/unreel/UnreelBroadcast/SampleHandler.swift",
+      "sha256": "bce615df3ffe880e8f0b03e05c8f1c62b03399d3fe08fe4d81fed11164b85dfa"
+    },
+    {
+      "file": "devsite/docs/cv.tex",
+      "sha256": "f8fb7fdb47767eed3b7cdfd4d2d692384a6895b51ab2fc89b1efd9a00b4d567d"
+    }
+  ],
+  "notes": [
+    "No HAX participant-level source records or videos exported.",
+    "Tutor examples are saved model responses to constructed benchmark prompts.",
+    "CCSC values are aggregated published-document matches, checked against source mean tables.",
+    "Faculty examples are precomputed predictions with public course descriptions; no live faculty portal access.",
+    "Unreel log counts and anonymized quotes come from the native-app poster.",
+    "The course-design video/report belong to the earlier team social-accountability prototype, not the native feasibility study."
+  ]
+}
