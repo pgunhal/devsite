@@ -1,29 +1,5 @@
 {
   "fen": "5r1k/pp5p/6r1/2pBPp1q/2P2P2/P1Q4P/1P2bP1K/4R3 w - - 1 1",
-  "positions": [
-    {
-      "fen": "5r1k/pp5p/6r1/2pBPp1q/2P2P2/P1Q4P/1P2bP1K/4R3 w - - 1 1",
-      "label": "Before the decision",
-      "human": "Select a piece type",
-      "ai": "Choose a legal move",
-      "switched": null
-    },
-    {
-      "fen": "5r1k/pp5p/4P1r1/2pB1p1q/2P2P2/P1Q4P/1P2bP1K/4R3 b - - 0 1",
-      "label": "After e6+",
-      "human": "Choose the move",
-      "ai": "Select a piece type",
-      "switched": null
-    },
-    {
-      "fen": "5r1k/pp4rp/4P3/2pB1p1q/2P2P2/P1Q4P/1P2bP1K/4R3 w - - 1 2",
-      "label": "After …Rg7",
-      "human": "Select a piece type",
-      "ai": "Choose a legal move",
-      "switched": null
-    }
-  ],
-  "positionNote": "Reconstructed role-allocation examples using a saved benchmark position and legal continuation. These are not participant decisions. Actual switch labels, per-person features, and per-position predictions are not released here.",
   "models": [
     {
       "name": "Behavioral model (published study)",

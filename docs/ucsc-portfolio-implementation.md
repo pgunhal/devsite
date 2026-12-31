@@ -22,15 +22,14 @@ The supplied brief replaces the earlier static portfolio with exactly three exhi
 
 Implementation order: establish the scoped workstation and normal navigation; build a manual native-app intervention sequence; export frozen curriculum measurements and saved faculty cases; add the HAX board, reconstructed decision timeline, scope-aware model table, and saved tutor responses; verify integration and publish.
 
-## Implemented interactions
+## Current presentation (simplified after review)
 
-- Conventional anchor navigation plus an optional command line (`projects`, `open hax`, `open curriculum`, `open unreel`, `papers`). Slash focuses the command input; it is not required for navigation.
-- HAX: selectable positions, keyboard arrow navigation on the board, explicit unavailable fields for unreleased participant data, model-family filters, separate Socratic scenarios and model selectors. Benchmark outputs are read from saved files, never generated on demand.
-- CCSC: CS16/24/32, Fall 2024/2026, and description/SLO/COR selectors. A topic selection compares exact source counts. Means and bootstrap intervals are precomputed, not recalculated statistically in the browser.
-- ITiCSE: five saved course comparisons with public text, historical pair labels, recommendation scores, and the distinction between pooled and within-distribution evaluation.
-- Unreel: manual stages, visual vibration/sound indications, stop/reset actions, and an example arithmetic puzzle. No screen recording, native alarm, network model call, or device permission request.
-- Log/interview evidence toggle separates session resolution from broader behavioral interpretation. App substitution is an author-provided interpretation in the redesign brief; no fabricated transcript or quotation is attached to it.
-- Prominent writing sample and updated CV. Original source images, poster, public earlier report/repository, and downloadable sanitized data remain accessible.
+- A name, one-line interests, three retained project graphics, and visible links to publications, writing sample, and CV. The terminal, command shortcut, numbered exhibit branding, and media-count footer are removed.
+- HAX presents one static benchmark board, three representative results, and one genuine saved tutor interaction. The full six-row model comparison and exported benchmark responses remain available on request. No reconstructed decision timeline, participant-data inspector, study tabs, model filters, or model/scenario selectors remain.
+- CCSC retains course, syllabus, and document selectors. It defaults to four lowest- and four highest-coverage topics, with a clearly stated selection rule and an option to show every topic. The headline mean still uses the complete topic set. Source-inspection panels and clickable topic rows are removed.
+- ITiCSE is a smaller, expandable subsection retaining the five saved faculty-review examples, benchmark scope, and manuscript status.
+- Unreel retains its manual phone simulation, stage selection, stop/reset actions, and puzzle. Two findings appear directly beneath it: 11/16 session endings at vibration/sound, and interview-reported app switching. Evidence tabs, extra log charts, quote panels, and the embedded older prototype video are removed. The earlier team design remains linked as supplementary work.
+- Contributions and original materials remain accessible in short paragraphs and ordinary links. The writing sample is a direct PDF link with status and attribution.
 
 ## Data export and validation
 
@@ -42,13 +41,13 @@ cp src/data/portfolio/*.json public/portfolio/data/
 npm run build
 ```
 
-The exporter checks every topic-source mean against the frozen mean tables to numerical precision, validates the three legal chess snapshots with python-chess, selects only the intended saved model configurations, and records source hashes in `provenance.json`. Browser code reads JSON instead of running research models or statistics. No new runtime dependencies were added.
+The exporter checks every topic-source mean against the frozen mean tables to numerical precision, validates the saved benchmark position with python-chess, selects only the intended saved model configurations, and records source hashes in `provenance.json`. Browser code reads JSON instead of running research models or statistics. No new runtime dependencies were added.
 
 The JSON export includes public document aggregates, public course descriptions, aggregate model summaries, and constructed benchmark examples. Raw participant videos, individual decision records, gaze/timing records, private portal credentials, and deployment addresses are excluded. No unrelated research repository is modified.
 
 ## Deliberate limits and remaining data requirements
 
-1. **Actual participant decision replay:** no approved participant-level release was supplied. The role timeline is prominently marked reconstructed; actual switches, behavioral features, and individual predictions are not shown. A future approved export needs `{fen, humanRole, aiRole, actualSwitch, approvedFeatures, modelPrediction, provenance}` without participant IDs or timestamps.
+1. **Participant decision replay:** removed. The single board shows a saved constructed benchmark position and does not present participant observations. No raw participant release is needed for the current design.
 2. **Video comparison precision:** the saved exploratory report gives `< 0.600 F1` for the video branch, not an exact aggregate. The UI preserves that bound. Other exploratory CSV results use different cohorts/splits and are not ranked against the published PR-AUC.
 3. **Tutoring:** saved synthetic-scenario replies and mechanical checks are available. No claims about human learning outcomes or deployment access are made.
 4. **Faculty portal:** the exhibit is a read-only saved comparison, not the deployed review system. Model scores are not articulation decisions. The five examples do not reproduce the whole benchmark.
@@ -58,13 +57,15 @@ The JSON export includes public document aggregates, public course descriptions,
 
 ## Media inventory
 
-Three interactive exhibits, all on the one portfolio URL. Four still-image artifacts: manuscript coverage figure, original native-app interface, original native-app architecture, and video cover. One video: 51.327 seconds. Two local research PDFs: writing sample and native poster. The original arXiv paper, public code repository, and earlier team report are supporting links. This is below the brief's stated still-image and video limits. No participant video or stock/generated illustration is used.
+Three primary projects on one portfolio URL. The current page embeds no video and no raster illustrations; it retains the chessboard, data chart, and phone simulation. Original still-image artifacts, the native poster, and research data remain linked. The earlier team prototype and its 51-second video are available through a supplementary external link. Two local research PDFs remain: writing sample and native poster. No participant video or stock/generated illustration is used.
 
 ## Checks
 
-- Production export, metadata and canonical route.
+- Production export, canonical route, and working internal/resource links.
 - Exact coverage means and unchanged writing-sample hash.
-- Browser navigation, command input, model/scenario selectors, course/source/version selectors, faculty comparisons, all intervention stages, incorrect/correct puzzle answers, reset, and evidence switching.
-- Desktop, 390px and 320px layouts; keyboard and reduced-motion behavior.
-- PDF, figure, video, and sanitized JSON links; no autoplay.
-- Homepage source unchanged; all new presentation styling scoped to the portfolio.
+- Three representative HAX results by default; all six available through native disclosure; tutor response matches its saved source verbatim.
+- Exactly eight topic bars initially; full-dataset expansion; all course/source/year controls; five saved faculty comparisons.
+- All phone stages, incorrect/correct puzzle answers, stop/reset, and both study findings without tab interaction.
+- Desktop, 390px and 320px layouts, keyboard operation, reduced motion, and no-JavaScript access to papers and supporting work.
+- No command interface, reconstructed inspector, numbered exhibit branding, embedded legacy video, or evidence tabs.
+- Homepage source and CV are unchanged by this simplification.
