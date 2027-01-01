@@ -88,7 +88,7 @@
 @media(max-width:540px){.portfolio-simple .portfolio-nav{align-items:start}.portfolio-simple .portfolio-nav nav{gap:.75rem}.portfolio-simple .review-controls,.portfolio-simple .document-pair,.portfolio-simple .tutor-example{grid-template-columns:1fr}.portfolio-simple .source-document{max-height:18rem}.portfolio-simple .rc-board{max-width:14rem}.portfolio-simple .pipeline-description{min-height:0}}
 @media(prefers-color-scheme:dark){.portfolio-simple .native-stage.stage-3 h3{color:#ffb5a8}}
 @media print{.portfolio-simple .source-document{max-height:none;overflow:visible}.portfolio-simple .review-controls,.portfolio-simple .topic-select{display:none}}
-.portfolio-simple .reels-demo{display:grid;grid-template-columns:320px 1fr;gap:1.5rem 2rem;align-items:center;margin:2rem 0}
+.portfolio-simple .reels-demo{display:grid;grid-template-columns:minmax(0,320px);gap:1rem;justify-content:center;margin:1.25rem 0 2rem}
 .portfolio-simple .reels-demo>figcaption{grid-column:1/-1;margin:0}
 .portfolio-simple .reels-phone{width:320px;max-width:100%;padding:7px;background:#090909;border:1px solid #414141;border-radius:32px;color:#fff;overflow:hidden;box-shadow:0 6px 22px #0002}
 .portfolio-simple .reels-status{display:flex;justify-content:space-between;padding:7px 15px 3px;font-size:10px}
@@ -140,7 +140,8 @@
 .portfolio-simple .reels-gate form p{min-height:20px;margin:0;color:#ffd4bb}
 .portfolio-simple .reels-paused{background:#181818;font-size:14px}
 .portfolio-simple .reels-paused h3{font-size:21px;margin-top:15px;font-weight:600}
-.portfolio-simple .reels-demo-controls p:first-child{font-size:1rem;line-height:1.6;margin-top:0}
+.portfolio-simple .reels-demo-controls{min-height:4.5em;display:flex;align-items:flex-end;color:var(--ink)}
+.portfolio-simple .reels-demo-controls p:first-child{font-size:.95rem;line-height:1.5;margin:0}
 .portfolio-simple .original-unreel img{max-width:32rem;margin-top:1.25rem}
 @media(max-width:650px){.portfolio-simple .reels-demo{grid-template-columns:1fr;justify-items:center;gap:1rem}.portfolio-simple .reels-demo-controls{width:100%;max-width:320px}.portfolio-simple .reels-phone{width:min(320px,100%)}.portfolio-simple .reels-demo>figcaption{max-width:320px}}
 @media(max-width:360px){.portfolio-simple .reels-window{height:400px}}
