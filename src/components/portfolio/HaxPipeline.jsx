@@ -77,10 +77,21 @@ export default function HaxPipeline(){
  return <div className="hax-case">
   <header className="research-case-header"><h2 id="hax-title">Human–AI chess: How do users collaborate with AI partners?</h2><p className="resource-links"></p></header>
   <div className="research-case-section"><h3>Research question</h3><p><em>Can gaze, timing and chess-state signals predict when people switch responsibilities with an AI partner?</em></p></div>
-  <div className="research-case-section"><h3>Summary</h3><p>In hand-and-brain chess, one partner selects a piece type and the other chooses its move. At UCSB's HAX Lab, our group studied how people switch between these roles with an AI partner and modeled those switches from behavioral and chess-state features, publishing our <a href="https://arxiv.org/abs/2509.20666v2">results</a> at ACM IUI 2027. Building on this, our group is designing a Socratic chess tutor, for which I design and benchmark LLM responses that question a player's moves without revealing answers.</p></div>
+  <div className="research-case-section"><h3>Summary</h3><p>In hand-and-brain chess, one partner selects a piece type and the other chooses its move. At UCSB's HAX Lab, our group studied how people switch between these roles with an AI partner and modeled those switches from behavioral and chess board features, publishing our <a href="https://arxiv.org/abs/2509.20666v2">results</a> at ACM IUI 2027. Building on this, our group is designing a Socratic chess tutor, for which I design and benchmark LLM responses that question a player's moves without revealing answers.</p></div>
   <div className="research-case-section"><h3>What I did</h3><p>I experimented with gaze, timing, video, and chess-embedding features to design and evaluate role-switch prediction models. I also designed scenarios and guidance rules for the Socratic tutor to deploy for our ongoing study.</p></div>
   <div className="research-case-section"><h3>Role switching - how it works</h3>
-   <figure className="hax-pipeline-figure"><figcaption><p>Maia2 is a neural chess model that represents each board position as a 1,024-dimensional embedding. Evaluating moves against the engine estimates the strength of a given position, while fragility measures how sensitive the position's evaluation is to move choice.</p><p>User features capture where players look, how widely their gaze is distributed across the board, and how long they focus on particular regions. Thinking time, remaining clock time, and previous role choices and switches provide additional context for predicting whether a player will switch roles.</p><p className="caption">Board: saved tutor benchmark, with the candidate Bxb7 marked.</p></figcaption><PipelineDiagram/><PipelineDiagram compact/></figure>
+   <figure className="hax-pipeline-figure"><PipelineDiagram/><PipelineDiagram compact/>
+   
+   
+   
+   <figcaption><p>Maia2 is a neural chess model that represents each board position as a 1,024-dimensional embedding. Evaluating moves against the engine estimates the strength of a given position, while fragility measures how sensitive the position's evaluation is to move choice.</p>
+   
+   <p>User features capture where players look, how widely their gaze is distributed across the board, and how long they focus on particular regions. Thinking time, remaining clock time, and previous role choices and switches provide additional context for predicting whether a player will switch roles.</p></figcaption>
+   
+   {/* <p className="caption">Board: saved tutor benchmark, with the candidate Bxb7 marked.</p> */}
+    
+    </figure>
+    
    <h4 className="hax-tutor-heading">Socratic tutor - example interaction</h4>
    {/* <p>The Socratic tutor focuses on five aspects:</p>
    <ol className="hax-guidance">{tutorAspects.map(aspect=><li key={aspect}>{aspect}</li>)}</ol> */}
