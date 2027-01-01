@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "file": "hal-chess-ai/phase_two_rowtrain_moveeval_no_cutoff.py",
+      "sha256": "ae50d1f6f05e2285120bfa5ad25e278b5cdf7b6df4ad111345e4f25a9b2c0af6"
+    },
+    {
+      "file": "hal-chess-ai/phase_two_lopo_temporal_eval.py",
+      "sha256": "df91fffb991cf0dc25cd13d072b17edbd365906a07549096ef6d5fdea516f381"
+    },
+    {
+      "file": "hal-chess-ai/PHASE_TWO_ROWTRAIN_MOVEEVAL_MODEL.md",
+      "sha256": "cec4f5a943c319e38d233a8b82982d8fcfb4c50b20e319d86ffab8ebf6cc7506"
+    },
+    {
+      "file": "HAX chess tutor/chesscoach/results/single_turn_followup/first_turn_replies.json",
+      "sha256": "27b2922c4fb1b0f688952c729ef7c520534da81eac2f9b6d871ead040c707f95"
+    },
+    {
+      "file": "insta-research/unreel/UnreelBroadcast/SampleHandler.swift",
+      "sha256": "bce615df3ffe880e8f0b03e05c8f1c62b03399d3fe08fe4d81fed11164b85dfa"
+    },
+    {
+      "file": "insta-research/unreel/unreel/ContentView.swift",
+      "sha256": "b192b4c9088a68700ac2198b0eb77c5cbb34c534e136c6378f7cd71a92ead3cb"
+    },
+    {
+      "file": "insta-research/unreel/unreel/PuzzleGateView.swift",
+      "sha256": "d4c87bdffe5f77d36144539db8cf460e1eecf6fe7c3ba77b6faee1a57fc12985"
+    }
+  ],
+  "notes": [
+    "No participant-level records or model predictions exported.",
+    "The chess-state pipeline is ongoing experimental work, separate from the published behavioral PR-AUC.",
+    "The displayed tutor reply is verbatim S2 / llama-4-maverick-17b-instruct from the saved benchmark.",
+    "Native Unreel threshold: pilot 180 seconds; current development checkout 8 seconds. Vibration 5 seconds, sound 10 seconds.",
+    "The puzzle uses the native ContentView fallback question and answer (75); it is not a recorded participant puzzle."
+  ]
+}

@@ -48,3 +48,43 @@
 @media print{.portfolio-simple section[hidden]{display:block}.portfolio-simple .project-selector{display:none}.portfolio-simple .stage-options{display:none}}
 
 @media(max-width:360px){.portfolio-simple .project-selector{grid-template-columns:1fr;gap:.25rem;margin-top:1.75rem}.portfolio-simple .project-selector a{display:grid;grid-template-columns:1fr 1.2fr;gap:.25rem .75rem;padding:.65rem 0}.portfolio-simple .project-summary{grid-column:1/-1}.portfolio-simple .project-verb{font-size:1.2rem}.portfolio-simple .project-subtitle{align-self:center}}
+.portfolio-simple .portfolio-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.portfolio-simple .portfolio-nav nav{display:flex;gap:1.25rem;padding:0;margin:0;font-size:.85rem;max-width:none}
+.portfolio-simple .portfolio-nav nav a{color:var(--mark)}
+.portfolio-simple .project-selector{margin-top:3rem}
+.portfolio-simple .project-subtitle{font-size:.85rem}
+.portfolio-simple select,.portfolio-simple input:not([type=radio]){font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:0;padding:.5rem;max-width:100%;min-width:0}
+.portfolio-simple :is(select,input,summary):focus-visible{outline:2px solid var(--mark);outline-offset:3px}
+.portfolio-simple .review-controls{display:grid;grid-template-columns:1fr 1.6fr;gap:1rem}
+.portfolio-simple .review-controls label,.portfolio-simple .topic-select{display:grid;gap:.4rem;font-size:.85rem}
+.portfolio-simple .topic-select{margin:1rem 0}
+.portfolio-simple .document-pair{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin:1.5rem 0}
+.portfolio-simple .document-pair>div{min-width:0}
+.portfolio-simple .document-pair h3{font-size:.9rem;font-weight:600}
+.portfolio-simple .source-document{position:relative;max-height:23rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem;line-height:1.65;padding:.85rem;border:1px solid var(--line);margin-top:.5rem;scroll-behavior:auto}
+.portfolio-simple mark{background:#f7e7b4;color:#17202a}
+.portfolio-simple mark[data-selected=true]{background:#dce7ff;color:#17202a;outline:1px solid #1f4fd1}
+.portfolio-simple .coverage-summary{font-size:.95rem}
+.portfolio-simple .articulation-result{border-top:1px solid var(--line);margin:1.5rem 0;padding-top:1.25rem}
+.portfolio-simple .articulation-result h3{font-size:1rem;font-weight:600}
+.portfolio-simple .pipeline{margin:1.5rem 0}
+.portfolio-simple .pipeline-options{display:flex;gap:1rem;flex-wrap:wrap;font-size:.85rem}
+.portfolio-simple .pipeline-options label{display:flex;gap:.4rem;align-items:center;cursor:pointer}
+.portfolio-simple .pipeline-description{border-block:1px solid var(--line);margin:1rem 0;padding:1.25rem 0;min-height:12rem}
+.portfolio-simple .pipeline-description h3{font-size:1rem;font-weight:600}
+.portfolio-simple .native-stage{border-block:1px solid var(--line);padding:1rem 0;margin:1rem 0}
+.portfolio-simple .native-stage h3{font-size:1.1rem;font-weight:600}
+.portfolio-simple .native-stage form{display:grid;gap:.7rem}
+.portfolio-simple .native-stage form button{justify-self:start}
+.portfolio-simple .native-stage.stage-3 h3{color:#bf3b29}
+.portfolio-simple .tutor-example{display:grid;grid-template-columns:minmax(0,14rem) 1fr;gap:1.5rem;align-items:start}
+.portfolio-simple blockquote{border-left:2px solid var(--line);padding-left:1rem;margin:1rem 0;white-space:pre-wrap}
+.portfolio-simple .benchmark-checks{font-size:.85rem;margin:1.25rem 0}
+.portfolio-simple .rc-board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));aspect-ratio:1;border:1px solid var(--line);font-family:Georgia,serif}
+.portfolio-simple .rc-square{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:1;font-size:1.5rem;line-height:1}
+.portfolio-simple .rc-square.light{background:#ece9df}.portfolio-simple .rc-square.dark{background:#78935e}
+.portfolio-simple .white-piece{color:#fff;text-shadow:0 1px 1px #111,1px 0 1px #111,-1px 0 1px #111}.portfolio-simple .black-piece{color:#161d15}
+.portfolio-simple .rc-square small{position:absolute;left:1px;bottom:1px;font:8px/1 system-ui;color:#152010}
+@media(max-width:540px){.portfolio-simple .portfolio-nav{align-items:start}.portfolio-simple .portfolio-nav nav{gap:.75rem}.portfolio-simple .review-controls,.portfolio-simple .document-pair,.portfolio-simple .tutor-example{grid-template-columns:1fr}.portfolio-simple .source-document{max-height:18rem}.portfolio-simple .rc-board{max-width:14rem}.portfolio-simple .pipeline-description{min-height:0}}
+@media(prefers-color-scheme:dark){.portfolio-simple .native-stage.stage-3 h3{color:#ffb5a8}}
+@media print{.portfolio-simple .source-document{max-height:none;overflow:visible}.portfolio-simple .review-controls,.portfolio-simple .topic-select{display:none}}

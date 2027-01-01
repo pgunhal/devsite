@@ -38,8 +38,8 @@ The live website is https://pgunhal.github.io/. Source lives in `pgunhal/devsite
 
 ## UCSC portfolio
 
-`/ucsc-portfolio/` presents Intervene / Collaborate / Recommend through an accessible project selector, original research figures, and a four-stage Unreel intervention illustration. Direct project links use `#unreel`, `#hax`, and `#articulation`. The writing sample remains visible alongside every project. Its components are in `src/components/portfolio/`; its scoped stylesheet is `src/app/ucsc-portfolio/console.css`. The academic homepage is unchanged.
+`/ucsc-portfolio/` presents Intervene / Unreel, Collaborate / HAX, and Recommend / Computing education. One project is expanded at a time; direct links use `#unreel`, `#hax`, and `#articulation`. A direct Writing Sample link stays in the navigation.
 
-Research presentation data lives in `src/data/portfolio/`. `scripts/export-portfolio-data.py` exports sanitized aggregates and saved benchmark examples from the local research checkouts; see [the implementation report](docs/ucsc-portfolio-implementation.md) for source inventory, conversion commands, limitations, media counts, and checks. Downloadable copies of these data are in `public/portfolio/data/`.
+The artifacts include a native-source Unreel intervention illustration, the HAX modeling pipeline and a saved tutor benchmark, and a course-review interface with original document text and verified evidence highlights. Run `python3 scripts/export-portfolio-evidence.py` to regenerate the six course-review cases from the frozen local CCSC release and saved CIC evaluations. Research data lives in `src/data/portfolio/`, with downloadable mirrors in `public/portfolio/data/`. See [the implementation notes](docs/ucsc-portfolio-implementation.md) for source files, privacy limits, validation and manuscript statuses.
 
 The CCSC writing sample remains unchanged and submitted to CCSC Southwest 2027. The updated CV source is compiled into `public/cv.pdf`. Neither raw participant material nor the private chess-tutor deployment is published.

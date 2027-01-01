@@ -1,0 +1,2388 @@
+{
+  "source": "CCSC frozen release, F26 inventory and COR evidence; saved CIC course-held-out predictions, split 0 / all signals / ccset_prototype_logreg.",
+  "courses": [
+    {
+      "id": "CS16",
+      "term": "Fall 2026",
+      "syllabi": [
+        {
+          "id": "syllabi/cs16/cs16_f26.txt",
+          "name": "cs16_f26.txt",
+          "text": "Course Syllabus\nUCSB CMPSC 16 Syllabus: Problem Solving I\nThis course is the first in a three-course sequence (CS16–24–32) that builds a\nfoundation in data structures and algorithms for deeper study in Computer Science. It is\nan intermediate programming course. While we introduce C++ from the beginning, it is\nassumed that you have completed CMPSC 8 or have an equivalent programming\nbackground.\nLearning goals\nUpon successful completion of this course, you will learn the following.\n• A few of the basic data types of C++, including at least, int, double, char, bool,\nstring\n• The basic control structures of C++ (if/else, while, for etc.)\n• Defining functions in C++, and passing parameters to functions in three\ndifferent ways (by value, by pointer, and by reference)\n• Scope and lifetime of variables in C++\n• The use of “const” with parameters to functions\n• Using arrays in C++, and C-strings (null-terminated character arrays)\n• How arrays are passed to functions, and the relationship between arrays and\npointers\n• Defining and working with structs in C++\n• Using structs to create singly linked lists where the space for the list nodes is\nallocated on the heap\n• The difference between space allocated on the stack (e.g. local variables) and\nspace allocated on the heap (with the new and delete operators)\n• Converting from binary to decimal, octal, and hex, and back again—and how\nthis relates to how C++ programs store various kinds of data in memory.\n• The basic principles of recursion, and some idea of when a recursive solution\nis appropriate.\nTopics\n1. C++ Fundamentals\n• Introduction to C++\n• Variables\n• Declarations and assignments\n• Namespaces\n• ASCII\n• Strings and C-strings\n• Streams\n• Command-line arguments\n2. Control Flow\n• Branches\n• Loops\n• Program flow elements\n3. Functions\n• Functions\n• Variable scope\n• Recursion\n4. Arrays and Data Structures\n• Arrays\n• Multidimensional arrays\n• Vectors\n• Array lists\n• Dynamic arrays\n• Structures (structs)\n• Linked lists\n5. Pointers and Memory\n• Pointers\n• Pointer arithmetic\n• Memory model\n6. Object-Oriented Programming (OOP)\n• Classes\n• Abstract data types (ADTs)\n• Inheritance\n• Polymorphism\n7. Sorting Algorithms\n- Sorting algorithms (Selection sort, Insertion sort, Bubble sort)\n8. Software Development Tools\n• Linux commands\n• GitHub\n• Makefiles\n• Debugging techniques\nGrading\nGrades in this class are designed to reflect your work and to document evidence of your\nlearning. The graded components for CS 16 will be as follows:\n• Homework: 30%\n• Midterm 1: 15%\n• Midterm 2: 25%\n• Final Exam: 30%\n• Note: The Midterm 1 score will be replaced with the average of Midterm 2\nand the Final Exam if that average is higher, but only if Midterm 1 is taken. If a\nstudent is absent from Midterm 1, the score will be recorded as 0 and cannot\nbe replaced with the average.\nA ≥93 A- ≥90\nB+ ≥87 B ≥83 B- ≥80\nC+ ≥77 C ≥73 C- ≥70\nD+ ≥67 D ≥63 D- ≥60\nF <60\nCommunication policies\nFor all course-related questions and discussions, please use Piazza rather than email.\nWhen posting privately, make sure posts are visible to all instructors instead of only one\nteam member. This helps us respond efficiently and ensures consistency.\nAcademic Integrity\nAll students are expected to uphold UCSB’s standards for academic integrity. Please\nreview the full policy here: http://studentconduct.sa.ucsb.edu/academic-integrityLinks\nto an external site.\nViolations will be reported and addressed through the Office of Student Conduct.\nConsequences may include a grade reduction or a failing grade in the course.\nRegrades\nRegrade requests should be submitted through Gradescope within 24 hours of the exam\ngrades being released. Please include a clear explanation of the concern. Requests\nsubmitted after the due date cannot be reviewed.\nAccommodations\nStudents with DSP accommodations should use the DSP Student Portal as early in the\nquarter as possible to ensure timely support. For more information, please\nvisit https://dsp.ext-prod.sa.ucsb.edu/Links to an external site..\nLate Policy\nAll due dates are listed on the Canvas Course Calendar. Submissions after deadlines\ncannot be accepted, so we encourage you to plan ahead and reach out early if you need\nsupport. Course material builds progressively, so staying current with deadlines will make\nlater concepts easier to master.\nStudent Affairs Services & Resource",
+          "sha256": "5ef0619c509512b9bad8ac75f764df5a53761528eefbf076d666de6dae30783d"
+        }
+      ],
+      "topics": [
+        {
+          "id": "cs16.consolidated.memory",
+          "name": "Memory allocation and management",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1173,
+              "end": 1315,
+              "text": "The difference between space allocated on the stack (e.g. local variables) and\nspace allocated on the heap (with the new and delete operators)"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.variables",
+          "name": "Variables, scope and lifetime",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 774,
+              "end": 812,
+              "text": "Scope and lifetime of variables in C++"
+            },
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 774,
+              "end": 812,
+              "text": "Scope and lifetime of variables in C++"
+            },
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1623,
+              "end": 1651,
+              "text": "Declarations and assignments"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.layout",
+          "name": "Memory layout and representation",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1318,
+              "end": 1463,
+              "text": "Converting from binary to decimal, octal, and hex, and back again—and how\nthis relates to how C++ programs store various kinds of data in memory."
+            },
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2046,
+              "end": 2058,
+              "text": "Memory model"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.debugging",
+          "name": "Debugging and debugging tools",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2323,
+              "end": 2343,
+              "text": "Debugging techniques"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.command_line",
+          "name": "Command-line interaction",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1709,
+              "end": 1731,
+              "text": "Command-line arguments"
+            },
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2285,
+              "end": 2299,
+              "text": "Linux commands"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.lists",
+          "name": "List data structures",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1067,
+              "end": 1170,
+              "text": "Using structs to create singly linked lists where the space for the list nodes is\nallocated on the heap"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.types",
+          "name": "Data types and qualifiers",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 487,
+              "end": 576,
+              "text": "A few of the basic data types of C++, including at least, int, double, char, bool,\nstring"
+            },
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 815,
+              "end": 862,
+              "text": "The use of “const” with parameters to functions"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.conditionals",
+          "name": "Conditional control flow",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 579,
+              "end": 641,
+              "text": "The basic control structures of C++ (if/else, while, for etc.)"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.loops",
+          "name": "Loops and iteration",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 579,
+              "end": 641,
+              "text": "The basic control structures of C++ (if/else, while, for etc.)"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.functions",
+          "name": "Functions",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 644,
+              "end": 771,
+              "text": "Defining functions in C++, and passing parameters to functions in three\ndifferent ways (by value, by pointer, and by reference)"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.parameters",
+          "name": "Parameter passing",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 644,
+              "end": 771,
+              "text": "Defining functions in C++, and passing parameters to functions in three\ndifferent ways (by value, by pointer, and by reference)"
+            },
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 937,
+              "end": 1021,
+              "text": "How arrays are passed to functions, and the relationship between arrays and\npointers"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.arrays",
+          "name": "Arrays",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 865,
+              "end": 934,
+              "text": "Using arrays in C++, and C-strings (null-terminated character arrays)"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.strings",
+          "name": "Strings and C-string forms",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 865,
+              "end": 934,
+              "text": "Using arrays in C++, and C-strings (null-terminated character arrays)"
+            },
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1675,
+              "end": 1696,
+              "text": "Strings and C-strings"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.pointers",
+          "name": "Pointers",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 937,
+              "end": 1021,
+              "text": "How arrays are passed to functions, and the relationship between arrays and\npointers"
+            },
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2025,
+              "end": 2043,
+              "text": "Pointer arithmetic"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.number_systems",
+          "name": "Number systems and base conversion",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1318,
+              "end": 1463,
+              "text": "Converting from binary to decimal, octal, and hex, and back again—and how\nthis relates to how C++ programs store various kinds of data in memory."
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.structs",
+          "name": "Structs and records",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1024,
+              "end": 1064,
+              "text": "Defining and working with structs in C++"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.classes",
+          "name": "Classes",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2098,
+              "end": 2105,
+              "text": "Classes"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.inheritance",
+          "name": "Inheritance",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2137,
+              "end": 2148,
+              "text": "Inheritance"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.vectors",
+          "name": "Vectors / array lists",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1912,
+              "end": 1919,
+              "text": "Vectors"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.io",
+          "name": "Input/output and streams",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1699,
+              "end": 1706,
+              "text": "Streams"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.compilation",
+          "name": "Compilation and build process",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2311,
+              "end": 2320,
+              "text": "Makefiles"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.sorting",
+          "name": "Sorting algorithms",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2188,
+              "end": 2252,
+              "text": "Sorting algorithms (Selection sort, Insertion sort, Bubble sort)"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.recursion",
+          "name": "Recursion",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1466,
+              "end": 1559,
+              "text": "The basic principles of recursion, and some idea of when a recursive solution\nis appropriate."
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.adt",
+          "name": "Abstract data types",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2108,
+              "end": 2134,
+              "text": "Abstract data types (ADTs)"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.polymorphism",
+          "name": "Polymorphism",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2151,
+              "end": 2163,
+              "text": "Polymorphism"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.namespaces",
+          "name": "Namespaces",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1654,
+              "end": 1664,
+              "text": "Namespaces"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.ascii",
+          "name": "ASCII encoding",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 1667,
+              "end": 1672,
+              "text": "ASCII"
+            }
+          ]
+        },
+        {
+          "id": "cs16.consolidated.version_control",
+          "name": "Version control (Git / GitHub)",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs16/cs16_f26.txt",
+              "start": 2302,
+              "end": 2308,
+              "text": "GitHub"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "0d4b43f4cc155625b195",
+          "college": "Chabot College",
+          "code": "CSCI 15",
+          "documents": [
+            {
+              "id": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+              "name": "CSCI 15",
+              "text": "Course Description\nCatalog Description:\nCSCI 15 - Object-Oriented Programming Methods\n4.00 Units\nObject-oriented programming methods employed to design, program, test and document intermediate level problems. Includes strings and string objects, multidimensional arrays, pointers, dynamic allocation, classes, overloaded functions, inheritance and polymorphism, introduction to linked lists. Designed to satisfy Association of Computing Machinery (ACM) guidelines for CS I as required for Computer Science and related transfer majors.\nPrerequisite: CSCI 14, Strongly Recommended: MTH 20.\n\nLearning Outcomes and Objectives\nUpon completion of this course, the student should be able to:\nexplain the steps in the software engineering life cycle;\nuse accepted design methods (structure charts, pseudocode, simple class diagrams) to develop and code several (six-ten) programs of intermediate difficulty and length in the C++ language, including programs broken into several files;\nadhere to style and documentation standards in writing programs;\nuse system debuggers to step into and over code, set breakpoints and watch variables;\nidentify what makes a good test data suite and use it to thoroughly test a program under development;\nwrite C++ overloaded functions, simple recursive functions, function templates;\ndefine, initialize, dereference and manipulate pointers;\nmanipulate arrays using pointer notation;\ndefine, design and use simple C++ classes, including at least one project that uses a class inheritance hierarchy;\nmanipulate both standard C-strings using the cstring library and string objects using the ANSI string library;\noverload C++ operators both as member functions and friend functions;\ndefine and use virtual member functions to implement polymorphic behavior;\nidentify bitwise, unary and binary scope resolution, and conditional operators;\nuse the new and delete operators to implement a singly linked list.\nUpon the completion of this course, the student should be able to:\nDefine, design and use simple classes, including at least one project that uses a class inheritance hierarchy.\nManipulate arrays using pointer notation.\nManipulate objects in standard class libraries such as strings, vectors and streams.\nUse the new operator to implement a singly linked list.\n\nCourse Content\nCourse Content (Lecture):\nProgram Design and Development\nThe software engineering life cycle: Needs analysis, needs specification, algorithm design, software implementation, testing and integration;\nAlgorithm design: modularization and use of structure charts, pseudocode, simple class diagrams, top-down vs. bottom-up methods;\nUse (and misuse) of global and static variables;\nUse of drivers and stubs in program development;\nHow to design a test suite;\nOn-line debuggers: stepping into and over code, setting breakpoints, watching variables;\nDocumentation and style standards, including naming conventions for constants, variables, and classes, commenting functions, indentation.\nMulti-file programs\nScope and lifetime of variables: local vs. global, side effects, automatic vs. static\nAdvantages of separate compilation\nHow to create a multi-file project\nThe Preprocessor\nPreprocessor directives: #if, #ifdef, #ifndef, #else, #elif, #endif\nConditional compilation and use in debugging\nSimple and Structured Data Types, Operators, Control, Functions\nReview of C++ simple data types: int, unsigned, long, char, float, double, bool, enumerated types\nPointers:\nConcept of pointer\nDefinition and initialization\nDereferencing and pointer arithmetic\nArray name as a constant pointer\nNew and delete operators\nExpressions and operators\nDereferencing and address-of operators\nBitwise operators: and, or, complement, left and right shift (optional)\nBinary and unary scope-resolution operators\nConditional operator\nQuick Review of Selection and Iteration control structures:\nFor, while, do-while\nIf, if–else, switch\nBreak, continue, exit\nUse of functions in modular programming\nFunction declarations, prototypes and calls\nParameter passing mechanisms: value, reference, pointer\nFunction templates and overloaded functions\nDefault arguments\nInline functions\nSimple recursive functions\nPassing functions as parameters (optional)\nArrays\nAccessing array components using standard, and pointer notation\nArrays of pointers\nPassing arrays to functions\nMultidimensional arrays\nC-strings and the String Handling library cstring\nStructures and use of pointers to structures.\nAccess elements of a structure using the . and -> operators\nPassing and returning structures to and from functions\nUse of assignment operator with structures\nNested structures\nOne-dimensional Arrays of structs\nFiles and interactive I/O (Review)\nConcept of input/output streams\nSequential text files\nStream manipulators\nHow to use istream and ostream classes to change I/O direction at runtime (optional)\nObject Oriented Programming Concepts and C++\nClasses: Vocabulary and Syntax\nVocabulary of objects: object, method or member function, attribute or data member, information hiding or encapsulation, object instantiation, client\nConstructors: Definition, role of, overloaded, default, copy\nDestructors: Definition, role of, when needed\nMember functions: design, syntax, use, when to use const\nOperator overloading\nFriend functions: Definition, when to use\nThis pointer and its relationship to the current object\nPrivate, protected and public members of a class, static class members\nInheritance: Base and derived classes\nComposition vs. Inheritance\nVirtual and pure virtual function, abstract base class\nPolymorphism: Implementation via virtual functions\nIntroduction to Unidirectional Linked Lists\n1-D Array as Abstract Data Type list\nDynamic array (implemented with new)\nSingly linked list Abstract Data Type\nDefining a linked list class\nAdvantages/disadvantages of using a linked list instead of list as array\nRecursive traversal and other simple list operations\nCourse Content (Laboratory):\nDesigning and implementing moderate-length programs\nC-string library string function, e.g., a clone of strtok()\nTwo-dimensional array problems\nSimple classes, inheritance and polymorphism\nOperator methods and friend functions\nSimple recursive problems, e.g., maze traversal, solve a Sudoku grid\nTesting issues and techniques\n\nAssignments\n1. Typical Assignments\nCreate a multi-file project that includes the class header file, the class implementation file and the test driver file.\nCreate an inheritance hierarchy for the classes Quadrilateral, Trapezoid, Parallelogram, Rhombus, Rectangle, and Square. Make Quadrilateral the base class.\n\nMethods of Evaluation\n2. Methods of Evaluating Student Progress\nMidterm Examination\nFinal Examination\nAssigned programs\nHomework\n",
+              "sha256": "3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca"
+            }
+          ],
+          "matches": [
+            {
+              "topic": "cs16.consolidated.memory",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 281,
+                  "end": 299,
+                  "text": "dynamic allocation",
+                  "alias": "dynamic allocation"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.variables",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 3006,
+                  "end": 3024,
+                  "text": "Scope and lifetime",
+                  "alias": "scope and lifetime"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.layout",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.debugging",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 3282,
+                  "end": 3291,
+                  "text": "debugging",
+                  "alias": "debugging"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.command_line",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.lists",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 385,
+                  "end": 390,
+                  "text": "lists",
+                  "alias": "lists"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.types",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 3314,
+                  "end": 3324,
+                  "text": "Data Types",
+                  "alias": "data types"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.conditionals",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.loops",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 3840,
+                  "end": 3849,
+                  "text": "Iteration",
+                  "alias": "iteration"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.functions",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 321,
+                  "end": 330,
+                  "text": "functions",
+                  "alias": "functions"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.parameters",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 4017,
+                  "end": 4034,
+                  "text": "Parameter passing",
+                  "alias": "parameter passing"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.arrays",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 3550,
+                  "end": 3555,
+                  "text": "Array",
+                  "alias": "array"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.strings",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 230,
+                  "end": 236,
+                  "text": "string",
+                  "alias": "string"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.pointers",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 1391,
+                  "end": 1398,
+                  "text": "pointer",
+                  "alias": "pointer"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.number_systems",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 1808,
+                  "end": 1814,
+                  "text": "binary",
+                  "alias": "binary"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.structs",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 4662,
+                  "end": 4669,
+                  "text": "structs",
+                  "alias": "structs"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.classes",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 301,
+                  "end": 308,
+                  "text": "classes",
+                  "alias": "classes"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.inheritance",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 332,
+                  "end": 343,
+                  "text": "inheritance",
+                  "alias": "inheritance"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.vectors",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 2212,
+                  "end": 2219,
+                  "text": "vectors",
+                  "alias": "vectors"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.io",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 4716,
+                  "end": 4728,
+                  "text": "input/output",
+                  "alias": "input/output"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.compilation",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 3115,
+                  "end": 3126,
+                  "text": "compilation",
+                  "alias": "compilation"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.sorting",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.recursion",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 1269,
+                  "end": 1278,
+                  "text": "recursive",
+                  "alias": "recursive"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.adt",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 5673,
+                  "end": 5691,
+                  "text": "Abstract Data Type",
+                  "alias": "abstract data type"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.polymorphism",
+              "spans": [
+                {
+                  "document": "source_files/3c/3c1875327d604385bd0ecf8eed579a1030f76314e2ad5f88250b60686ce8abca.txt",
+                  "start": 348,
+                  "end": 360,
+                  "text": "polymorphism",
+                  "alias": "polymorphism"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.namespaces",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.ascii",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.version_control",
+              "spans": []
+            }
+          ],
+          "matchedTopics": 21,
+          "prediction": {
+            "score": 0.5836939842359905,
+            "recommended": true,
+            "historicalMatch": true,
+            "source": "Saved course-held-out evaluation, split 0, all signals, ccset_prototype_logreg. Not a final pooled result or live faculty decision."
+          }
+        },
+        {
+          "id": "03f0667dd74fdfd51fe5",
+          "college": "Reedley College",
+          "code": "CSCI 40",
+          "documents": [
+            {
+              "id": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+              "name": "CSCI 40",
+              "text": "Course Description\nCourse Description\nThis course introduces problem solving, algorithm development, procedural and data abstraction using a current programming language, program design, testing, and documentation.\nTransfer / General Education\nDegree/Transfer Status A - Transferable to both UC and CSU.\nC-ID # COMP 122\nObjectives and Outcomes\n\nLearning Outcomes and Objectives\nCourse Objectives\nIn the process of completing this course, students will:\nUnderstand fundamental programming constructs, including basic computation, simple I/O, standard conditional and iterative structures, functions, and classes.\nSummarize the evolution of programming languages and explain similarities and differences of at least two popular languages.\nUnderstand different forms of binding, visibility, scoping, lifetime management, and abstraction.\nUnderstand the techniques of structured (functional) decomposition to break a program into smaller pieces.\nIdentify activities involved in different approaches to software development lifecycle.\nDemonstrate understanding of syntax and readability practices of an in-demand language.\nExplore different approaches to software development lifecycle process.\nStudent Learning Outcomes\nUpon successful completion of the course, students will be able to:\nExplain code functionality and design to others and provide feedback to and utilize feedback from others.\nDemonstrate ability to work in a team by communicating clearly with stakeholders.\nUtilize each of the following fundamental programming constructs: basic computation, simple I/O, standard conditional and iterative structures, functions, and classes.\nDemonstrate ability to properly use data types, including primitives and arrays.\nDesign, implement, and test an algorithm, then a program to solve a problem.\n\nCourse Content\nCourse Content\nLecture Content\nA. Programming Fundamentals (PF)\na) Fundamental programming constructs (PF1)\nMinimum coverage time: 9 hours\nTopics:\n1. Basic syntax and semantics of a higher-level language\n2. Variables, types, expressions, and assignment\n3. Simple I/O and File I/O\n4. Conditional and iterative control structures\n5. Functions and parameter passing\n6. Structured decomposition\nb) Algorithms and problem-solving (PF2)\nMinimum coverage time: 6 hours\nTopics:\n1. Problem-solving strategies\n2. The role of algorithms in the problem-solving process\n3. Implementation strategies for algorithms\n4. Debugging strategies\n5. The concept and properties of algorithms\nc) Fundamental data structures (PF3)\nMinimum coverage time: 6 hours\nTopics\n1. Primitive types\n2. Arrays\n3. Records\n4. Strings and string processing\n5. Pointers and references\nd) Recursion (PF4)\nMinimum coverage time: 1 hour\nTopics\n1. The concept of recursion\n2. Simple recursive procedures\ne) Event-driven programming (PF5)\nMinimum coverage time: 0.5 hour\nTopics\n1. Exception handling\nB. Programming Language (PL)\na) Overview of programming languages (PL1)\nMinimum coverage time: 1 hour\nTopics\n1. History of programming languages\n2. Brief survey of programming paradigms\nProcedural languages\nObject-oriented languages\nb) Declarations and types (PL4)\nMinimum coverage time: 2 hours\nTopics\n1. The conception of types and a set of values with together with a set of operations.\n2. Declaration models (scope and lifetime)\n3. Overview of type-checking\nc) Abstraction mechanisms (PL5)\nMinimum coverage time: 4 hours\nTopics\n1. Procedures, functions, and iterators as abstraction mechanisms\n2. Parameterization mechanisms (reference vs. value)\n3. Modules in programming languages\nd) Object-oriented programming (PL6)\nMinimum coverage time: 10 hours\nTopics\n1. Object-oriented design\n2. Classes and information-hiding\n3. Separation of behavior and implementation\nD. Algorithms and Complexity (AL)\na) Algorithmic strategies (AL2)\nMinimum coverage time: 2 hours\nTopics:\n1. Brute-force algorithms\n2. Divide-and-conquer\nb) Fundamental computing algorithms (AL3)\nMinimum coverage time: 2 hour\nTopics:\n1. Sorting algorithms\n2. Sequential and binary search algorithms\nE. Social and Professional Issues (SP)\na) History of computing (SP1)\nMinimum coverage time:1 hours\nTopic:\n1. History of computer hardware, software, networking\n2. Software life-cycle\nLocal Lab Content\nProgram assignments practice following concepts and topics:\n1. Programming language input/output\n2. Data types and conversions\n3. Condition Control Structures\n4. Repetition structures\n5. User defined functions\n6. Fundamental data structure – Arrays\n7. Searching and sorting algorithms\n8. Pointers\n9. Strings\n10. User-defined Classes\n11. Fundamentals in another language\n\nAssignments\nAssignments\nRequired Reading\nReading chapter assignments that correspond with course topics from assigned text.\nRequired Writing\nOther\nSample Assignments\nzyBooks participation (or similar practice) activities: students actively engage each week’s content by being presented with new concepts via simulation and text with quick formative assessment in an online resource.\nHomework assignments: consist of challenge activities and other programming problems. All assignments submitted electronically.\nLab Assignments/Class Activities: administered via learning management system. Include a pre-lab to reinforce background of content. Completed in a computer lab or online via small groups (pair programming or process-oriented guided inquiry learning (POGIL) approach.\nProgramming project: course project to solve a problem identified by students with instructor approval. Completed in groups of 2-3. Includes peer assessment.\nExams: two midterm tests and a cumulative final assess student achievement of learning outcomes.\nCritical Thinking:\nAssignments\nWriting Assignments\nReading Assignments\nGrading\n\nMethods of Evaluation\nMethods of Evaluation/Grading\nWritten Assignments\nWRITTEN ASSIGNMENTS\nREADING ASSIGNMENTS\n",
+              "sha256": "92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f"
+            }
+          ],
+          "matches": [
+            {
+              "topic": "cs16.consolidated.memory",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.variables",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 3281,
+                  "end": 3299,
+                  "text": "scope and lifetime",
+                  "alias": "scope and lifetime"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.layout",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.debugging",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 2418,
+                  "end": 2427,
+                  "text": "Debugging",
+                  "alias": "debugging"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.command_line",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.lists",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.types",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 1676,
+                  "end": 1686,
+                  "text": "data types",
+                  "alias": "data types"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.conditionals",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.loops",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 4397,
+                  "end": 4418,
+                  "text": "Repetition structures",
+                  "alias": "repetition structures"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.functions",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 588,
+                  "end": 597,
+                  "text": "functions",
+                  "alias": "functions"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.parameters",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 2159,
+                  "end": 2176,
+                  "text": "parameter passing",
+                  "alias": "parameter passing"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.arrays",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 1713,
+                  "end": 1719,
+                  "text": "arrays",
+                  "alias": "arrays"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.strings",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 2613,
+                  "end": 2619,
+                  "text": "string",
+                  "alias": "string"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.pointers",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 2634,
+                  "end": 2642,
+                  "text": "Pointers",
+                  "alias": "pointers"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.number_systems",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.structs",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.classes",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 603,
+                  "end": 610,
+                  "text": "classes",
+                  "alias": "classes"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.inheritance",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.vectors",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.io",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 4319,
+                  "end": 4331,
+                  "text": "input/output",
+                  "alias": "input/output"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.compilation",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.sorting",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 3972,
+                  "end": 3979,
+                  "text": "Sorting",
+                  "alias": "sorting"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.recursion",
+              "spans": [
+                {
+                  "document": "source_files/92/92393640fadd8fd5122b7931f1f20c5353ce66dfb823db28efdbc4377dfc292f.txt",
+                  "start": 2661,
+                  "end": 2670,
+                  "text": "Recursion",
+                  "alias": "recursion"
+                }
+              ]
+            },
+            {
+              "topic": "cs16.consolidated.adt",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.polymorphism",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.namespaces",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.ascii",
+              "spans": []
+            },
+            {
+              "topic": "cs16.consolidated.version_control",
+              "spans": []
+            }
+          ],
+          "matchedTopics": 13,
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "id": "CS24",
+      "term": "Fall 2026",
+      "syllabi": [
+        {
+          "id": "syllabi/cs24/cs24_f26.txt",
+          "name": "cs24_f26.txt",
+          "text": "UCSB CS24\nResources \nF26-Home\nAssignments\nSyllabus\nMock Interview\nEd\nGithub\nSyllabus\nThis document and linked resources are your primary source for understanding course expectations. Read it carefully and contact the instructor if you receive conflicting information from other sources.\n\nInstructor: Diba Mirza  \t  Office Hours: T: noon - 2p, HFH 2119  \t  Lectures: MW 12:30p - 1:45p, GIRV 1004  \t  Sections: R: 10a - 10:50a , 1p - 1:50p, Phelps 3525, Phelps 3525\nContacting Staff: Ed (accessible from Canvas) is the main communication channel for this course — use it instead of emailing or messaging staff directly through Canvas. The instructor and TAs will be much more responsive on Ed. For private matters, send a private post on Ed to the instructor, or come to office hours.\n\nLab/Section Attendance: Optional but highly recommended. TAs and ULAs are available to help with assignments. Section switching is not permitted due to enrollment. Contact instructor after first lecture if you have a conflict.\n\nCourse catalog description\nIntermediate building blocks for solving problems using computers. Topics include intermediate object-oriented programming, data structures, object-oriented design, algorithms for manipulating these data structures and their run-time analyses. Data structures introduced include stacks, queues, lists, trees, and sets.\n\nPrerequisites: CS24 builds on CS16. You should be comfortable with basic C++ (data types, control structures, functions, parameter passing), arrays, C-strings, structs, classes, number systems/memory, and recursion. Review CS16 materials or consult TAs if needed.\n\nLearning Outcomes\nBy the end of this course, students will be able to:\n\nExplain the C++ memory model, including stack vs. heap allocation and memory management.\nDesign and implement abstract data types (e.g., lists, trees, graphs) using object-oriented principles.\nAnalyze algorithm and data structure efficiency using asymptotic notation (Big-O, Big-Theta, Big-Omega).\nApply appropriate data structures to solve computational problems efficiently.\nUtilize the C++ Standard Template Library (STL) effectively in program development.\nResources\nTextbook: Data Structures and Other Objects Using C++, Fourth Edition by Main & Savitch (primary text, also used in CS32). Additional references: Open Data Structures (Morin), Algorithms (Dasgupta).\n\nTools & References: VisuAlgo (data structure visualizations), C++ Reference (STL documentation), GDB Cheat Sheet (debugging).\n\nSupport: Instructor office hours (see website), TA/ULA drop-in hours (Phelps 3525, times on course calendar).\n\nIn-Class Participation: Join the course on iClicker Cloud. Participation is ungraded but encouraged.\n\nDiscussion Forum: Ed\nEd (accessible via the course site on Canvas) is the main communication channel for the course and should replace direct email or Canvas messaging for course questions — the instructor and TAs are much more responsive there. Post public questions when applicable; for coding issues:\n\nShare the smallest relevant code snippet (not screenshots/photos).\nMake posts private if including significant code.\nGrading\nProgramming Assignments: 20% (labs + larger projects)\nPractice (Caliber Coding Practice/Homework): 10% (preparation for quizzes and mock interview)\nQuizzes: 20% (4 quizzes during lecture, lowest quiz score replaced by final exam score if final score is higher)\nMock Interview: 15%\nFinal Exam: 35%\nGrading follows standard scale.\n\nQuizzes (20%)\nQuizzes are given during lecture to help you stay on track and assess your understanding of recent material.\n\nSchedule: Weeks 2 onward. See lecture schedule for quiz dates\nFormat: 30 minutes, given at the beginning or end of lecture\nCoverage: Material from the previous 2-3 weeks\nGrading: Each quiz is worth 5%.\nMake-ups: No make-ups for missed quizzes; use the provision of final exam replacing the lowest quiz scores\nContent: Mix of conceptual questions, code reading, and short coding problems\nPractice (Caliber Coding Practice/Homework) (10%)\nComplete Caliber coding practice/homework to practice algorithmic problem-solving in preparation for quizzes and the mock interview.\n\nSetup: Join the course on Caliber using the course code posted on Ed and Canvas.\nAssignment & submission: Coding practice problem sets and formative homework are assigned and submitted directly through Caliber by the posted deadlines. Each set is tied to recent lecture topics (e.g., linked lists, BSTs, stacks/queues, priority queues/hashtables, graph search).\nAI Use: AI may not be used for generating the code or solution to Caliber coding practice problems.\nGrading: Caliber tracks completion and correctness for each assigned problem/homework item; your score for this category is based on your cumulative Caliber completion by Friday, Week 9, 11:59 PM.\nMock Interview (15%)\nComplete one 20-minute mock technical interview with a TA or ULA to demonstrate your problem-solving and communication skills.\n\nTimeline:\n\nWeeks 1-2: Watch Ed for an announcement with booking instructions and the link to reserve your slot\nBy Friday of Week 3: Book your slot\nWeeks 3-10: Complete your scheduled 20-minute mock interview\nFormat:\n\nIntroduction & Behavioral (2 min) + Whiteboard Problem (5 min) + Coding (13 min) + Feedback (5 min)\nYou’ll plan and implement a solution to a medium-difficulty coding problem selected by Caliber while explaining your approach\nEvaluated on process and communication, not just correctness\nImportant:\n\nBook early! Slots fill up quickly\nNo make-ups without prior arrangement. Missing your interview = 0%\nSee detailed guide and grading rubric for complete information\nLate Policy\nYou have five late days total, with a maximum of three days per assignment, no penalty within this limit. Beyond this, instructor approval is needed and extensions may be given only for extenuating circumstances with documentation.\n\nPair Programming\nSome assignments allow optional pair programming (1-2 students coding together at one terminal, like a lab partnership). Benefits include:\n\nIndustry relevance and employer value\nImproved collaboration skills (feedback from UCSB CS employers)\nEnhanced learning and grades (research-backed, positive student feedback)\nWatch: http://bit.ly/pair-programming-video (10 min)\nFor CS24 in particular, please read each lab carefully to learn how pair programming will work for that lab. Some labs may require you to work by yourself, others may require you to work with a partner, and still others may allow you to do either. In addition, some labs may allow you to work with a prior partner, while others may not. For all labs, you MUST\n\nadd your partner on Gradescope when submitting your work EACH TIME you submit your file(s). After uploading your file(s) on Gradescope, there is a “Group Members” link at the bottom (or “Add Group Member” under “Groups”) where you can select the partner you are working with. Whoever uploaded the submission must make sure your partner is part of your Group. Click on “Group Members” -> “Add Member” and select your partner from the list.\nwrite both your and your partner’s names and PERM numbers on each file submitted to Gradescope.\nUse of AI Tools\nAI tools (e.g., ChatGPT, GitHub Copilot, Grok) can support learning but must not replace your effort. Usage rules:\n\nPermitted Use: Allowed only for assignments labeled “AI-permitted” in instructions; prohibited elsewhere (e.g., exams, unmarked tasks).\nConstructive Engagement: Use AI to:\nClarify concepts (e.g., “Explain binary search trees”)\nGet code feedback (e.g., “Improve my queue implementation”)\nExplore design trade-offs (e.g., “Hash table vs. array pros/cons”)\nUse of AI for code completion on AI-permitted assignments, but you must explore original approach and be able to explain every single line of code.\nProhibited Use: Generating full solutions, large code segments, or completing assignments (e.g., “Write a BST in C++”) is academic dishonesty, even when permitted. Debugging help is okay; rewriting your work is not.\nTool Choice: Any AI tool is allowed; identify it in your log.\nConsequences: Unauthorized use or misuse equals academic dishonesty (see below).\nAcademic Integrity\nCheck each assignment’s collaboration policy—some are individual, others allow pair programming. Review UCSB’s Academic Integrity guidelines: http://studentconduct.sa.ucsb.edu/academic-integrity. Violations (e.g., cheating, plagiarism, unauthorized AI use) result in:\n\nFirst Offense: Zero on assignment + one-letter grade drop\nSecond Offense: Course failure\nAll cases reported to the Office of Student Conduct\nKey rules:\n\nNo unauthorized materials, study aids, or services (see AI policy).\nCite all sources, including web searches, in assignments.\nKeep graded work private (no public posting; Git repos must be private).\nDon’t share solutions outside your pair/group.\nNo exam info from prior takers or non-approved sources (e.g., Chegg).\nPair programming requires joint coding, not split work; submit one version on Gradescope with partner names.\nFinal Exam\nThe final exam is comprehensive and covers all course material.\n\nDate: Tuesday, December 8, 2026\nTime: Noon - 3:00 PM\nLocation: GIRV 1004 (Same as lecture hall)\nExam Makeups: Makeups are granted only for unavoidable emergencies (e.g., major illness), not scheduling conflicts. Check the exam date early and plan accordingly!\n\nDisabled Students Program (DSP)\nUCSB accommodates students with disabilities via DSP (2120 Student Resource Building). Register early with documentation; accommodations are honored only through DSP. More info: http://dsp.sa.ucsb.edu.\n\nDisclaimer\nPolicies are accurate but may change at the instructor’s discretion within UC guidelines.\n\nBack to Syllabus\n\ngithub site\nedit this page on github\nBuild Status",
+          "sha256": "af1f6b66ec183454bcbdeb07ab9e9c04eeed4d2863fabb7618d9367ec00f559d"
+        },
+        {
+          "id": "syllabi/cs24_f26_lecture_schedule.txt",
+          "name": "cs24_f26_lecture_schedule.txt",
+          "text": "UCSB CS24\nResources \nF26-Home\nAssignments\nSyllabus\nMock Interview\nEd\nGithub\nAbout CS24: Problem Solving with Computers-II\nWelcome to CS24! The goal of this class is to solve problems efficiently using data structures and algorithms. You’ll learn about abstract data types e.g. stacks, queues, priority_queues, sets, and maps; the concrete data structures used to implement them, e.g. vectors, and binary trees; and how to reason about the complexity of the operations performed on the data structures. Another goal is to become proficient with coding in C++ and using the C++ Standard Template Library (STL) to succeed in technical coding interviews and future classes!\n\nData Structures Visualization from VisuAlgo\n\nInteractive data structure visualizations from VisuAlgo\n\nInstructor: Diba Mirza  \t  Office Hours: T: noon - 2p, HFH 2119\nLectures: MW 12:30p - 1:45p, GIRV 1004  \t \nSections: R: 10a - 10:50a , 1p - 1:50p, Phelps 3525 in Phelps 3525   Link to section slides  \n\nGraduate Student Researcher: Nikhil Kapasi  \n\nTeaching Assistants (TAs) Sarah Canto Hyatt  \n\nLearning Assistants (LAs): Christian Kantchev, Nikita Huynh, Nandini Dharwadkar, Aiden Shi, Kyle Manternach  \n\nRequired Textbooks\nSavitch\tData Structures and Other Objects Using C++ by Main & Savitch\tPrimary textbook (also used in CS32)\nOP\tOpen Data Structures by Morin\tFree online; used for complexity and algorithmic topics\nPre-reading assignments in the lecture schedule use these shortforms (e.g., “Savitch: 10.1–10.3” or “OP: 1.3”).\n\nQuizzes\nThere are 4 quizzes given during lecture. The lowest quiz score will be replaced by the final exam score if the final score is higher.\n\nQuiz\tDate\nQuiz 1\tWednesday, October 7, 2026\nQuiz 2\tWednesday, October 21, 2026\nQuiz 3\tMonday, November 9, 2026\nQuiz 4\tWednesday, December 2, 2026\nQuizzes are 30 minutes at the beginning or end of lecture. No make-ups; see the syllabus for full policy.\n\nFinal Exam\nThe final exam is comprehensive and covers all course material.\n\nDate: Tuesday, December 8, 2026\nTime: Noon - 3:00 PM\nLocation: GIRV 1004 (Same as lecture hall)\nCaliber Coding Practice / Homework / Mock Interviews\nThe full list of assignment deadlines for formative assessments (coding practice/homework), as well as mock interview booking and slots, is available on Caliber — not on this site. Check Caliber regularly for due dates and available slots.\n\nLectures\nLecture schedule with dates, materials, and readings\nLecture Date\tLink\tDescription\tReading\n2026-09-28\tlect01\tCourse introduction: CS16 review and ADTs (slides) (annotated slides)\tSavitch: 2.1 - 2.5, 3.1\n2026-09-30\tlect02\tOperator Overloading, and the Big Four (slides) (annotated slides)\tSavitch: 4.3 - 4.4, 5.1, 5.3\n2026-10-05\tlect03\tComplexity Analysis (slides) (annotated slides)\tOP: 1.3, Dasgupta: 0.1 - 0.3\n2026-10-07\tlect04\tQuiz 1, C++ STL Tour (slides) (annotated slides)\tSavitch: 12.1, 10.1 - 10.3\n2026-10-12\tlect05\tBinary Search Trees: under the hood of std::set (slides) (annotated slides)\tSavitch: 10.4, 10.5\n2026-10-14\tlect06\tBST Traversals, Iterators, Templates (slides) (annotated slides) (handout)\tSavitch: 3.1 - 3.3\n2026-10-19\tlect07\tStack + Queue (slides) (annotated slides) (handout)\tSavitch: 7.1 - 7.4, 8.1 - 8.4\n2026-10-21\tlect08\tQuiz 2\t\n2026-10-26\tlect09\tPriority Queue (slides) (annotated slides)\tSavitch: 1.2, 8.4 (Priority Queues)\n2026-10-28\tlect10\tBinary Heaps (slides) (annotated slides) (handout)\tSavitch: 11.1 - 11.2\n2026-11-02\tlect11\tHashtables (slides) (annotated slides)\tProf. Suri's CS 130A handout\n2026-11-04\tlect12\tGraph representation with applications to Neural Networks (slides) (annotated slides) (handout)\tSavitch: 15.1 - 15.2\n2026-11-09\t\tQuiz 3 + Reflection\t\n2026-11-11\t\tNo lecture - Veterans Day\t\n2026-11-16\tlect13\tGraph search: Breadth first traversal (slides) (annotated slides)\tSavitch: 15.3\n2026-11-18\tlect14\tGraph Search: Depth first traversal (slides) (annotated slides)\tSavitch: 15.4\n2026-11-23\tlect15\tMergesort: Divide and Conquer + Heapsort (slides) (annotated slides)\tSavitch: 13.1 - 13.2\n2026-11-25\tlect16\tComplexity Analysis Revisited: Graph Search and std::set (slides) (annotated slides)\t\n2026-11-30\tlect17\tFinal Review (slides) (annotated slides) (handout)\t\n2026-12-02\t\tQuiz 4 + Reflection\t\nLab Assignments\nnum\tready?\tdescription\tassigned\tdue\nlab00\ttrue\tGetting started with Github (optional lab)\t\t\nlab01\ttrue\tImplementing a linked list- OOP style\tMon 10/05 09:00AM\tFri 10/16 11:59PM\nlab02\ttrue\tBinary Search Tree\tWed 10/14 09:00AM\tFri 10/23 11:59PM\nlab03\ttrue\tImplementing a min-heap\tWed 10/28 09:00AM\tFri 11/06 11:59PM\nProgramming Projects\nnum\tready?\tdescription\tassigned\tdue\npa01\ttrue\tCard game using Binary Search Trees\tMon 10/19 09:00AM\tFri 11/06 11:59PM\npa02\ttrue\tApplication of data structures to a movie dataset\tWed 10/28 09:00AM\tFri 11/13 11:59PM\npa03-tutorial\ttrue\tA Gentle Introduction to Graphs and Neural Networks\t\t\npa03\ttrue\tApplication of graphs to machine learning\tFri 11/13 09:00AM\tFri 12/04 11:59PM\nOffice Hours\n\nCC BY-NC-SA 2.0, Diba Mirza, Fall 2026.\n\ngithub site\nedit this page on github\nBuild Status",
+          "sha256": "4a3a0d6e019b0cd777473b0346cc1cd051307f302521b6a904933de8a367ad82"
+        }
+      ],
+      "topics": [
+        {
+          "id": "cs24.consolidated.memory",
+          "name": "Memory allocation and management",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1696,
+              "end": 1784,
+              "text": "Explain the C++ memory model, including stack vs. heap allocation and memory management."
+            },
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1696,
+              "end": 1784,
+              "text": "Explain the C++ memory model, including stack vs. heap allocation and memory management."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.complexity",
+          "name": "Algorithm complexity analysis",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1889,
+              "end": 1993,
+              "text": "Analyze algorithm and data structure efficiency using asymptotic notation (Big-O, Big-Theta, Big-Omega)."
+            },
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1889,
+              "end": 1993,
+              "text": "Analyze algorithm and data structure efficiency using asymptotic notation (Big-O, Big-Theta, Big-Omega)."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.layout",
+          "name": "Memory layout and representation",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1696,
+              "end": 1784,
+              "text": "Explain the C++ memory model, including stack vs. heap allocation and memory management."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.lists",
+          "name": "List data structures",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1785,
+              "end": 1888,
+              "text": "Design and implement abstract data types (e.g., lists, trees, graphs) using object-oriented principles."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.adt",
+          "name": "Abstract data types",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1785,
+              "end": 1888,
+              "text": "Design and implement abstract data types (e.g., lists, trees, graphs) using object-oriented principles."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.trees",
+          "name": "Tree data structures",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1785,
+              "end": 1888,
+              "text": "Design and implement abstract data types (e.g., lists, trees, graphs) using object-oriented principles."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.graphs",
+          "name": "Graph data structures",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1785,
+              "end": 1888,
+              "text": "Design and implement abstract data types (e.g., lists, trees, graphs) using object-oriented principles."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.oo",
+          "name": "Object-oriented programming and design",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1785,
+              "end": 1888,
+              "text": "Design and implement abstract data types (e.g., lists, trees, graphs) using object-oriented principles."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.stl",
+          "name": "Standard libraries / STL",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 2073,
+              "end": 2156,
+              "text": "Utilize the C++ Standard Template Library (STL) effectively in program development."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.stacks",
+          "name": "Stack data structures",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1283,
+              "end": 1357,
+              "text": "Data structures introduced include stacks, queues, lists, trees, and sets."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.queues",
+          "name": "Queue data structures",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1283,
+              "end": 1357,
+              "text": "Data structures introduced include stacks, queues, lists, trees, and sets."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.sets",
+          "name": "Set data structures",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24/cs24_f26.txt",
+              "start": 1283,
+              "end": 1357,
+              "text": "Data structures introduced include stacks, queues, lists, trees, and sets."
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.cpp_resources",
+          "name": "C++ special member functions (Big Three / Big Four)",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24_f26_lecture_schedule.txt",
+              "start": 2600,
+              "end": 2638,
+              "text": "Operator Overloading, and the Big Four"
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.operator_overloading",
+          "name": "Operator overloading",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24_f26_lecture_schedule.txt",
+              "start": 2600,
+              "end": 2638,
+              "text": "Operator Overloading, and the Big Four"
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.maps",
+          "name": "Map data structures",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24_f26_lecture_schedule.txt",
+              "start": 277,
+              "end": 324,
+              "text": "stacks, queues, priority_queues, sets, and maps"
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.vectors",
+          "name": "Vectors / array lists",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24_f26_lecture_schedule.txt",
+              "start": 384,
+              "end": 409,
+              "text": "vectors, and binary trees"
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.iterators",
+          "name": "Iterators",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24_f26_lecture_schedule.txt",
+              "start": 3017,
+              "end": 3053,
+              "text": "BST Traversals, Iterators, Templates"
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.hashing",
+          "name": "Hashing",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24_f26_lecture_schedule.txt",
+              "start": 3442,
+              "end": 3452,
+              "text": "Hashtables"
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.sorting",
+          "name": "Sorting algorithms",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24_f26_lecture_schedule.txt",
+              "start": 3929,
+              "end": 3969,
+              "text": "Mergesort: Divide and Conquer + Heapsort"
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.templates",
+          "name": "Templates and generic programming",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24_f26_lecture_schedule.txt",
+              "start": 3017,
+              "end": 3053,
+              "text": "BST Traversals, Iterators, Templates"
+            }
+          ]
+        },
+        {
+          "id": "cs24.consolidated.heaps",
+          "name": "Heap data structures",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs24_f26_lecture_schedule.txt",
+              "start": 3352,
+              "end": 3364,
+              "text": "Binary Heaps"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "4fd3b11423107fe583fa",
+          "college": "Mount San Antonio College",
+          "code": "CISP 34 + CISP 34L",
+          "documents": [
+            {
+              "id": "source_files/6f/6fcb4256db565330aae99df04b18b4e7c303512eee980002f78e7f1c7563ffd9.txt",
+              "name": "CISP 34 + CISP 34L",
+              "text": "Category 3. Skills DemonstrationsLABORATORY TOPICAL OUTLINECategory 1. Substantial written assignments for this course include:Category 2. Computational or non-computational problems solving demonstrationsCategory 4. Objective Examinations- 2-4 pages of program design and documentation for 3 or more projects- Design efficient C++ programs- Analyze program errors- Short answer questions on C++ programming concepts and techniquesSAMPLE ASSIGNMENTS1. Design a program with a class Employee that has private data: name and salary. Salary is a variable of typeMoney, which is a separate class. Overload operators greater, less, greater or equal, less or equal andcompare for class Money and create an array of Employees, put several objects into this array and let theprogram find Employee with the highest salary. Submit documentation for this program.2. Design a program that plays \"guess the number\" game as follows: Your program chooses the number to beguessed by selecting an integer at random in the range 1-1000. The program then displays the following text inthe label: I have a number between 1 and 1000. Can you guess my number? Please enter your first guess.Use textboxes, labels and colors for the form. Submit documentation for this program.3. Design a program that prints out a bank statement. The program input is a sequence of transactions. Eachtransaction has the form: day, amount, and description. Your program should read in the description and thenprint out a statement listing all deposits, withdraws and the daily balance for each day. Submit documentationfor this program.METHODS OF EVALUATIONTEXTBOOK 1Title:Introduction to Programming with C++Author(s):LiangDate:2022Open Education Resource:Object-oriented programming in C++. Covers data structures, GUI, database, web services. Students must takeCISP 34L concurrently.SCHEDULE DESCRIPTIONObject-oriented programming in C++ concepts and principles. Covers data structures: vectors, linked lists, queues,stacks and hash tables, graphical-user interface (GUI), database access, and web services. Students must beenrolled in CISP 34L, a concurrent lab co-requisite.CATALOG DESCRIPTIONCourse Outline with InformationMEASURABLE OBJECTIVES1. Design applications to create, update, and maintain random data files.2. Select appropriate data structures to given programming situations.3. Design dialog boxes and menus using visual programming tools.4. Design multi-tier applications using Web services.5. Recognize appropriate situations to use Windows API and DLL files.LECTURE TOPICAL OUTLINE- Object-oriented programming (OOP) concepts- Random file programs and updates- Generic classes and structures- Value types- Exception handling- Arrays, collections, properties, and data structures- Delegates and events- Data structures, queues, linked lists, stacks, vectors, and hashing- Framework Class library (FCL)- Windows Application Programming Interface (API) and Dynamic-link library (DLL)- Multi-tier applications using Web services- Windows forms- Form controls- Menu- Graphical output and files- Access to a database- Final exam\n\nCOURSE OUTLINE:  CISP 3411/26/2026Mt SAN ANTONIO COLLEGE--FOR COMPLETE OUTLINE OF RECORD SEE Mt SAC WEBCMS DATABASE--Page 3 of 3\n\nStudents completing CISP 34 - Advanced C++ Programming Lecture will be able to create event-driven program, using Windows Forms\nStudents completing CISP 34 - Advanced C++ Programming Lecture will be able to connect C++ program to the database and incorporate SQL statements into C++ code.\n\nStudents completing CISP 34L- Advanced C++ Programming Laboratory will be able to apply their knowledge in event-driven programs by creating application using Windows Forms.\nStudents completing CISP 34L - Advanced C++ Programming Laboratory will be able to apply their knowledge in connection C++ program to the database and incorporating SQL statements to write GUI application\n\nCategory 3. Skills DemonstrationsLABORATORY TOPICAL OUTLINECategory 1. Substantial written assignments for this course include:Category 2. Computational or non-computational problems solving demonstrationsCategory 4. Objective Examinations- Create efficient C++ programs - Test and debug programs- Code C++ programs for business applicationsSAMPLE ASSIGNMENTS1. Make a project, consisting of 3 modules: student.cpp, course.cpp and register.cpp. Write a source and headerfile for a program that registers students for courses. Design a class student that stores the name of thestudent and the id number and array (vector) of all course numbers for which the student is registered. Designa class course that stores the course number, and array (vector) of the id numbers of all students who areregistered for this course. In the register.cpp implement functions that add and drop students and print courselists.2. Create a program that calculates the body mass index (BMI) for a person. Use the personType classpresented in Chapters 12 and 13 as a base class. Derive a personBMI class that includes member variablesfor the person's height and weight. In addition, include a member function that calculates a person’s BMI(weight in lbs. / height in inches squared x 703). Include appropriate constructors, accessor and mutatormethods, and a pair of member variables to hold an acceptable maximum and minimum range for the BMI(you can find this information on the Internet). Override the personType print function to display the normalrange of a BMI as well as the name and BMI of the person. Create separate header and implementation filesfor all of your classes, and write a short program to test them. Skip NavigationSkip Settings.3. Define a base class person that will contain universal information, including name, address, birth date, genderand identification (student, worker etc.). Derive from this class the following classes: -Student -Worker -Student_worker Write a program that asks user to input information (student, worker etc) and creates a list ofpersons. Give user choice to view list by gender and by identification (list of people who are students, list ofpeople who are workers, etc.).If the course is degree applicable, substantial written assignments in this course are inappropriate because:METHODS OF EVALUATIONTEXTBOOK 1Title:Introduction to Programming with C++Author(s):LiangDate:2022Open Education Resource:C++ Object-oriented programming lab. Covers data structures, GUI, database, web services. Students must takeCISP 34 concurrently.SCHEDULE DESCRIPTIONLaboratory for object-oriented programming in C++ concepts. Covers principles covers data structures: vectors,linked lists, queues, stacks and hash tables, graphical-user interface (GUI), database access, and web services.Students must be enrolled in CISP 34, a concurrent lecture co-requisite.CATALOG DESCRIPTIONCourse Outline with InformationMEASURABLE OBJECTIVES1. Create, update, and maintain random data files.2. Apply appropriate data structures to given programming situations.3. Create dialog boxes and menus using visual programming tools.4. Create multi-tier applications using Web services.5. Create programs using Windows API and DLL files.LECTURE TOPICAL OUTLINE- Creating programs in C++ with the following features or techniques:A highlighted bar menu- Structure for a random file- Random file update- Indexed file access or generic menu header file- Template based data structures- Window with file and help menus- An \"about box\" dialog box for data entry- Data transfer-dialog box to structure- Writing to a data files using Windows Application Programming Interface (API) and Dynamic-link library (DLL)- Adding a tool box and custom icons-This course is a computer programming laboratory course. Design and documentation are done in the lecture course.\n\nCOURSE OUTLINE:  CISP 34L11/26/2026Mt SAN ANTONIO COLLEGE--FOR COMPLETE OUTLINE OF RECORD SEE Mt SAC WEBCMS DATABASE--Page 3 of 3",
+              "sha256": "6fcb4256db565330aae99df04b18b4e7c303512eee980002f78e7f1c7563ffd9"
+            }
+          ],
+          "matches": [
+            {
+              "topic": "cs24.consolidated.memory",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.complexity",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.layout",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.lists",
+              "spans": [
+                {
+                  "document": "source_files/6f/6fcb4256db565330aae99df04b18b4e7c303512eee980002f78e7f1c7563ffd9.txt",
+                  "start": 1965,
+                  "end": 1970,
+                  "text": "lists",
+                  "alias": "lists"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.adt",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.trees",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.graphs",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.oo",
+              "spans": [
+                {
+                  "document": "source_files/6f/6fcb4256db565330aae99df04b18b4e7c303512eee980002f78e7f1c7563ffd9.txt",
+                  "start": 1716,
+                  "end": 1743,
+                  "text": "Object-oriented programming",
+                  "alias": "object-oriented programming"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.stl",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.stacks",
+              "spans": [
+                {
+                  "document": "source_files/6f/6fcb4256db565330aae99df04b18b4e7c303512eee980002f78e7f1c7563ffd9.txt",
+                  "start": 1979,
+                  "end": 1985,
+                  "text": "stacks",
+                  "alias": "stacks"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.queues",
+              "spans": [
+                {
+                  "document": "source_files/6f/6fcb4256db565330aae99df04b18b4e7c303512eee980002f78e7f1c7563ffd9.txt",
+                  "start": 1972,
+                  "end": 1978,
+                  "text": "queues",
+                  "alias": "queues"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.sets",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.cpp_resources",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.operator_overloading",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.maps",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.vectors",
+              "spans": [
+                {
+                  "document": "source_files/6f/6fcb4256db565330aae99df04b18b4e7c303512eee980002f78e7f1c7563ffd9.txt",
+                  "start": 4517,
+                  "end": 4523,
+                  "text": "vector",
+                  "alias": "vector"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.iterators",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.hashing",
+              "spans": [
+                {
+                  "document": "source_files/6f/6fcb4256db565330aae99df04b18b4e7c303512eee980002f78e7f1c7563ffd9.txt",
+                  "start": 2842,
+                  "end": 2849,
+                  "text": "hashing",
+                  "alias": "hashing"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.sorting",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.templates",
+              "spans": [
+                {
+                  "document": "source_files/6f/6fcb4256db565330aae99df04b18b4e7c303512eee980002f78e7f1c7563ffd9.txt",
+                  "start": 7352,
+                  "end": 7360,
+                  "text": "Template",
+                  "alias": "template"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.heaps",
+              "spans": []
+            }
+          ],
+          "matchedTopics": 7,
+          "prediction": {
+            "score": 0.9006514747492239,
+            "recommended": true,
+            "historicalMatch": true,
+            "source": "Saved course-held-out evaluation, split 0, all signals, ccset_prototype_logreg. Not a final pooled result or live faculty decision."
+          }
+        },
+        {
+          "id": "e0fa6762228f6bcceb99",
+          "college": "Chabot College",
+          "code": "CSCI 20",
+          "documents": [
+            {
+              "id": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+              "name": "CSCI 20",
+              "text": "Course Description\nCatalog Description:\nCSCI 20 - Introduction to Data Structures\n4.00 Units\nDesign and implementation of larger projects using object-oriented software engineering principles. Emphasis on definition and use of data structures. Includes specification of Abstract Data Types, recursion, dynamic memory allocation, stacks, linked lists, priority queues, graphs, binary trees, heaps, sorting and searching, algorithm analysis, hashing techniques, random access files.\nPrerequisite: CSCI 15, Strongly Recommended: MTH 1.\n\nLearning Outcomes and Objectives\nUpon completion of this course, the student should be able to:\ndefine the term abstract data type (ADT);\ndefine a list ADT and implement list ADT as array and vector class;\nimplement list ADT as singly and doubly linked list class;\ndefine a stack ADT and implement stack ADT as array (or vector) and as a linked list;\ndefine a queue ADT and implement queue ADT as array (or vector) and as linked list;\ndefine a binary tree ADT and implement binary tree class;\ndefine a binary search tree ADT and derive a binary search tree class from binary tree class;\nwrite recursive methods and explain how recursion is implemented;\nimplement selected iterative and recursive searching and sorting algorithms;\ndesign and implement a search that uses a hashing function;\nexplain the concept of time efficiency for algorithms using Big-O notation;\nperform a runtime analysis of InsertionSort, QuickSort and other sorting algorithms;\ndefine a graph ADT and implement a graph using an adjacency list or an adjacency matrix;\ndesign and code a complete program of 500 lines or more.\nUpon the completion of this course, the student should be able to:\nDefine a stack ADT and implement a stack ADT as array (or vector) and as a linked list.\nDesign and code a complete program of 500 lines or more.\nExplain how recursion is implemented.\nManipulate arrays using pointer notation.\nWrite recursive methods.\n\nCourse Content\nCourse Content (Lecture):\nData abstraction\nConcept of ADT\nTypical operations on an ADT\nImplementation issues\nElementary search algorithms\nSequential search\nBinary search\nTime efficiency of algorithms\nBig-O, theta and omega notation and time-behavior\nExamples: Time order of sequential and binary search, sorting algorithms\nNotions of intractable and unsolvable problems\nImplementing linear data structure ADTs\nList as array or vector\nList as singly and doubly linked list\nQueue and priority queue as array, vector or linked list\nStack as array, vector or linked list\nBig-O time-order of traversal, insertion, and deletion for above data structures\nApplications such as evaluation of postfix (RPN) and infix expressions\nRecursion\nBase and general case\nApplications such as evaluation of the binomial coefficient, reverse traversal of a linked list, binary search, sorting, tree traversal\nStack activation record and its role in implementing recursive calls\nComparison of recursive and iterative algorithms\nImplementing binary tree ADTs\nBasic terminology: leaf, root, level, depth, balanced, full, complete\nBuilding a binary tree: inserting and deleting nodes\nBinary tree traversals: preorder, inorder, postorder\nBinary search tree\nBuilding a binary search tree: inserting nodes. Deleting nodes is optional.\nUse of binary search tree to search and sort data\nComplete binary trees: building a heap\nTime order of various binary tree operations\nSort algorithms\nElementary O(n-squared) sorts: InsertionSort, SelectionSort, BubbleSort\nRecursive O(nlog n) sorts: QuickSort, MergeSort, HeapSort\nHashing algorithms\nConcept of searching by direct access: Hash tables\nConstruction of an elementary hashcode function\nResolving collision by linear probing and chaining\nApplication of hash codes to storage of records in an direct access file or object\nGraphs\nBasic terminology: vertex or node, edge or arc or link, weighted graphs, connected or complete graphs, cyclic or acyclic graphs, sparse and dense graphs, directed and undirected graphs\nBasic graph algorithms such as: depth-first and breadth-first search, graph partitioning, Hamiltonian Path and Hamiltonian Cycle, Shortest Path, Traveling Salesman, Minimal Spanning Tree\nCourse Content (Laboratory):\nDesigning larger projects (500 lines of code or more)\nClass design diagrams\nIndustry documentation standards\nUse of inheritance for code reuse\nTop-down and bottom-up design\nTesting issues and techniques\n\nAssignments\n1. Typical Assignments\nWrite a program that uses the string hash function hFstring on page 658 to create a hash table of size 499 using the words in “anagrams.dat”. For each word in the file, output: 1) the word 2) the hash index obtained for that work using linear probe addressing, and, 3) the number of probes needed to insert the word in the table. After all the words have been processed, output the three quantities requested in exercise # 15 (c) on page 718, namely, the load factor, the average number of probes to locate a word in the table and a word not in the table.\n\nMethods of Evaluation\n2. Methods of Evaluating Student Progress\nA minimum of two midterms\nWriting and implementation of various assigned programming projects that demonstrate competent knowledge of a range of the topics in the course outline.\nDesign, coding, testing and documentation of at least one project of 500 lines of code or longer.\nFinal Examination\n",
+              "sha256": "b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160"
+            }
+          ],
+          "matches": [
+            {
+              "topic": "cs24.consolidated.memory",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 310,
+                  "end": 327,
+                  "text": "memory allocation",
+                  "alias": "memory allocation"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.complexity",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 420,
+                  "end": 438,
+                  "text": "algorithm analysis",
+                  "alias": "algorithm analysis"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.layout",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.lists",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 344,
+                  "end": 349,
+                  "text": "lists",
+                  "alias": "lists"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.adt",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 270,
+                  "end": 289,
+                  "text": "Abstract Data Types",
+                  "alias": "abstract data types"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.trees",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 383,
+                  "end": 388,
+                  "text": "trees",
+                  "alias": "trees"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.graphs",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 368,
+                  "end": 374,
+                  "text": "graphs",
+                  "alias": "graphs"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.oo",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.stl",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.stacks",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 329,
+                  "end": 335,
+                  "text": "stacks",
+                  "alias": "stacks"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.queues",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 360,
+                  "end": 366,
+                  "text": "queues",
+                  "alias": "queues"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.sets",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.cpp_resources",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.operator_overloading",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.maps",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.vectors",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 726,
+                  "end": 732,
+                  "text": "vector",
+                  "alias": "vector"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.iterators",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.hashing",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 440,
+                  "end": 447,
+                  "text": "hashing",
+                  "alias": "hashing"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.sorting",
+              "spans": [
+                {
+                  "document": "source_files/b9/b9e2fd45d4dcb958c3d305471f4248a07b53062ea38f0d6334b35562802c3160.txt",
+                  "start": 397,
+                  "end": 404,
+                  "text": "sorting",
+                  "alias": "sorting"
+                }
+              ]
+            },
+            {
+              "topic": "cs24.consolidated.templates",
+              "spans": []
+            },
+            {
+              "topic": "cs24.consolidated.heaps",
+              "spans": []
+            }
+          ],
+          "matchedTopics": 11,
+          "prediction": {
+            "score": 0.9754051365665829,
+            "recommended": true,
+            "historicalMatch": true,
+            "source": "Saved course-held-out evaluation, split 0, all signals, ccset_prototype_logreg. Not a final pooled result or live faculty decision."
+          }
+        }
+      ]
+    },
+    {
+      "id": "CS32",
+      "term": "Fall 2026",
+      "syllabi": [
+        {
+          "id": "syllabi/cs32/cs32_f26.txt",
+          "name": "cs32_f26.txt",
+          "text": "Course Syllabus\nEdit\nUpdate (10/29): Slip day policy updated to clarify about multi-part projects and pair projects\nUpdate (10/24): Lab/HW/Project release and due dates have been updated\nImportant Course Policies/Resources\nGrading Scheme Office Hours\nCourse Information\nLectures: Tue/Thu, 9:30 AM - 10:45 AM (📍LSB 1001)\n(https://map.ucsb.edu/?\nDiscussion Sections: Fridays 2PM, 3PM, 4PM, 5PM (📍PHELPS 3525 id=1982#!m/618904) )\nHomework/Lab/Project Submissions: https://www.gradescope.com/ (https://\nwww.gradescope.com/)\nQ&A/Discussion: https://piazza.com/ucsb/fall2026/cs32 (https://piazza.com/ucsb/fall2026/cs32)\nLecture Demo Code: https://github.com/ucsb-cs32-f26/lecture-demos (https://github.com/\nucsb-cs32-f26/lecture-demos)\nAnonymous Feedback: https://forms.gle/kjtNGnv9g7yAgvAU9 (https://forms.gle/\nkjtNGnv9g7yAgvAU9)\nAI Policy for CMPSC32: please find the AI policy here d/1dhnBQXfkYldyZpTjRKVZzuOnIGJA-HqBZltxzPoAu8c/edit?usp=sharing)\nTeaching Team Information\nInstructor: Nabeel Nasir (nabeeln@ucsb.edu)\nOffice Hours: Mondays 1PM - 3PM, HFH 1111 (Temporary office for this quarter)\nTeaching Assistants (TAs):\n(https://docs.google.com/document/\nName Email Office Hours\nYeganeh\nAghamohammadi\nHitomi Nakayama Yutao Xie yeganeh@ucsb.edu Wednesday 12-2, TA Trailer\nnakayama@ucsb.edu Thursday 10:30-12:30, TA Trailer\nyutaoxie@ucsb.edu Friday 4-6pm, Henley Hall 2118\nUndergraduate Learning Assistants (ULAs):\nName Email Office Hours\nTyler Raff traff@ucsb.edu Wednesday 12:00-2:00, Phelps 3525\nChazz Yu chazz@ucsb.edu Tuesday 11:45-13:45, Phelps 3525\nThursday 1:00-3:00pm, TA Trailer (Trailer\nRiley Zhu rileyzhu@ucsb.edu\n936, Rm 103)\nDiscussion Section Location TAs\nFri 2:00 PM PHELPS 3525 Yeganeh\nFri 3:00 PM PHELPS 3525 Hitomi\nFri 4:00 PM PHELPS 3525 Yutao\nCourse Overview and Prerequisites\nThis course builds on the foundations introduced in CMPSC 16 and CMPSC 24. We will explore more\nadvanced features of C++\n, object-oriented programming, programming tools and the compilation\npipeline, selected data structures and algorithms, as well as introductory topics in computer\narchitecture and operating systems using the C programming language.\nPrerequisites: CMPSC 24 with a grade of C or better.\nLearning Objectives\nBy the end of this course, you will:\n1. Understand use of object-oriented programming and appreciate its value compared to procedural\nprogramming\n2. Enhance your knowledge about the C++ programming language by learning some advanced\ntopics\n3. Learn some CS algorithm topics including sorting and hashing\n4. Explain how modern operating systems manage processes and threads on multicore hardware,\nand design correct and efficient concurrent C programs using POSIX threads by reasoning about\nexecution context, shared memory, synchronization, and performance trade-offs\n5. Develop skills to identify and fix issues with your code by means of debugging and memory\nhandling tools, and test-driven development\nTextbooks and Other Learning Material\nThe following are required textbooks for this course:\n•\n•\n•\n“Problem Solving with C++” by Walter Savitch, 10th edition (9th is ok to use)\n“Data Structures and Other Objects Using C++” by Michael Main & Walter Savitch, 4th edition\n“Dive into Systems” by Suzanne J. Matthews, Tia Newhall, & Kevin C. Webb. Available free here\n(https://diveintosystems.org/book/) . (will be used to cover Computer Architecture and\nOperating Systems topics)\nI am also a big fan of Learn C++ (https://www.learncpp.com/) , which provides an excellent, up-to-\ndate reference on C++\n. But some of the topics may be dense and a bit too into the weeds, but it’s still\nan excellent resource!\nGrading Scheme\nYour course grade will be calculated as follows:\nItem Grade % Notes\nHomework Assignments 10%\nThere are 8 of these (roughly one per week).\nAll homework assignments are equally weighted.\nLowest homework will be dropped\nLab Assignments 10%\nThere are 8 of these (roughly one per week).\nAll labs are equally weighted.\nProjects 15%\nThere are 4 of these (roughly one every two weeks).\nAll projects are equally weighted.\nMidterm Exam 30% In-person, required, no makeup.\nFinal Exam 35% Cumulative, in-person, required, no makeup.\nAttendance and Participation\nStudents are expected to keep up their attendance of lectures, although I will not actively take\nattendance in class. I will often ask for participation, usually in the form of answering poll questions in\nclass using iClicker, a free tool that can be used from a smartphone or laptop computer. This link\n(https://help.lsit.ucsb.edu/hc/en-us/articles/360054938191-iClicker-Cloud-for-Students) will tell you more\nabout how to download and use iClicker as a UCSB student.\nAssignments\nThis course has Homework assignments, Projects, and Labs.\nHomework assignments and Labs are issued weekly.\nProjects are longer coding assignments which build on labs, and reinforce topics covered during\nlecture and sections. You will be given two weeks to work on your projects. They can take time to\nfinish, so start early!\nYou can only turn in your assignments on Gradescope, so we will not accept nor grade assignments\nemailed to us. At the end of the quarter, I will drop the lowest homework.\nRandom Code Reviews for Labs/Projects\nAll lab and project submissions are subject to random code review. Any student may be selected, and\nselection does not imply suspicion of misconduct.\nA code review is a short oral session with the instructor or a TA, similar in format to a technical coding\ninterview. You may be asked to walk through your submitted code, explain your design decisions,\ndescribe how specific functions or sections work, or make a small modification on the spot. You are\nexpected to understand every part of the code you submit.\nIf you are unable to adequately explain parts of your submission, the instructor may, at his\ndiscretion, adjust the points awarded for that lab or project. Where there is evidence of\nacademic dishonesty, the matter may also be referred under UCSB's academic integrity policies.\nYou will be notified if your submission is selected, and reviews will be scheduled within a reasonable\ntime after the submission deadline.\nHomework Submission Instructions and Template Penalty\nHomework assignments will be distributed as PDF documents. You must submit your completed\nhomework as a PDF file via Gradescope, no other file format will be accepted or graded.\nPlease edit the provided PDF template directly and write your answers only within the space allotted\nfor each question. Whether handwritten (then scanned/photographed) or typed, your work must be\nclear and legible.\nSubmissions that do not use the provided PDF template will be penalized 20 points.\nExams\nThis course has a midterm exam and a final exam. Both will be in-person and in our classroom.\nTaking both these exams is required to pass the course. There are NO make ups for missed\nexams.\nCourse Schedule\nWeek Date Lecture Topics HW/Lab Projects\nWeek0 09/24 Intro Week1\n09/29 Vectors, C++ Memory Layout\n10/01 Refresher on C++ Functions and Classes\nH01, L01: released\nH01, L01: due\nH02, L02: released\nWeek2\n10/06 Big 3, Inheritance in C++\n10/08 Polymorphism in C++\nH02, L02: due\nH03, L03: released\nWeek3\n10/13 Virtual functions and Abstract Classes 10/15 Quad Time Sorting Algorithms Analysis + Quick Sort\nP01: released\nH03, L03: due\nH04, L04: released\nWeek4\nWeek5\n10/20 C++ to C transition\nInternals of dynamic memory allocation + Function\n10/22\nPointers\n10/27 Midterm Exam 10/29 C compilation process + Memory padding\nH04, L04: due\nNo new HW/Lab\nH05, L05: released\nP01: due\nP02: released\nWeek6\nWeek7\nWeek8\n11/03 Basic computer architecture + memory hierarchy\n11/05 OS: Intro\n11/10 OS: Processes 11/12 OS: Process Management\n11/17 OS: Inter-process Communication, pipes, signals\n11/19 Multithreading\nH05, L05: due\nNo new HW/Lab\nH06, L06: released\nP02: due\nP03: released\nH06, L06: due\nH07, L07: released\n11/24 Multithreading and Synchronization I\nH07, L07: due\nH08, L08: released\nWeek9\n11/26 Holiday: Thanksgiving\nP03: due\nP04: released\nWeek10\n12/01 Multithreading and Synchronization II H08, L08: due\n12/03 Exam Review\n12/08 Final Exam (8am - 10am)\n12/10 P04: due\nNotes:\n• The lecture topics, projects, labs, homework, and/or their dates are subject to change or re-\narrangement.\nClass Grade Distributions\nThese are calculated to 2 decimal places and very strictly assigned.\nRange Grade Range Grade\n[93 - 100] A [77 - 80) C+\n[90 – 93) A- [73 - 77) C\n[87 – 90) B+ [70 - 73) C-\n[83 – 87) B [60 - 70) D\n[80 – 83) B- < 60 F\nA+ grades: These may be awarded to the very best performing students in the class—but the cutoff\nfor A+ grades will be determined at the end of the course at the discretion of the instructor (there is no\npredetermined cutoff---an average of 97 or more doesn't guarantee you an A+ grade.) If I decide to\ncurve the grade (it’s not guaranteed that I will), I will do so on the final class scores and not on any\nindividual item.\nF grades: If you miss your final exam, you will receive an F, regardless of your running score\nin the class. If you feel that I or the TAs have made a mistake (like adding up a grade incorrectly),\nthen you should certainly bring that to my attention in an expedient fashion.\nPlease do NOT ask me to round up your final class grade at the end of the quarter. Please know that\nI will not engage with you in these requests. If you have any questions about how grades are\ncomputed, please feel free to ask, and I would be happy to explain further.\n“Slip” days for Labs, Projects, and Homework\nAssignments\nYou have a total of 7 \"slip\" days to use throughout the quarter for labs, projects, and homework\nassignments. You may use up to 2 slip days on any one lab, project, or homework. We will\nautomatically apply the slip days if you submit the lab, project, or homework late. After using 2 slip\ndays (or if you run out of slip days) there will be a 20% penalty for one day late. After that the lab,\nproject, or homework will not be accepted.\nMulti-part projects. Each part of a project counts as a separate assignment with its own due date.\nYou may use up to 2 slip days on each part. Slip days used on one part do not extend the due date of\nthe next part, so submitting one part late leaves you less time for the next.\nProjects done in pairs. Slip days belong to each student, not to the pair. If a pair submits late, each\npartner is charged the same number of slip days. If one partner does not have enough slip days left,\nthe late penalty applies only to that partner. For example, if a pair submits 1 day late and only one\npartner has a slip day left, that partner uses it and receives full credit, while the other partner receives\nthe 20% penalty. Before deciding to submit late, check that both partners have enough slip days.\nMake up Policy\nNo makeup is allowed for assignments except in rare cases, if there is a documented family\nemergency, documented extended illness, documented required court appearance, or other situation\nbeyond the students' control (with documentation), then the professor may grant additional make up\ndays entirely at the instructor's discretion – but this is not a guarantee or a right.\nAgain: No makeup is allowed for missed exams whatsoever.\nRegrade Requests\nIf you believe that a grade on an assignment is wrong, you may ask for a review for a possible re-\ngrade. For assignments, you have to place a request via Gradescope within 3 days from when the\ngrade was issued.\nHow to Succeed in This Course\nBecause you are going to learn a lot of topics and develop new skills, this course is designed around\ngiving you a lot of practice. To properly apply the topics you learn taught here, you need to develop an\nintuition for them, so I suggest (1) prototyping your solutions constantly, (2) testing your\nunderstanding, and (3) refining your understanding when you change your design/approach/code/etc.\nWriting a lot of code this way will help you build an understanding on when and how to apply the\ntechniques you learn in this class.\nDebugging memory bugs (or bugs in general) can get frustrating. You have to become a very good\ndebugger – it’s an essential skill to master as a programmer and this, like all skills, comes with\npractice. Definitely reach out to the teaching team via Piazza or during our office hours if you get\nstuck. If you need to share your code to ask questions, you can include a link to your assignment\nrepo on GitHub.\nAssistance to Students\nThis class has teaching assistants (TAs) and undergraduate learning assistants (ULAs). The TAs will\nlead labs and hold office hours. The ULAs will also be holding office hours and helping you during\nlabs.\nYou can also pose questions and answer each other’s questions on Piazza. Please do not use Piazza\nto post outright solutions to homework or lab problems – you can, of course, discuss the exercises\nand ways to solve the problems.\nIf you have questions that you’d rather email us with (for example, those of a personal nature), then\nPLEASE put “CS32” in the subject line.\nNote to Students with Disabilities\nPlease register your accommodation requests with DSP at your very earliest opportunity – this is best\ndone by the first or second week of the quarter. Make sure that you submit your DSP request no later\nthan one week before a scheduled exam. The instructor will accommodate students only according to\ninformation gotten from the DSP office.\nUCSB and Instructor’s Policies on Academic\nIntegrity and Honesty\nAcademic Integrity\nIt is expected that students attending the University of California understand and subscribe to the\nideal of academic integrity, and are willing to bear individual responsibility for their work. Any work\n(written or otherwise) submitted to fulfill an academic requirement must represent a student's original\nwork. Any act of academic dishonesty, such as cheating or plagiarism, will subject a person to\nUniversity disciplinary action. Using or attempting to use materials, information, study aids, or\ncommercial \"research\" services not authorized by the instructor of the course constitutes cheating.\nRepresenting the words, ideas, or concepts of another person (or copied from an LLM like\n“ChatGPT”) without appropriate attribution is plagiarism. Whenever another person's written work is\nutilized, whether it be a single phrase or longer, quotation marks must be used and sources cited.\nParaphrasing another's work, i.e., borrowing the ideas or concepts and putting them into one's \"own\"\nwords, must also be acknowledged.\nI will report the violation to the Associate Dean of Students for possible referral to the Conduct\nCommittee. That committee has the authority to impose a range of sanctions, including suspension.\nFurther information is available at: https://studentconduct.sa.ucsb.edu/academic-integrity\n(https://studentconduct.sa.ucsb.edu/academic-integrity)\nCheating on exams\nIf you come across a previous quarter’s midterm or final, you are under the obligation of the\nuniversity’s “code of conduct” to surrender it (and all copies of it) to me. If, however, you choose to\nstudy from a previous quarter’s midterm or final, no matter how that exam came into your possession,\nbe aware that you are cheating, and if found out will receive a zero.\nDuring exams, you may not look at another student’s test or answers, share your answers/test with\nanother student, nor remove a test from the exam room. All of these behaviors are forms of\ncheating and will result in a zero on the exam, at minimum.\nNon-discrimination Policies\nUnder Title IX, university students are protected from harassment and discrimination based on gender\nand sex. If a student feels uncomfortable or in need of support at any time related to their gender,\nsex, and/or sexual orientation, please contact your TA and/or course instructor immediately. If a\nstudent would like to disclose information related to pronouns, name changes, or identities, we\nencourage you to do so. UCSB's Resource Center for Sexual and Gender Diversity on the 3rd floor of\nthe Student Resource Building is also available to advocate and be of and support to students.\nYou can specify your preferred pronouns on GOLD, these are shown in GauchoSpace. Similarly, you\ncan check others' pronouns when responding to refer to them properly in this class. Remember that it\nis always okay to use someone's name to avoid using the wrong pronouns for them. For more\ninformation, visit http://rcsgd.sa.ucsb.edu/education/pronouns (http://rcsgd.sa.ucsb.edu/\neducation/pronouns) .\nAll students have the right to learn and participate in a classroom environment free of intimidation,\nharassment, and discrimination based on characteristics such as gender, race, age, sexual\norientation, disability, religious or political beliefs and affiliations. I will address any related issues that\nsurface immediately; please help me to cultivate a positive classroom environment by communicating\nany concerns that you have.\nStatement on Sexual Harassment\nUCSB does not tolerate sexual harassment/sexual violence, which is prohibited by University policy\nand state and federal law. The Title IX Compliance and Sexual Harassment Policy Compliance Office\n(TIX/SHPC) provides assistance in preventing and resolving and investigating complaints of sexual\nharassment/sexual violence and gender discrimination. https://oeosh.ucsb.edu/titleix/ (https://\noeosh.ucsb.edu/titleix/)\nMandatory Reporting\nAs an instructor, one of my responsibilities is to help create a safe learning environment on our\ncampus. I want to ensure that students feel they can speak to me, but I also want students to be\ninformed that I have a mandatory reporting responsibility related to my role as an instructor. I am\nrequired to share information regarding sexual misconduct or information about a crime that may\nhave occurred on UCSB's campus or in the community. A result of my mandated report will be that\nstudents will receive outreach and resources from the campus Title IX office. Students may speak to\nsomeone confidentially by contacting CARE, Campus Advocacy, Resources & Education at the 24/7\nadvocacy line at (805) 893-4613 (tel:(805)%20893-4613) or visit them in person at the Student\nResource Building.\nMental Health\nPersonal concerns such as stress, anxiety, relationships, depression, cultural differences, can\ninterfere with the ability of students to succeed and thrive. For helpful resources, please contact\nUCSB Counseling & Psychological Services (CAPS) at 805-893-4411 (tel:805-893-4411) or visit http://\ncounseling.sa.ucsb.edu (http://counseling.sa.ucsb.edu) .\nAdditional Campus Resources\nIf you experience difficulty in this course for any reason, please don't hesitate to contact your\ninstructor. The following campus services might also be beneficial to you. Please use them as\nneeded.\nDisabled Students Program\nLocation: 2120 Student Resources Building | 805.893.2668 (tel:805.893.2668) | http://\ndsp.sa.ucsb.edu/ (http://dsp.sa.ucsb.edu/)\nThe Disabled Students Program offers many services, such as reading services, notetaking\nassistance, test-taking accommodations, and registration assistance. For more information on these\nservices, eligibility, and registration, please call or visit the Disabled Students Program office.\nCSO Safety Escorts\n805.893.2000 (tel:805.893.2000) | https://www.police.ucsb.edu/cso/cso-safety-escorts (https://\nwww.police.ucsb.edu/cso/cso-safety-escorts)\nThe CSO (Community Service Organization) Escort Program is a free service provided to all\nstudents, faculty and community members during the evening and early morning hours. The objective\nof the escort service is to provide a safer mode of transportation through campus and Isla Vista. The\nescort service is based on the \"buddy\" system which is to simply provide another person to travel with\nyou to your destination. The CSO Escort Service can be used by simply calling the Police Dispatch\nthrough the Escort Phone Line at 893-2000 (tel:893-2000) . Escorts can also be requested through the\nRed Emergency Phones located all over campus.\nFood For All\nIf you are facing any challenges securing food or housing, and believe this may affect your\nperformance in the class, you are urged to meet with a Food Security and Calfresh Advocate, who is\naware of the broad variety of resources that UCSB has to offer (see their drop-in hours at\nfood.ucsb.edu). You are also urged to contact the professor or teaching assistant if you are\ncomfortable doing so. Please visit food.ucsb.edu (http://food.ucsb.edu) for additional resources\nincluding Calfresh (http://food.ucsb.edu/calfresh) , the AS Food Bank (https://\nfoodbank.as.ucsb.edu/) , and more (http://food.ucsb.edu/about/learn/resource-guides) .\nCampus Learning Assistance Service\nLocation: Student Resource Building 3210 | 805.893.3269 (tel:805.893.3269) | http://\nclas.sa.ucsb.edu/ (http://clas.sa.ucsb.edu/)\nCLAS helps students increase their mastery of course material through course-specific tutoring and\nacademic skills development. The tutorial groups and drop-in tutoring schedules are posted on the\nwebsite. CLAS also provides workshops and counseling in test-taking as well as paper-writing skills.\nCounseling Services (CAPS)\nLocation: Building 599 | 805.893.4411 (tel:805.893.4411) | http://caps.sa.ucsb.edu/ caps.sa.ucsb.edu/)\n(http://\n(http://\nCounseling Services offers counseling for personal concerns and crisis intervention, stress\nmanagement, self-help information, and connections to off-campus mental health resources.\nThere is a Mental Health Peer Services in CAPS that offers drop-in peer counseling, massage & egg\nchairs, workshops on managing stress (and many other topics), as well as one-on-one sessions with\na peer to help students learn coping skills to reduce anxiety (School Anxiety Program).\nCARE (Campus Advocacy, Resources & Education)\nLocation: Student Resource Building, 1st Floor | http://wgse.sa.ucsb.edu/Care/ wgse.sa.ucsb.edu/Care/)\nProvides confidential advocacy and support to anyone impacted by sexual assault, dating/domestic\nviolence and stalking.\nOﬃce of Student Life\nLocation: Student Resource Building 1104 & 2260 | 805.893.4569 (tel:805.893.4569) | http://\nosl.sa.ucsb.edu/ (http://osl.sa.ucsb.edu/)\nThe Office of Student Life provides assistance with student emergencies, administrative withdrawals,\nand other unique academic situations and options.\nONDAS Student Center\nLocation: Kerr Hall 1150 | 805.893.3457| http://ondas.ucsb.edu/ (http://ondas.ucsb.edu/)\nThe OSC offers academic support, mentoring, special programming, and community for all UCSB\nstudents, especially first generation students.\nTransfer Student Center\nLocation: UCSB Library, First Floor, Ocean Side | http://www.transfercenter.ucsb.edu/ www.transfercenter.ucsb.edu/)\nA space for transfer students to make connections, find academic support, mentoring, and special\nprograms.\nUndocumented Student Services\nLocation: 2210 Student Resource Building | 805.893.5609 (tel:805.893.5609) http://www.sa.ucsb.edu/\nDreamScholars/ (http://www.sa.ucsb.edu/DreamScholars/)\nUSS provides general counseling to undocumented and mixed status students. Services include\n(http://\naccess to student mentors, programs and legal service referrals.\nEducational Opportunity Program\nLocation: Student Resource Building, Room 2210 | 805.893.4758 (tel:805.893.4758) | http://\neop.sa.ucsb.edu/ (http://eop.sa.ucsb.edu/)\nEOP provides advising, mentoring, and programming for first generation and income eligible\nstudents.\nOﬃce of International Students & Scholars\nLocation: Student Resource Building, Room 3130 | 805.893.2929 (tel:805.893.2929) | http://\noiss.sa.ucsb.edu/oiss-home (http://oiss.sa.ucsb.edu/oiss-home) OISS provides immigration\nsupport for the UCSB community, advising for international students, and cultural programming.\nAcademic Initiatives\nNumber: 805.893.2720 (tel:805.893.2720) | http://academics.sa.ucsb.edu/ academics.sa.ucsb.edu/)\nStudent Affairs Academic Initiatives facilitates student academic and leadership opportunities, and\ncommunity engagement.\n",
+          "sha256": "be9e951ab399ff6ac4c7c9e946a6a0102c66334d68b970ba0b0d8bfa35e7da4d"
+        }
+      ],
+      "topics": [
+        {
+          "id": "cs32.consolidated.memory",
+          "name": "Memory allocation and management",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7364,
+              "end": 7428,
+              "text": "Internals of dynamic memory allocation + Function\n10/22\nPointers"
+            },
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7364,
+              "end": 7428,
+              "text": "Internals of dynamic memory allocation + Function\n10/22\nPointers"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.complexity",
+          "name": "Algorithm complexity analysis",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7228,
+              "end": 7278,
+              "text": "Quad Time Sorting Algorithms Analysis + Quick Sort"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.layout",
+          "name": "Memory layout and representation",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 6950,
+              "end": 6976,
+              "text": "Vectors, C++ Memory Layout"
+            },
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7454,
+              "end": 7492,
+              "text": "C compilation process + Memory padding"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.debugging",
+          "name": "Debugging and debugging tools",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 2792,
+              "end": 2925,
+              "text": "Develop skills to identify and fix issues with your code by means of debugging and memory\nhandling tools, and test-driven development"
+            },
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 2792,
+              "end": 2925,
+              "text": "Develop skills to identify and fix issues with your code by means of debugging and memory\nhandling tools, and test-driven development"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.concurrency",
+          "name": "Concurrency and multithreading",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7759,
+              "end": 7773,
+              "text": "Multithreading"
+            },
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 2621,
+              "end": 2691,
+              "text": "design correct and efficient concurrent C programs using POSIX threads"
+            },
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 2621,
+              "end": 2691,
+              "text": "design correct and efficient concurrent C programs using POSIX threads"
+            },
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 2711,
+              "end": 2788,
+              "text": "execution context, shared memory, synchronization, and performance trade-offs"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.os_processes",
+          "name": "Operating systems and process management",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7640,
+              "end": 7649,
+              "text": "OS: Intro"
+            },
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7676,
+              "end": 7698,
+              "text": "OS: Process Management"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.cpp_resources",
+          "name": "C++ resource management",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7086,
+              "end": 7111,
+              "text": "Big 3, Inheritance in C++"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.ipc",
+          "name": "Interprocess communication",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7705,
+              "end": 7752,
+              "text": "OS: Inter-process Communication, pipes, signals"
+            },
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7705,
+              "end": 7752,
+              "text": "OS: Inter-process Communication, pipes, signals"
+            },
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7705,
+              "end": 7752,
+              "text": "OS: Inter-process Communication, pipes, signals"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.classes",
+          "name": "Classes",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 6983,
+              "end": 7021,
+              "text": "Refresher on C++ Functions and Classes"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.compilation",
+          "name": "Compilation and build process",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7454,
+              "end": 7492,
+              "text": "C compilation process + Memory padding"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.tdd",
+          "name": "Test-driven development",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 2792,
+              "end": 2925,
+              "text": "Develop skills to identify and fix issues with your code by means of debugging and memory\nhandling tools, and test-driven development"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.sorting",
+          "name": "Sorting algorithms",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7228,
+              "end": 7278,
+              "text": "Quad Time Sorting Algorithms Analysis + Quick Sort"
+            },
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 2464,
+              "end": 2524,
+              "text": "Learn some CS algorithm topics including sorting and hashing"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.inheritance",
+          "name": "Inheritance",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7086,
+              "end": 7111,
+              "text": "Big 3, Inheritance in C++"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.polymorphism",
+          "name": "Polymorphism",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7118,
+              "end": 7137,
+              "text": "Polymorphism in C++"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.virtual_functions",
+          "name": "Virtual functions",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7183,
+              "end": 7221,
+              "text": "Virtual functions and Abstract Classes"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.abstract_classes",
+          "name": "Abstract classes",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7183,
+              "end": 7221,
+              "text": "Virtual functions and Abstract Classes"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.hashing",
+          "name": "Hashing",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 2464,
+              "end": 2524,
+              "text": "Learn some CS algorithm topics including sorting and hashing"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.function_pointers",
+          "name": "Function pointers",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7364,
+              "end": 7428,
+              "text": "Internals of dynamic memory allocation + Function\n10/22\nPointers"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.vectors",
+          "name": "Vectors / array lists",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 6950,
+              "end": 6976,
+              "text": "Vectors, C++ Memory Layout"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.functions",
+          "name": "Functions",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 6983,
+              "end": 7021,
+              "text": "Refresher on C++ Functions and Classes"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.c_programming",
+          "name": "C programming",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7344,
+              "end": 7363,
+              "text": "C++ to C transition"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.architecture",
+          "name": "Computer architecture",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7587,
+              "end": 7633,
+              "text": "Basic computer architecture + memory hierarchy"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.hierarchy",
+          "name": "Memory hierarchy",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7587,
+              "end": 7633,
+              "text": "Basic computer architecture + memory hierarchy"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.synchronization",
+          "name": "Thread synchronization",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 7883,
+              "end": 7919,
+              "text": "Multithreading and Synchronization I"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.shared_memory",
+          "name": "Shared memory",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 2711,
+              "end": 2788,
+              "text": "execution context, shared memory, synchronization, and performance trade-offs"
+            }
+          ]
+        },
+        {
+          "id": "cs32.consolidated.concurrent_performance",
+          "name": "Concurrent-program performance",
+          "syllabusEvidence": [
+            {
+              "document": "syllabi/cs32/cs32_f26.txt",
+              "start": 2711,
+              "end": 2788,
+              "text": "execution context, shared memory, synchronization, and performance trade-offs"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "1ca42df4dbae9b9736a5",
+          "college": "Sacramento City College",
+          "code": "CISP 400",
+          "documents": [
+            {
+              "id": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+              "name": "CISP 400",
+              "text": "Course Description\nThis course is an introduction to object oriented programming using C++. Topics include differences between C and C++ including declarations, constants, operators, function calling by value and reference, strict type checking; function members and overloading; inheritance and multiple inheritance; derived classes, protected members, and virtual functions. Transferable: CSU; UC; C-ID COMP 122 General Education: Local GE L2\n\nLearning Outcomes and Objectives\nUpon completion of this course, the student will be able to: compare and contrast structured and object oriented software design methodologies. design and implement object oriented software applications using Unified Modeling Language and the C++ language. design and implement reusable software components using inheritance, containment, or polymorphism (overload, overrides, templates, virtual or pure virtual classes, and generic classes).\n\nCourse Content\nIntroduction to the Linux/UNIX environment: logging on to and off from the Linux/UNIX server\nchanging the user password\nbasic Linux/UNIX commands\ncreating and navigating directories\nusing the help pages\nusing Linux/UNIX text editors\ncreating a simple C/C++ source code file\ncompiling source code and linking object code\nrunning the executable files Review of the C programming language: basic C Syntax\noperator precedence and associativity\ncasting, coercion, and promotion\nstorage classes\nscope rules\narrays\nfunctions and prototypes\npointers\narrays of pointers\nenumerated types C and C++ programming\nsyntax: void and blank function parameters\nconst versus #define\ninline template functions versus macros\nstrict type checking\npass by reference and pass by value\npassing pointers by value and by reference\ndefault parameter values\ncasting\ntype bool, zero, non-zero\nrecursion Introduction to basic C++ classes: review of the C struct\nobjects\ndata members\nmember functions\nconstructors\ndestructors\nprivate and public\nautomatic initialization and clean-up\ninitialization versus assignment Basic C++ classes: encapsulation\ndata abstraction and information hiding\nuser interface' multiple files: header versus source/object\npublic versus private member functions\noperator overloading\nthe \"this\" pointer\nthe pre-processor and multiple header file inclusion\nLinux/UNIX make files and automatic compilation Intermediate C++ classes: operator overloading and friend functions\ndata member access functions\nconst and static member functions\nconst and static data members\npointer data members\nreference data members\ndynamic memory management\nUnified Modeling Language (UML) as tool to build design model Container and proxy classes: iterators\nimplementation hiding\npointers to classes\npointer initialization\nforward class declaration Inheritance basics: base and derived classes\nthe \"is a\" relation\npointers to base class and derived class objects\nprotected members\nnon-virtual, virtual, and virtual functions Inheritance intermediate: redefining a non-virtual function and default parameters\ndown casting\nabstract base classes\ndirect and indirect base classes\nfunction overriding\ninheritance and friend functions\ncomposition versus inheritance\nUML modeling Inheritance Inheritance advanced\ndynamic type versus static type\nthe hiding and slicing problems\nthe copy constructor and inheritance\nthe virtual function table\npolymorphism\nvirtual destructors Private inheritance: the \"has a\" relationship\nprivate inheritance and abstract base classes\nprivate inheritance versus composition Multiple public inheritance: naming conflicts\nintermediate classes C++ interactive input and output: class ios and multiple inheritance\nclasses istream, ostream, and iostream C++ file input and output: classes ofstream, ifstream, and fstream\ntext and non-text files\nfile manipulation\nfile structures: random access versus sequential access Exception handling: types of errors\nerror handling schemes\nasynchronous versus synchronous errors\ntry, throw, and catch\nstack unwinding\nexceptions and inheritance\nprocessing operator new failures\nre-throwing an exception Template classes: class design\npre-compiled object code\nmember and friend functions\nsoftware design: templates versus inheritance Standard template library\nvector: member functions and operators\nlist: member functions and operators\niterators Smart pointers\nlazy evaluation\ndeep copy versus shallow copy\nreference counting\nautomatic garbage collection\ndynamic versus static memory Final Examination\nProject Presentation and Discussion\n",
+              "sha256": "0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd"
+            }
+          ],
+          "matches": [
+            {
+              "topic": "cs32.consolidated.memory",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 2548,
+                  "end": 2565,
+                  "text": "memory management",
+                  "alias": "memory management"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.complexity",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.layout",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.debugging",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.concurrency",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.os_processes",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.cpp_resources",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 4310,
+                  "end": 4324,
+                  "text": "Smart pointers",
+                  "alias": "smart pointers"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.ipc",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.classes",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 326,
+                  "end": 333,
+                  "text": "classes",
+                  "alias": "classes"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.compilation",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 2323,
+                  "end": 2334,
+                  "text": "compilation",
+                  "alias": "compilation"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.tdd",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.sorting",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.inheritance",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 280,
+                  "end": 291,
+                  "text": "inheritance",
+                  "alias": "inheritance"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.polymorphism",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 821,
+                  "end": 833,
+                  "text": "polymorphism",
+                  "alias": "polymorphism"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.virtual_functions",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 2977,
+                  "end": 2993,
+                  "text": "virtual function",
+                  "alias": "virtual function"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.abstract_classes",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 3030,
+                  "end": 3051,
+                  "text": "abstract base classes",
+                  "alias": "abstract base classes"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.hashing",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.function_pointers",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.vectors",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 4224,
+                  "end": 4230,
+                  "text": "vector",
+                  "alias": "vector"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.functions",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 366,
+                  "end": 375,
+                  "text": "functions",
+                  "alias": "functions"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.c_programming",
+              "spans": [
+                {
+                  "document": "source_files/0d/0d0fba2b6f90f416be5780fb66ca08150e9113bce7d87912215809871479f4fd.txt",
+                  "start": 1301,
+                  "end": 1314,
+                  "text": "C programming",
+                  "alias": "C programming"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.architecture",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.hierarchy",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.synchronization",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.shared_memory",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.concurrent_performance",
+              "spans": []
+            }
+          ],
+          "matchedTopics": 11,
+          "prediction": null
+        },
+        {
+          "id": "25fd6d993068d10d849d",
+          "college": "Crafton Hills College",
+          "code": "CSCI 120",
+          "documents": [
+            {
+              "id": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+              "name": "CSCI 120",
+              "text": "Crafton Hills CollegeCourse Outline Report\nCSCI 120 - Introduction to Computer Science II (C++)\nDiscipline: Computer Science\nDepartment: Multimedia and Information Technology\nDepartment: Computer and Information Sciences\nTerm Effective: Fall 2018\nRequisites\nPrerequisite: CSCI 110\nEntrance Skill\nA. Requisite Skills:\nNone\nB. Recommended Skills:\nNone\nUnits and Hours\nSemester Units: 3.000\nLecture Units: 2\nLecture Contact Hours: 32 - 36\nLecture Out of Class Hours: 64 - 72\nIndependent Study Units: 0\nIndependent Study Contact Hours: 0\nIndependent Study Out of Class Hours: 0\nLab/Field Units: 1\nLab/Field Contact Hours: 48 - 54\nLab/Field Out of Class Hours: 0\nActivity Units: 0\nActivity Contact Hours: 0\nActivity Out of Class Hours: 0\nTotal Units: 3\nTotal Contact Hours: 80 - 90\nTotal Out of Class Hours: 64 - 72\nTotal Student Learning Hours: 144 - 162\nRecommended Course Enrollment: 25\nNeed for the Course\nCurrent government projections show that, by 2018, more than 800,000 high-end computing jobs will be created in the economy, making it one of the fastest growing occupational fields, and that five of the top ten fastest growing will be in computing-related fields. Moreover, jobs for computer scientists have high projected growth of 25 to 30% in the Inland Empire. Computer science and engineering bachelor degrees are in high demand; however, the US Bureau of Labor Statistics estimates that there are several unfilled jobs for every computer science graduate. Therefore, there are great needs to develop and support undergraduate education in computer science. In response to these needs, Crafton Hills College has developed CSCI 120 as a part of a comprehensive computer science program. This course is the second in a four-semester sequence in computer science. It is also a core course of the Computer Science Transfer Model Curriculum, which is developed following the Association for Computing Machinery (ACM) recommendation. This course is degree applicable, applies to the AS and AS-T degrees in Computer Science, and transfers to CSU and to UC.\n\nGoals for the Course\nTo fulfill the college’s mission to advance the education and success of students in a  quality learning environment and its vision to be the premier community college for transfer preparation by offering up-to-date, transfer-level coursework in a high-quality, two-year computer science curriculum.\nTo provide a foundational computer science course in our computer science curriculum that prepares students for further computer science education at four-year universities.\nCatalog/Schedule Description\nObject-oriented software development using the C++ language. Emphasizes software engineering principles and development for substantial programs. Topics include abstract data types, overloading, inheritance, polymorphism, recursion, pointers, and fundamental data structures.\nStudent Learning Outcomes:\nUpon satisfactory completion of the course, students will be able to:\nDesign, implement, test, and debug object-oriented programs in C++.\nDesign, implement, test, and debug recursive functions and procedures.\nWrite C++ programs that involve pointers and dynamic memory allocation.\nCourse Objectives\nUpon satisfactory completion of the course, students will be able to:\nDesign, implement, test, and debug object-oriented programs in C++.\nCompare and contrast object-oriented analysis and design with structured analysis and design.\nExplain how abstraction mechanisms support the creation of reusable software components.\nDiscuss the properties of good software design.\nJustify the philosophy of object-oriented design and the concepts of encapsulation, abstraction, inheritance, and polymorphism.\nIdentify and describe the properties of a variable such as its associated address, value, scope, persistence, and size.\nDescribe the concept of recursion and give examples of its use.\nDesign, implement, test, and debug recursive functions and procedures.\nWrite programs that involve pointers and dynamic memory allocation.\nWrite programs that use fundamental data structures including arrays, records, strings, linked lists, stacks, queues, hash tables, and trees.\nImplement abstract data types using C++.\nEvaluate tradeoffs in lifetime management (e.g. reference counting vs. garbage collection).\nCourse Content\nLecture Outline\nThe C++ Language\nArrays, Vectors, and Strings\nReview of arrays\nVectors\nArray type for strings\nClass for strings\nPointers and References\nGetting the address of a variable\nPointer variables\nThe relationship between arrays and pointers\nPointer arithmetic\nDynamic memory allocation\nDynamic arrays\nDeclarations and Types\nPrimitive types\nConcept of types as a set of values together with a set of operations\nDeclaration models (binding, visibility, scope, lifetime)\nType-checking\nAbstraction and Memory Management\nAbstraction mechanisms \nParameterization mechanisms (reference vs. value)\nReference counting vs. garbage collection\nData representation in memory\nStatic, stack, and heap allocation\nActivation records\nStorage management\nStructured Data\nAccessing structure members\nInitializing a structure\nArrays of structures\nStructures as function arguments and return values\nEnumerated data types\nSoftware Design Concepts, Principles, and Strategies \nObject-oriented Programming (OOP)\nProcedural vs. object-oriented programming\nAbstract data types\nOOP Design principles \nIntroduction to Unified Modeling Language (UML)\nClasses\nDefining classes\nConstructors\nDestructors\nMember Functions\nPublic and private\nArrays and classes\nRefining vs. overloading\nMore about Classes\nInstance and static members\nFriends of classes\nCopy constructors\nOperator overloading\nObject conversion\nAggregation\nCollection classes and iteration protocols\nInheritance, Polymorphism, and Virtual Functions\nWhat is inheritance\nProtected members and class access\nConstructors and instructors in base and derived classes\nRedefining base class functions\nClass hierarchies\nPolymorphism and virtual member functions\nAbstract base classes and pure virtual functions\nMultiple inheritance\nNamespaces\nTemplates\nFunction templates\nClass templates\nStandard Template library\nFundamental Data Structures\nLinked Lists\nStacks\nQueues\nHash tables\nTrees\nImplementation of and strategies for choosing data structure\nRecursion\nConcept of recursion\nRecursion functions\nDivide-and-conquer strategies\nRecursive backtracking\nSolving problems with recursion\nLab Outline\n \nRepresentative Texts and Instructional Materials\nThese suggested materials serve as examples of required intensity and do not limit the selection of alternative high quality texts or OER resources.\nTextbooks: Problem Solving with C++, Savitch, W., Pearson, 2018\nStarting Out with C++: From Control Structures through Objects, Gaddis, T., Pearson, 2017\nBig C++: Late Objects, Horstmann, C., Wiley, 2018\nProgramming in C++ & Data Structures., zyBooks, zyBooks.com, 2017\nMethods of Instruction\nAudio Visual Presentations\nClass Activities\nClass Discussions\nCollaborative Group Work\nComputer-aided Instruction\nDemonstration\nDistributed Education\nLab\nLecture\nEmergency Remote Instruction Yes\nIn emergency circumstances that require campus closure, remote instruction may be incorporated. Courses offered remotely will achieve or adapt stated learning outcomes for the remote environment. Instruction will maintain regular effective contact through conferencing and LMS applications. Instructional materials will be adapted to meet ADA compliance. Instructors will be supported through available campus resources including Alternative Media and Assistive Technology Specialist, DSPS Office, PD Lead, DE Lead, and other available resources to help ensure that instructional materials are accessible to persons with disabilities.\nUniversal Design for Learning (UDL) and Diversity, Equity, Inclusion, Accessibility and Antiracism (DEIAA)\nUDL and UDL Curricular Design Framework\nUniversal Design for Learning (UDL) and Diversity, Equity, Inclusion, Accessibility, and Anti-Racism (DEIAA) principles are intentionally embedded throughout the Course Outline of Record to support equitable learning and facilitate DEIAA review through the following elements:\nCourse Title: Titles are written clearly to reflect content using inclusive language that supports understanding for all students and avoids \"gatekeeping\" terminology.\nCatalog Description: Descriptions use accessible, asset-based language that validates student experiences and engages diverse learners.\nObjectives and Course Learning Outcomes: Objectives and outcomes are stated clearly to advance equitable results and include the critical analysis of diversity and equity within the discipline.\nContent: Curriculum is intentionally designed to accommodate different learning needs and reflect inclusive, non-monocultural perspectives.\nOutside of Class Assignments: Assignments offer diverse ways to demonstrate mastery and reduce barriers to provide equitable, engaging practice aligned with course goals.\nMethods of Instruction: Instruction utilizes an inclusive design framework featuring multi-modal delivery and active participation responsive to a broad range of cultural perspectives.\nMethods of Evaluation: Evaluation utilizes transparent assessments—both formative and summative—prioritizing clear communication and iterative feedback to eliminate achievement gaps.\nDigital Accessibility (WCAG & Section 508): All digital components, including documents, media, and third-party tools, are designed to meet current WCAG (Level AA) and Section 508 standards. This ensures that technology serves as a bridge to content rather than a barrier to entry for students using assistive technologies.\nDistance Education: Course design ensures full digital accessibility and equivalent engagement across all modalities through Regular and Substantive Interaction (RSI).\nRegular and Substantive Interaction (RSI): Scheduled, instructor-led interactions support student persistence by initiating frequent, meaningful feedback and building a sense of belonging.\nRepresentative Textbooks & OER: Selection prioritizes zero-cost materials and Open Educational Resources (OER) to eliminate financial barriers that disproportionately affect minoritized students.\nInstructional Materials: Materials incorporate authors and scholars from diverse backgrounds to ensure representative perspectives and a globally relevant curriculum.\nAnti-Racist Curriculum Audit: Course content and disciplinary histories are critically examined to challenge systemic biases and integrate the contributions of historically excluded BIPOC scholars.\nDistance Education\n1. Distance Education Format\nRecommended Online Enrollment: 25\nHybrid - Partially Online (PO): Instruction involving regular and substantive interaction (RSI) for some portion of the approved contact hours that takes place synchronously or asynchronously and is supported by materials and activities delivered in person and online through the college's learning management system, and through the use of other required materials. This includes periodic synchronously scheduled meetings for lecture, lab, or testing where the instructor and student are together. Any portion of a class that is delivered online must follow a separate approval process. The approved online portion must fulfill all Title 5 regulations for regular and substantive interaction. The class schedule indicates when and where the in-person meetings occur and how many hours are to be completed online. Any scheduled or synchronous online meetings should also be included in the schedule of courses.\nSynchronous/Asynchronous Fully Online (FO): Instruction involving regular and substantive interaction (RSI) that takes place synchronously or asynchronously and is supported by online materials and activities delivered through the college's learning management system and using other required materials. All approved instructional contact hours, including online proctored assessments, are delivered through these online interactions, ensuring consistent instructor-led guidance, feedback, and proactive outreach. No in-person assessments are required. Estimated time a student would spend on course-related tasks per week for each course unit: the student should spend a minimum of 1 hour online and 2 hours of additional work offline. For example: a 3-unit class would have 3 hours online and 6 additional hours offline per week.\n2. The Department of Education stipulates that faculty teaching hybrid or fully online sections comply with regulations regarding Regular and Substantive Interaction (RSI) with students. Below is a summary of methods that can be used to reflect RSI in online courses. Use at least two of the methods below:\nMonitor and guide regularly scheduled class discussions (either using Zoom or in Canvas) and participate when concepts need clarification, providing ways to establish connections between concepts and student ideas using methods such as guided questions, Socratic dialog, and Q and A.\nRegular feedback given to students on their submitted work through Canvas Speedgrader in written, video, and/or audio format; document markup on student work; and/or rubrics in Canvas.\nProactive instructor outreach by responding to student questions in a timely manner through office hours, email, Canvas Inbox, and/or other communication tools, but also when students have not logged in for a week, have missing assignments, or appear to need help without asking for it.\nRegular use of Canvas announcements with substantial support such as study tips, preview of key concepts, explanation of a vocabulary word, and other.\nRegularly scheduled office hours posted in areas such as the home page, syllabus, welcome page, and/or other.\nRegularly scheduled live instruction (e.g., Zoom lectures in real time) for synchronous classes\nOther No\n3. Accessibility: Accommodations regarding disabled student accessibility to online content must be made as prescribed in the Distance Education Guidelines regarding Section 508, as published by the California Community College Chancellor’s office. For example: The following are general principles that should be followed in ensuring that distance education courses are accessible to students with disabilities.\nA. All DE resources must be designed to afford students with disabilities maximum opportunity to access distance education resources “anytime, anywhere” without the need for outside assistance (i.e., sign language interpreters, aides, etc.).\nB. Distance education resources must generally be designed to provide “built-in” accommodation (i.e., closed captioning, descriptive narrative) and/or interface design/content layout, which is accessible to “industry standard” assistive computer technology in common use by persons with disabilities. Whenever possible, information should be provided in the alternative format preferred by the student.\nC. Adoption of access solutions which include assigning assistants (i.e., sign language interpreters, readers) to work with an individual student to provide access to distance education resources should only be considered as a last resort when all efforts to enhance the native accessibility of the course material have failed.\nD. Access to DE courses, resources and materials include the audio, video, and text components of courses. Access to resources and materials include the audio, video, multimedia and text components of Web sites, electronic chat rooms, e-mail, instructional software, CD-ROM, DVD, laser disc, video tape, audio tape, electronic text, and print materials. Where access to Web sites not controlled by the college is required or realistically necessary to completion of a course, the college must take steps to ensure that such sites are accessible or provide the same material by other accessible means.\nE. Distance education courses, resources and materials must be designed and delivered in such a way that the level of communication and course taking experience is the same for students with or without Disabilities.\nLast Revision\n2017-11-13\nBoard Approval\n2017-12-14",
+              "sha256": "afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203"
+            }
+          ],
+          "matches": [
+            {
+              "topic": "cs32.consolidated.memory",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 4804,
+                  "end": 4821,
+                  "text": "Memory Management",
+                  "alias": "memory management"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.complexity",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.layout",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 4938,
+                  "end": 4957,
+                  "text": "Data representation",
+                  "alias": "data representation"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.debugging",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 2988,
+                  "end": 2993,
+                  "text": "debug",
+                  "alias": "debug"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.concurrency",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.os_processes",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.cpp_resources",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.ipc",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.classes",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 5426,
+                  "end": 5433,
+                  "text": "Classes",
+                  "alias": "classes"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.compilation",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.tdd",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.sorting",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.inheritance",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 2781,
+                  "end": 2792,
+                  "text": "inheritance",
+                  "alias": "inheritance"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.polymorphism",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 2794,
+                  "end": 2806,
+                  "text": "polymorphism",
+                  "alias": "polymorphism"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.virtual_functions",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 5765,
+                  "end": 5782,
+                  "text": "Virtual Functions",
+                  "alias": "virtual functions"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.abstract_classes",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 5987,
+                  "end": 6008,
+                  "text": "Abstract base classes",
+                  "alias": "abstract base classes"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.hashing",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 4126,
+                  "end": 4137,
+                  "text": "hash tables",
+                  "alias": "hash tables"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.function_pointers",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.vectors",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 4339,
+                  "end": 4346,
+                  "text": "Vectors",
+                  "alias": "vectors"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.functions",
+              "spans": [
+                {
+                  "document": "source_files/af/afa53339871ac7ef2ef67f8ecaddc9db5c0c4fe71c3fd06e5e9ab77ebbe7e203.txt",
+                  "start": 3072,
+                  "end": 3081,
+                  "text": "functions",
+                  "alias": "functions"
+                }
+              ]
+            },
+            {
+              "topic": "cs32.consolidated.c_programming",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.architecture",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.hierarchy",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.synchronization",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.shared_memory",
+              "spans": []
+            },
+            {
+              "topic": "cs32.consolidated.concurrent_performance",
+              "spans": []
+            }
+          ],
+          "matchedTopics": 11,
+          "prediction": null
+        }
+      ]
+    }
+  ]
+}
