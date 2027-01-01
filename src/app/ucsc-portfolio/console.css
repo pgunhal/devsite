@@ -144,3 +144,29 @@
 .portfolio-simple .original-unreel img{max-width:32rem;margin-top:1.25rem}
 @media(max-width:650px){.portfolio-simple .reels-demo{grid-template-columns:1fr;justify-items:center;gap:1rem}.portfolio-simple .reels-demo-controls{width:100%;max-width:320px}.portfolio-simple .reels-phone{width:min(320px,100%)}.portfolio-simple .reels-demo>figcaption{max-width:320px}}
 @media(max-width:360px){.portfolio-simple .reels-window{height:400px}}
+.portfolio-simple .instagram-home,.portfolio-simple .instagram-messages{position:absolute;inset:0;background:#090909;color:#fff;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;font-size:12px}
+.portfolio-simple .instagram-stories{display:flex;justify-content:space-around;gap:8px;padding:8px 10px 14px;border-bottom:1px solid #ffffff25}
+.portfolio-simple .instagram-stories>div{display:grid;justify-items:center;gap:5px;font-size:9px}
+.portfolio-simple .instagram-stories b{display:grid;place-items:center;width:46px;height:46px;background:#242424;border:2px solid #d9689c;border-radius:50%;font-size:15px;font-weight:500}
+.portfolio-simple .instagram-post-account{display:flex;align-items:center;gap:8px;padding:10px;font-size:11px}
+.portfolio-simple .instagram-post-account>span:last-child{margin-left:auto}
+.portfolio-simple .placeholder-avatar{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#393333;font-size:12px;flex-shrink:0}
+.portfolio-simple .instagram-post-art{position:relative;isolation:isolate;height:235px;overflow:hidden}
+.portfolio-simple .instagram-post-art .reel-art{z-index:-1}
+.portfolio-simple .instagram-post-actions{display:flex;gap:12px;padding:10px 11px 0}
+.portfolio-simple .instagram-post p{margin:8px 11px 3px;font-size:11px}
+.portfolio-simple .instagram-post small{display:block;margin:0 11px 12px;font-size:9px;color:#aaa}
+.portfolio-simple .dm-search{margin:10px 12px 15px;background:#272727;border-radius:8px;padding:9px 12px;color:#aaa}
+.portfolio-simple .dm-thread{display:flex;align-items:center;gap:10px;margin:18px 12px}
+.portfolio-simple .dm-thread>.placeholder-avatar{width:45px;height:45px;font-size:16px}
+.portfolio-simple .dm-thread>div{display:grid;gap:4px;font-size:12px}
+.portfolio-simple .dm-thread>div>span{font-size:10px;color:#aaa}
+.portfolio-simple .dm-camera{margin-left:auto;color:#aaa;font-size:23px}
+.portfolio-simple .dm-placeholder-note{text-align:center;color:#999;font-size:10px;line-height:1.7;padding:25px 20px}
+.portfolio-simple .reels-bottom button{flex-direction:column;gap:3px;color:#aaa}
+.portfolio-simple .reels-bottom button[aria-current=page]{color:#fff}
+.portfolio-simple .reels-phone.is-vibrating.intervention-1{animation:unreel-buzz .14s linear 7}
+.portfolio-simple .reels-phone.is-vibrating.intervention-2{animation:unreel-buzz-sound .14s linear 7}
+@keyframes unreel-buzz{0%,100%{transform:translateX(0) rotate(0)}25%{transform:translateX(-2px) rotate(-.3deg)}75%{transform:translateX(2px) rotate(.3deg)}}
+@keyframes unreel-buzz-sound{0%,100%{transform:translateX(0) rotate(0)}25%{transform:translateX(-2px) rotate(-.3deg)}75%{transform:translateX(2px) rotate(.3deg)}}
+@media(prefers-reduced-motion:reduce){.portfolio-simple .reels-phone.is-vibrating.intervention-1,.portfolio-simple .reels-phone.is-vibrating.intervention-2{animation:none}}
