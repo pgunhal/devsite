@@ -45,7 +45,7 @@ export default function ResearchConsole() {
         <span className="project-verb">{project.verb}</span><span className="project-subtitle">{project.name}</span>
       </a>)}
     </div>
-    <section id="unreel" role={ready ? 'tabpanel' : undefined} aria-labelledby="tab-unreel" tabIndex={0} hidden={!visible('unreel')}><UnreelArtifact/></section>
+    <section id="unreel" role={ready ? 'tabpanel' : undefined} aria-labelledby="tab-unreel" tabIndex={0} hidden={!visible('unreel')}><UnreelArtifact active={selected==='unreel'}/></section>
     <section id="hax" role={ready ? 'tabpanel' : undefined} aria-labelledby="tab-hax" tabIndex={0} hidden={!visible('hax')}><HaxPipeline/></section>
     <section id="articulation" role={ready ? 'tabpanel' : undefined} aria-labelledby="tab-articulation" tabIndex={0} hidden={!visible('articulation')}><CourseReview/></section>
   </main></div>;

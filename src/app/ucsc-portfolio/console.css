@@ -88,3 +88,59 @@
 @media(max-width:540px){.portfolio-simple .portfolio-nav{align-items:start}.portfolio-simple .portfolio-nav nav{gap:.75rem}.portfolio-simple .review-controls,.portfolio-simple .document-pair,.portfolio-simple .tutor-example{grid-template-columns:1fr}.portfolio-simple .source-document{max-height:18rem}.portfolio-simple .rc-board{max-width:14rem}.portfolio-simple .pipeline-description{min-height:0}}
 @media(prefers-color-scheme:dark){.portfolio-simple .native-stage.stage-3 h3{color:#ffb5a8}}
 @media print{.portfolio-simple .source-document{max-height:none;overflow:visible}.portfolio-simple .review-controls,.portfolio-simple .topic-select{display:none}}
+.portfolio-simple .reels-demo{display:grid;grid-template-columns:320px 1fr;gap:1.5rem 2rem;align-items:center;margin:2rem 0}
+.portfolio-simple .reels-demo>figcaption{grid-column:1/-1;margin:0}
+.portfolio-simple .reels-phone{width:320px;max-width:100%;padding:7px;background:#090909;border:1px solid #414141;border-radius:32px;color:#fff;overflow:hidden;box-shadow:0 6px 22px #0002}
+.portfolio-simple .reels-status{display:flex;justify-content:space-between;padding:7px 15px 3px;font-size:10px}
+.portfolio-simple .reels-chrome{display:flex;align-items:center;justify-content:space-between;padding:7px 12px;font-size:19px;font-weight:650}
+.portfolio-simple .reels-phone button{color:#fff;border-color:#fff8;border-radius:5px;font-size:13px;padding:.5rem .7rem}
+.portfolio-simple .reels-chrome button{border:0;padding:5px}
+.portfolio-simple .reels-window{height:440px;position:relative;border-radius:8px;overflow:hidden;background:#171717}
+.portfolio-simple .reels-feed{height:100%;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain;scroll-behavior:auto;touch-action:pan-y}
+.portfolio-simple .reels-feed::-webkit-scrollbar{display:none}
+.portfolio-simple .demo-reel{height:100%;width:100%;position:relative;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;isolation:isolate}
+.portfolio-simple .demo-reel:after{content:'';position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#000a);pointer-events:none;z-index:-1}
+.portfolio-simple .reel-art{position:absolute;inset:0;z-index:-2;overflow:hidden;background:linear-gradient(#c3e5e8 0%,#f3dba9 42%,#418e9d 43%,#286674 100%)}
+.portfolio-simple .reel-art i{position:absolute;display:block}
+.portfolio-simple .scene-coast .reel-art i:first-child{width:80px;height:80px;left:47%;top:18%;border-radius:50%;background:#ffe7b2;box-shadow:0 0 60px #fbe7b288}
+.portfolio-simple .scene-coast .reel-art i:nth-child(2){width:140%;height:30%;left:-25%;bottom:-8%;border-radius:50%;transform:rotate(-20deg);background:#dcc7a1}
+.portfolio-simple .scene-coast .reel-art i:nth-child(3){width:100%;height:25%;right:-30%;bottom:0;border-radius:50%;background:#1d514b;transform:rotate(-35deg)}
+.portfolio-simple .scene-hills .reel-art{background:linear-gradient(#a7c8b4,#dfe1ba)}
+.portfolio-simple .scene-hills .reel-art i{width:140%;height:70%;border-radius:45%;transform:rotate(25deg);left:-50%;top:45%;background:#547861}
+.portfolio-simple .scene-hills .reel-art i:nth-child(2){background:#314f42;left:20%;top:40%;transform:rotate(-25deg)}
+.portfolio-simple .scene-hills .reel-art i:nth-child(3){background:#b3a17c;width:35px;height:70%;left:55%;top:45%;border-radius:50%;transform:rotate(20deg)}
+.portfolio-simple .scene-studio .reel-art{background:#d7bca5}
+.portfolio-simple .scene-studio .reel-art i:first-child{width:170px;height:170px;border-radius:50%;background:#c26442;left:15%;top:15%;box-shadow:18px 30px 40px #0002}
+.portfolio-simple .scene-studio .reel-art i:nth-child(2){width:150px;height:150px;background:#e9d9b9;left:35%;top:42%;transform:rotate(25deg);box-shadow:15px 15px 30px #0002}
+.portfolio-simple .scene-studio .reel-art i:nth-child(3){width:65px;height:200px;border-radius:50px;background:#59756c;left:10%;top:45%;transform:rotate(-20deg)}
+.portfolio-simple .scene-night .reel-art{background:linear-gradient(#161d39,#5d5068 65%,#bd947d)}
+.portfolio-simple .scene-night .reel-art i:first-child{width:45px;height:45px;background:#efdfbf;border-radius:50%;left:65%;top:20%}
+.portfolio-simple .scene-night .reel-art i:nth-child(2){width:140%;height:65%;background:#253647;transform:rotate(40deg);top:55%;left:-70%}
+.portfolio-simple .scene-night .reel-art i:nth-child(3){width:140%;height:65%;background:#172b38;transform:rotate(-40deg);top:55%;left:15%}
+.portfolio-simple .reel-rail{position:absolute;right:12px;bottom:105px;display:grid;gap:22px;filter:drop-shadow(0 1px 2px #0008)}
+.portfolio-simple .reel-caption{position:absolute;bottom:15px;left:13px;right:40px;font-size:12px;line-height:1.5;text-shadow:0 1px 4px #0008}
+.portfolio-simple .reel-caption p{margin:.6rem 0 .3rem}
+.portfolio-simple .reel-caption small{font-size:9px;opacity:.8}
+.portfolio-simple .reel-account{display:flex;align-items:center;gap:7px;font-weight:600}
+.portfolio-simple .reel-account b{display:grid;place-items:center;background:#ffffff28;border:1px solid #fff9;border-radius:50%;width:25px;height:25px;font-size:11px}
+.portfolio-simple .reels-bottom{display:flex;justify-content:space-around;align-items:center;gap:15px;padding:9px 0 3px;font-size:10px}
+.portfolio-simple .reels-bottom>span,.portfolio-simple .reels-bottom button{display:flex;align-items:center;gap:5px}
+.portfolio-simple .reels-bottom button{border:0;font-size:10px;padding:5px}
+.portfolio-simple .reels-bottom button:disabled{opacity:.4;cursor:default}
+.portfolio-simple .reels-homebar{height:3px;border-radius:3px;background:#fff;width:90px;margin:10px auto 3px}
+.portfolio-simple .unreel-cue{position:absolute;top:12px;left:10px;right:10px;display:flex;align-items:center;gap:10px;border:1px solid #ffffff60;background:#111e;padding:10px;border-radius:12px;font-size:12px;pointer-events:none}
+.portfolio-simple .unreel-cue strong{display:block;font-size:10px;color:#ffaf60;margin-bottom:2px}
+.portfolio-simple .cue-symbol{font-size:30px;line-height:1;color:#ffae5d}
+.portfolio-simple .reels-gate,.portfolio-simple .reels-paused{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:22px;background:#15100f}
+.portfolio-simple .reels-gate h3{font:800 35px/1 system-ui;color:#ff6752;margin-bottom:10px}
+.portfolio-simple .reels-gate p{font-size:13px}
+.portfolio-simple .reels-gate form{display:grid;gap:12px;width:100%;font-size:16px}
+.portfolio-simple .reels-gate form input{width:100%;background:#1a1a1a;color:#fff;text-align:center;border:1px solid #ffad59;padding:10px}
+.portfolio-simple .reels-gate form button{background:#d87520;border:0;color:#fff;font-weight:600}
+.portfolio-simple .reels-gate form p{min-height:20px;margin:0;color:#ffd4bb}
+.portfolio-simple .reels-paused{background:#181818;font-size:14px}
+.portfolio-simple .reels-paused h3{font-size:21px;margin-top:15px;font-weight:600}
+.portfolio-simple .reels-demo-controls p:first-child{font-size:1rem;line-height:1.6;margin-top:0}
+.portfolio-simple .original-unreel img{max-width:32rem;margin-top:1.25rem}
+@media(max-width:650px){.portfolio-simple .reels-demo{grid-template-columns:1fr;justify-items:center;gap:1rem}.portfolio-simple .reels-demo-controls{width:100%;max-width:320px}.portfolio-simple .reels-phone{width:min(320px,100%)}.portfolio-simple .reels-demo>figcaption{max-width:320px}}
+@media(max-width:360px){.portfolio-simple .reels-window{height:400px}}
