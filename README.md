@@ -38,7 +38,7 @@ The live website is https://pgunhal.github.io/. Source lives in `pgunhal/devsite
 
 ## UCSC portfolio
 
-`/ucsc-portfolio/` follows the supplied minimal portfolio layout: Unreel, chess collaboration, course matching, and a writing sample, with conceptual control dots and a short scrolling interaction. Its components are in `src/components/portfolio/`; its scoped stylesheet is `src/app/ucsc-portfolio/console.css`. The academic homepage is unchanged.
+`/ucsc-portfolio/` presents Intervene / Collaborate / Recommend through an accessible project selector, original research figures, and a four-stage Unreel intervention illustration. Direct project links use `#unreel`, `#hax`, and `#articulation`. The writing sample remains visible alongside every project. Its components are in `src/components/portfolio/`; its scoped stylesheet is `src/app/ucsc-portfolio/console.css`. The academic homepage is unchanged.
 
 Research presentation data lives in `src/data/portfolio/`. `scripts/export-portfolio-data.py` exports sanitized aggregates and saved benchmark examples from the local research checkouts; see [the implementation report](docs/ucsc-portfolio-implementation.md) for source inventory, conversion commands, limitations, media counts, and checks. Downloadable copies of these data are in `public/portfolio/data/`.
 

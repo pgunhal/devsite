@@ -1,10 +1,12 @@
 # Current portfolio presentation (December 2026)
 
-The `/ucsc-portfolio/` page follows the user-supplied minimal HTML layout: a question-led introduction, Unreel, chess collaboration, transfer-course matching, and a CCSC writing sample. `ResearchConsole.jsx` renders the page with a small React state interaction; `console.css` scopes the white/light and dark system-color presentation to this route. The control dots are conceptual illustrations, not measured scores. The Unreel button advances four textual stages without audio, device capture, or timers.
+The `/ucsc-portfolio/` page presents Intervene (Unreel), Collaborate (human–AI chess), and Recommend (course articulation) with a three-project selector. Only one project is expanded with JavaScript; direct hash links select a project, and Left/Right/Home/End keys navigate the tabs. Without JavaScript all projects remain readable. The writing sample is always available.
 
-The articulation manuscript is being revised for ITiCSE 2027 following rejection from SIGCSE. Current CV results are pooled F1 0.872 over 628 courses from 116 colleges. The writing-sample figure (34.5%) refers specifically to course-outline coverage of the 26 topics in the Fall 2026 CS 32 syllabus. The original source data, papers, and exhibit components remain available in the repository. The homepage and CV are unchanged.
+Universal control percentages have been removed. Unreel uses a four-stage radio group (none, vibration, sound, puzzle), accompanied by the original interface and descriptive stage text. The illustration is manual and silent. The HAX role-allocation diagram is restored; computing education includes a CS 32 coverage comparison from the source JSON, with the complete topic figure linked. The Unreel architecture sits in one optional disclosure. There are no repeated role blocks or model leaderboards.
 
-The notes below document the preceding implementation and source audit; its console UI has been superseded by the user-supplied layout.
+The articulation manuscript is being revised for ITiCSE 2027 after SIGCSE rejection. Its pooled F1 is 0.872 over 628 courses from 116 colleges. The CCSC manuscript remains submitted to Southwest 2027 and unchanged. The homepage and CV are unchanged.
+
+The notes below document the preceding implementation and source audit; its console UI has been superseded.
 
 ---
 
