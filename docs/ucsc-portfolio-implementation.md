@@ -1,6 +1,6 @@
 # UCSC portfolio: artifacts and provenance
 
-The `/ucsc-portfolio/` route retains a minimal three-project selector: Intervene / Unreel, Collaborate / HAX, Recommend / Computing education. Arrow keys, Home and End navigate the project tabs. Hash links select a project directly. All projects are readable without JavaScript. The navigation contains one direct Writing Sample PDF link; there is no separate writing-sample section. Homepage and CV content are unchanged.
+The `/ucsc-portfolio/` route follows the user-supplied HAX HTML design: one continuous page with a slim sticky Unreel / Chess with AI / Transfer courses navigation. Project anchors are `#unreel`, `#hax`, and `#transfer`; `#articulation` and `#chess` redirect locally to their current sections. The current project is reflected in `aria-current`, and Unreel audio stops when the reader moves to another project. All content remains readable without JavaScript. Writing Sample and CV links remain in the masthead. Website changes remain local.
 
 ## Unreel
 
@@ -16,9 +16,9 @@ Pilot scope: five people, 1–2 days each, 16 logged session endings; 11 ended d
 
 No evidence of public-release approval for participant decision records was found. No participant boards, individual predictions, gaze traces, video, observed decisions or reconstructed walkthroughs are exported.
 
-The main artifact instead exposes the actual modeling pipeline from `hal-chess-ai/phase_two_rowtrain_moveeval_no_cutoff.py`, `phase_two_lopo_temporal_eval.py` and `PHASE_TWO_ROWTRAIN_MOVEEVAL_MODEL.md`: pre-decision gaze/timing measurements, Maia2 penultimate chess-state representations, prior history, training-fold feature selection, and move-level role-switch prediction evaluated with held-out participants. Features and model estimates are distinguished from psychological states. The current choice is a target, not an input. The published behavioral PR-AUC (0.56, random baseline 0.39; 21 participants, 1,100+ decisions) is explicitly separate from ongoing chess-embedding experiments; no experimental leaderboard is shown.
+The HAX section uses the same system font and Research question / Abstract / What I did / Demo / Results structure as Unreel. The pipeline diagram separates the user (gaze, attention, timing, role history) from the board (Maia2 embeddings, evaluation, fragility), merges them in CatBoost, and shows switch/stay as the output. User and board icons are centered on their respective feature rows, with a vertically arranged mobile variant. The board renders the full saved tutor-benchmark FEN and a legally verified d5–b7 (Bxb7) candidate arrow; it is labeled as a benchmark, not a participant observation. Feature definitions and the paper-based explanation appear above the drawing. The five tutor stages use compact numbered descriptions, followed by one saved failure example. Both feature branches are solid because [arXiv v2, Section 4.6 and Table 2](https://arxiv.org/abs/2509.20666v2) includes Maia embeddings as well as gaze, attention regions, time, and chess context in CatBoost. The reported sample and PR-AUC remain those of v2.
 
-One supplementary disclosure shows a verbatim constructed benchmark: S2 / llama-4-maverick-17b-instruct from `HAX chess tutor/chesscoach/results/single_turn_followup/first_turn_replies.json`. Its exact FEN, learner prompt, response and mechanical checks come from the saved export. The response introduces Rfg8 and fails the no-unmentioned-move check. This is not a participant conversation or evidence of learning outcomes. Source hashes are in `public/portfolio/data/hax-pipeline.json`.
+Two separate saved exchanges, S5 (answer request) and S2 (candidate move), are reproduced verbatim from llama-4-maverick-17b-instruct in left/right-aligned chat messages. They are not presented as one recorded multi-turn conversation. Rfg8 is highlighted because it fails the no-unmentioned-move check; the other checks pass. The actual saved benchmark board and check list remain in one optional disclosure. The five concise tutor aspects summarize `chesscoach/templates/kotov_cct.md`; the source hash and exact text are exported in `hax-guidance.json`. No model calls, invented replies, or participant observations are added.
 
 ## Course review
 
@@ -49,3 +49,5 @@ npm run build
 ```
 
 The original aggregate exporter, `scripts/export-portfolio-data.py`, is retained separately. Neither exporter trains models or modifies the research repositories. Browser checks cover all 150 topic/course cells, exact highlights, saved prediction values and missing predictions; the saved tutor failure; puzzle validation and resolution; keyboard navigation and direct project links; desktop, 390px and 320px layouts; no horizontal overflow; papers/data links; and access without JavaScript.
+
+The main HAX view no longer includes the response-check caption or links to the raw benchmark/guidance JSON. The separate-exchange provenance and mechanical S2 checks remain in the optional position/assessment disclosure.

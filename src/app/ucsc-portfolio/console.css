@@ -88,14 +88,14 @@
 @media(max-width:540px){.portfolio-simple .portfolio-nav{align-items:start}.portfolio-simple .portfolio-nav nav{gap:.75rem}.portfolio-simple .review-controls,.portfolio-simple .document-pair,.portfolio-simple .tutor-example{grid-template-columns:1fr}.portfolio-simple .source-document{max-height:18rem}.portfolio-simple .rc-board{max-width:14rem}.portfolio-simple .pipeline-description{min-height:0}}
 @media(prefers-color-scheme:dark){.portfolio-simple .native-stage.stage-3 h3{color:#ffb5a8}}
 @media print{.portfolio-simple .source-document{max-height:none;overflow:visible}.portfolio-simple .review-controls,.portfolio-simple .topic-select{display:none}}
-.portfolio-simple .reels-demo{display:grid;grid-template-columns:minmax(0,320px);gap:1rem;justify-content:center;margin:1.25rem 0 2rem}
+.portfolio-simple .reels-demo{display:grid;grid-template-columns:minmax(0,280px);gap:.65rem;justify-content:center;margin:.75rem 0 1.75rem}
 .portfolio-simple .reels-demo>figcaption{grid-column:1/-1;margin:0}
-.portfolio-simple .reels-phone{width:320px;max-width:100%;padding:7px;background:#090909;border:1px solid #414141;border-radius:32px;color:#fff;overflow:hidden;box-shadow:0 6px 22px #0002}
+.portfolio-simple .reels-phone{width:280px;max-width:100%;padding:7px;background:#090909;border:1px solid #414141;border-radius:32px;color:#fff;overflow:hidden;box-shadow:0 6px 22px #0002}
 .portfolio-simple .reels-status{display:flex;justify-content:space-between;padding:7px 15px 3px;font-size:10px}
 .portfolio-simple .reels-chrome{display:flex;align-items:center;justify-content:space-between;padding:7px 12px;font-size:19px;font-weight:650}
 .portfolio-simple .reels-phone button{color:#fff;border-color:#fff8;border-radius:5px;font-size:13px;padding:.5rem .7rem}
 .portfolio-simple .reels-chrome button{border:0;padding:5px}
-.portfolio-simple .reels-window{height:440px;position:relative;border-radius:8px;overflow:hidden;background:#171717}
+.portfolio-simple .reels-window{height:380px;position:relative;border-radius:8px;overflow:hidden;background:#171717}
 .portfolio-simple .reels-feed{height:100%;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain;scroll-behavior:auto;touch-action:pan-y}
 .portfolio-simple .reels-feed::-webkit-scrollbar{display:none}
 .portfolio-simple .demo-reel{height:100%;width:100%;position:relative;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;isolation:isolate}
@@ -140,11 +140,11 @@
 .portfolio-simple .reels-gate form p{min-height:20px;margin:0;color:#ffd4bb}
 .portfolio-simple .reels-paused{background:#181818;font-size:14px}
 .portfolio-simple .reels-paused h3{font-size:21px;margin-top:15px;font-weight:600}
-.portfolio-simple .reels-demo-controls{min-height:4.5em;display:flex;align-items:flex-end;color:var(--ink)}
+.portfolio-simple .reels-demo-controls{color:var(--ink);text-align:center}
 .portfolio-simple .reels-demo-controls p:first-child{font-size:.95rem;line-height:1.5;margin:0}
 .portfolio-simple .original-unreel img{max-width:32rem;margin-top:1.25rem}
-@media(max-width:650px){.portfolio-simple .reels-demo{grid-template-columns:1fr;justify-items:center;gap:1rem}.portfolio-simple .reels-demo-controls{width:100%;max-width:320px}.portfolio-simple .reels-phone{width:min(320px,100%)}.portfolio-simple .reels-demo>figcaption{max-width:320px}}
-@media(max-width:360px){.portfolio-simple .reels-window{height:400px}}
+@media(max-width:650px){.portfolio-simple .reels-demo{grid-template-columns:1fr;justify-items:center}.portfolio-simple .reels-demo-controls{width:100%;max-width:280px}.portfolio-simple .reels-phone{width:min(280px,100%)}.portfolio-simple .reels-demo>figcaption{max-width:280px}}
+@media(max-width:360px){.portfolio-simple .reels-window{height:360px}}
 .portfolio-simple .instagram-home,.portfolio-simple .instagram-messages{position:absolute;inset:0;background:#090909;color:#fff;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;font-size:12px}
 .portfolio-simple .instagram-stories{display:flex;justify-content:space-around;gap:8px;padding:8px 10px 14px;border-bottom:1px solid #ffffff25}
 .portfolio-simple .instagram-stories>div{display:grid;justify-items:center;gap:5px;font-size:9px}
@@ -171,11 +171,11 @@
 @keyframes unreel-buzz{0%,100%{transform:translateX(0) rotate(0)}25%{transform:translateX(-2px) rotate(-.3deg)}75%{transform:translateX(2px) rotate(.3deg)}}
 @keyframes unreel-buzz-sound{0%,100%{transform:translateX(0) rotate(0)}25%{transform:translateX(-2px) rotate(-.3deg)}75%{transform:translateX(2px) rotate(.3deg)}}
 @media(prefers-reduced-motion:reduce){.portfolio-simple .reels-phone.is-vibrating.intervention-1,.portfolio-simple .reels-phone.is-vibrating.intervention-2{animation:none}}
-.portfolio-simple .unreel-case-header h2{font-size:2rem;font-weight:650;margin:0 0 .4rem}
-.portfolio-simple .unreel-case-header p{margin:0}
-.portfolio-simple .unreel-case-section{margin-top:2rem}
-.portfolio-simple .unreel-case-section>h3{font-size:1.05rem;font-weight:650;margin:0 0 .65rem}
-.portfolio-simple .unreel-case-section>p{margin:.65rem 0}
+.portfolio-simple .unreel-case-header h2,.portfolio-simple .research-case-header h2{font-size:2rem;font-weight:650;margin:0 0 .4rem}
+.portfolio-simple .unreel-case-header p,.portfolio-simple .research-case-header p{margin:0}
+.portfolio-simple .unreel-case-section,.portfolio-simple .research-case-section{margin-top:2rem}
+.portfolio-simple .unreel-case-section>h3,.portfolio-simple .research-case-section>h3{font-size:1.05rem;font-weight:650;margin:0 0 .65rem}
+.portfolio-simple .unreel-case-section>p,.portfolio-simple .research-case-section>p{margin:.65rem 0}
 .portfolio-simple .unreel-results{width:100%;max-width:26rem;border-collapse:collapse;margin:1.25rem 0;font-size:.9rem}
 .portfolio-simple .unreel-results caption{text-align:left;color:var(--soft);font-size:.85rem;margin-bottom:.65rem}
 .portfolio-simple .unreel-results th,.portfolio-simple .unreel-results td{padding:.55rem 0;border-bottom:1px solid var(--line);text-align:left}
@@ -185,3 +185,58 @@
 .portfolio-simple .unreel-quote{margin:1.5rem 0}
 .portfolio-simple .unreel-quote p{font-size:.95rem}
 .portfolio-simple .unreel-quote cite{font-size:.85rem;font-style:normal;color:var(--soft)}
+
+
+.portfolio-simple .unreel-implementation{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.5rem;align-items:start;margin:1.5rem 0}
+.portfolio-simple .unreel-implementation figure{margin:0;min-width:0;display:grid;gap:.65rem}
+.portfolio-simple .unreel-implementation figcaption{color:var(--ink);font-size:.95rem;line-height:1.5;text-align:center;margin:0}
+.portfolio-simple .unreel-implementation img{display:block;width:100%;height:auto;margin:0}
+.portfolio-simple .unreel-implementation p{margin:0}
+@media(max-width:760px){.portfolio-simple .unreel-implementation{grid-template-columns:minmax(0,1fr);gap:1.5rem}.portfolio-simple .unreel-implementation figure{width:100%;max-width:32rem;justify-self:center}}
+.portfolio-simple .portfolio-masthead{display:flex;justify-content:space-between;align-items:center;gap:1rem;max-width:44rem;margin:auto;padding:1.25rem 1.25rem;font-size:.85rem;box-sizing:content-box}
+.portfolio-simple .portfolio-masthead>div{display:flex;gap:1rem}
+.portfolio-simple .portfolio-project-nav{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center;padding:.7rem;max-width:none;margin:0;width:100%;font-size:.95rem;line-height:1.6}
+.portfolio-simple .portfolio-project-nav a{color:var(--soft);text-decoration:none}
+.portfolio-simple .portfolio-project-nav a[aria-current]{color:var(--mark);text-decoration:underline;text-underline-offset:5px}
+.portfolio-continuous main{padding-top:2.5rem}
+.portfolio-continuous main>section{scroll-margin-top:4.5rem}
+.portfolio-continuous main>section:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.portfolio-continuous #transfer>h2{margin-bottom:1.5rem}
+@media(max-width:540px){.portfolio-simple .portfolio-project-nav{gap:1.2rem;font-size:.85rem}.portfolio-simple .portfolio-masthead{gap:.6rem}.portfolio-simple .portfolio-masthead>div{gap:.75rem}}
+@media print{.portfolio-simple .portfolio-project-nav{position:static}}
+html:has(.portfolio-continuous){scroll-padding-top:3.5rem}
+.portfolio-continuous main>section{scroll-margin-top:0}
+
+.portfolio-simple .hax-process{display:block;width:100%;height:auto;font:13px system-ui,sans-serif;fill:var(--ink)}
+.portfolio-simple .hax-process-compact{display:none}
+.portfolio-simple .hax-node-label{font-weight:600}
+.portfolio-simple .hax-person{fill:none;stroke:var(--ink);stroke-width:1.6}
+.portfolio-simple .hax-dark-square{fill:#bbc7d4}
+.portfolio-simple .hax-light-square{fill:#f1f4f7;stroke:#c9d1d9;stroke-width:.5}
+.portfolio-simple .hax-chess-piece{font-family:system-ui,sans-serif;paint-order:stroke fill}
+.portfolio-simple .hax-white-piece{fill:#fff;stroke:#17202a;stroke-width:.5}
+.portfolio-simple .hax-black-piece{fill:#17202a;stroke:#fff;stroke-width:.2}
+.portfolio-simple .hax-target-square{fill:var(--mark);opacity:.18}
+.portfolio-simple .hax-move-arrow{fill:none;stroke:var(--mark);stroke-width:2;stroke-linecap:round}
+.portfolio-simple .hax-box{fill:none;stroke:var(--line)}
+.portfolio-simple .hax-flow{fill:none;stroke:var(--mark);stroke-width:1.5}
+.portfolio-simple .hax-pipeline-figure{margin:1.25rem 0 1.75rem}
+.portfolio-simple .hax-pipeline-figure figcaption{text-align:left;color:var(--ink);font-size:1rem;margin:0 0 1rem}
+.portfolio-simple .hax-pipeline-figure figcaption p{margin:0 0 .65rem}
+.portfolio-simple .hax-pipeline-figure figcaption .caption{color:var(--soft)}
+.portfolio-simple .hax-tutor-heading{font-size:1rem;font-weight:650;margin:1.5rem 0 .65rem}
+.portfolio-simple .hax-guidance{padding-left:1.4rem;margin:.75rem 0 1rem;list-style:decimal}
+.portfolio-simple .hax-guidance li{margin:.3rem 0;padding-left:.2rem;font-size:.9rem}
+.portfolio-simple .hax-saved-reply{margin:1rem 0}
+.portfolio-simple .hax-saved-reply p{margin:.65rem 0}
+.portfolio-simple .hax-benchmark-details .rc-board{max-width:14rem;margin-top:1rem}
+@media(max-width:540px){.portfolio-simple .hax-process-wide{display:none}.portfolio-simple .hax-process-compact{display:block;max-width:340px;margin:auto}}
+
+.portfolio-simple .hax-chat{margin:1.5rem 0}
+.portfolio-simple .hax-chat-label{margin:0 0 1rem}
+.portfolio-simple .hax-chat-exchange{display:grid;gap:1rem;margin-bottom:1.5rem}
+.portfolio-simple .hax-message{max-width:90%;padding:.25rem 1rem}
+.portfolio-simple .hax-message-user{justify-self:end;border-right:2px solid var(--line)}
+.portfolio-simple .hax-message-tutor{justify-self:start;border-left:2px solid var(--line)}
+.portfolio-simple .hax-message-role{display:block;font-size:.8rem;font-weight:600;color:var(--soft);margin-bottom:.3rem}
+.portfolio-simple .hax-message p{margin:0}

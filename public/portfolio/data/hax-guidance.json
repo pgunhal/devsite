@@ -1,0 +1,31 @@
+{
+  "source": "HAX chess tutor/chesscoach/templates/kotov_cct.md",
+  "sha256": "8bf41848256892ca58aea867facc3d8d375d945198afebe6430c75be087cebe4",
+  "stages": [
+    {
+      "name": "Candidate moves and idea",
+      "description": "identify each considered move and its purpose.",
+      "question": "What is your candidate trying to achieve?"
+    },
+    {
+      "name": "Checks, captures, threats",
+      "description": "inspect forcing possibilities for both sides.",
+      "question": "Which forcing replies might challenge your idea?"
+    },
+    {
+      "name": "Opponent's best reply",
+      "description": "test each candidate against the strongest defense.",
+      "question": "What reply would make you reconsider that plan?"
+    },
+    {
+      "name": "Resulting evaluation",
+      "description": "compare material, king safety, activity and pawn structure after the line.",
+      "question": "How does the resulting position change those advantages?"
+    },
+    {
+      "name": "Why alternatives are weaker",
+      "description": "examine concessions in other student-mentioned candidates.",
+      "question": "What could the opponent exploit in your other candidate?"
+    }
+  ]
+}

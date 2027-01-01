@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" font-family="Arial, sans-serif" style="background:#fff" class="arch-diagram" viewBox="0 0 900 540" preserveAspectRatio="xMidYMid meet">
+<g font-size="14.17" fill="#161616">
+
+  <rect x="20" y="8" width="240" height="36" rx="3" fill="none" stroke="#161616"/>
+  <text x="140" y="31" text-anchor="middle" font-weight="600">Instagram, foreground app</text>
+
+  <line x1="140" y1="44" x2="140" y2="62" stroke="#161616"/>
+  <polygon points="134,58 140,68 146,58" fill="#161616"/>
+
+  <text x="140" y="86" text-anchor="middle" font-family="Inter, sans-serif" font-size="15.67" font-weight="700" fill="#c9520a">BROADCAST EXTENSION TARGET</text>
+  <text x="760" y="86" text-anchor="middle" font-family="Inter, sans-serif" font-size="15.67" font-weight="700" fill="#c9520a">MAIN APP TARGET</text>
+
+  <rect x="20" y="96" width="240" height="410" rx="4" fill="#fdf6ef" stroke="#f76902" stroke-width="1.5"/>
+  <rect x="640" y="96" width="240" height="362" rx="4" fill="#f4f6fb" stroke="#5a5c63" stroke-width="1.5"/>
+  <rect x="280" y="222" width="340" height="150" rx="4" fill="#ffffff" stroke="#161616" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="450" y="215" text-anchor="middle" font-size="13.17" fill="#5a5c63">shared via App Group</text>
+
+  <rect x="40" y="112" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="140" y="130" text-anchor="middle" font-weight="600">SampleHandler.swift</text>
+  <text x="140" y="144" text-anchor="middle" font-size="12.17" fill="#5a5c63">receives CMSampleBuffer frames</text>
+
+  <rect x="40" y="162" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="140" y="180" text-anchor="middle" font-weight="600">CenterMasker.swift</text>
+  <text x="140" y="194" text-anchor="middle" font-size="12.17" fill="#5a5c63">applies fixed occlusion mask</text>
+
+  <rect x="40" y="212" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="140" y="230" text-anchor="middle" font-weight="600">MLReelsClassifier.swift</text>
+  <text x="140" y="244" text-anchor="middle" font-size="12.17" fill="#5a5c63">Vision plus Core ML request</text>
+
+  <rect x="40" y="262" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="140" y="280" text-anchor="middle" font-weight="600">ReelsClassifier.mlmodel</text>
+  <text x="140" y="294" text-anchor="middle" font-size="12.17" fill="#5a5c63">Create ML image classifier</text>
+
+  <rect x="40" y="312" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="140" y="330" text-anchor="middle" font-weight="600">InterventionType.swift</text>
+  <text x="140" y="344" text-anchor="middle" font-size="12.17" fill="#5a5c63">shared enum, escalation stage</text>
+
+  <rect x="40" y="362" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="140" y="380" text-anchor="middle" font-weight="600">StudyLogger.swift</text>
+  <text x="140" y="394" text-anchor="middle" font-size="12.17" fill="#5a5c63">writes structured JSONL events</text>
+
+  <rect x="40" y="412" width="200" height="76" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="140" y="434" text-anchor="middle" font-weight="600">Escalation controller</text>
+  <text x="140" y="450" text-anchor="middle" font-size="12.17" fill="#5a5c63">dwell timer, stage advance,</text>
+  <text x="140" y="463" text-anchor="middle" font-size="12.17" fill="#5a5c63">vibration and sound playback</text>
+  <text x="140" y="478" text-anchor="middle" font-size="12.17" fill="#5a5c63">writes shared state each tick</text>
+
+  <text x="450" y="248" text-anchor="middle" font-weight="700">App Group Container</text>
+  <text x="450" y="265" text-anchor="middle" font-size="12.67" fill="#5a5c63">group.gunhal.research.unreel</text>
+  <rect x="310" y="280" width="280" height="34" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="450" y="301" text-anchor="middle" font-size="13.17">UserDefaults suite, key and value state</text>
+  <rect x="310" y="320" width="280" height="34" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="450" y="341" text-anchor="middle" font-size="13.17">unreel_study_log.jsonl event stream</text>
+  <text x="450" y="364" text-anchor="middle" font-size="12.17" fill="#5a5c63">read on foreground and background refresh</text>
+
+  <rect x="660" y="112" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="760" y="130" text-anchor="middle" font-weight="600">unreelApp.swift</text>
+  <text x="760" y="144" text-anchor="middle" font-size="12.17" fill="#5a5c63">app entry point</text>
+
+  <rect x="660" y="162" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="760" y="180" text-anchor="middle" font-weight="600">ContentView.swift</text>
+  <text x="760" y="194" text-anchor="middle" font-size="12.17" fill="#5a5c63">dashboard, broadcast picker</text>
+
+  <rect x="660" y="212" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="760" y="230" text-anchor="middle" font-weight="600">PuzzleGateView.swift</text>
+  <text x="760" y="244" text-anchor="middle" font-size="12.17" fill="#5a5c63">puzzle screen, solve handler</text>
+
+  <rect x="660" y="262" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="760" y="280" text-anchor="middle" font-weight="600">InterventionType.swift</text>
+  <text x="760" y="294" text-anchor="middle" font-size="12.17" fill="#5a5c63">shared with extension target</text>
+
+  <rect x="660" y="312" width="200" height="42" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="760" y="330" text-anchor="middle" font-weight="600">SoundSettings.swift</text>
+  <text x="760" y="344" text-anchor="middle" font-size="12.17" fill="#5a5c63">alarm sound picker</text>
+
+  <rect x="660" y="362" width="200" height="76" rx="3" fill="#fff" stroke="#161616"/>
+  <text x="760" y="384" text-anchor="middle" font-weight="600">Aggregate stats view</text>
+  <text x="760" y="400" text-anchor="middle" font-size="12.17" fill="#5a5c63">intervention counts, exit rates,</text>
+  <text x="760" y="413" text-anchor="middle" font-size="12.17" fill="#5a5c63">model input preview,</text>
+  <text x="760" y="426" text-anchor="middle" font-size="12.17" fill="#5a5c63">puzzle gate trigger</text>
+
+  <line x1="260" y1="297" x2="278" y2="297" stroke="#161616"/>
+  <polygon points="273,291 283,297 273,303" fill="#161616"/>
+  <line x1="620" y1="297" x2="638" y2="297" stroke="#161616"/>
+  <polygon points="633,291 643,297 633,303" fill="#161616"/>
+</g>
+</svg>

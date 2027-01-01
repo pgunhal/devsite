@@ -38,7 +38,7 @@ The live website is https://pgunhal.github.io/. Source lives in `pgunhal/devsite
 
 ## UCSC portfolio
 
-`/ucsc-portfolio/` presents Intervene / Unreel, Collaborate / HAX, and Recommend / Computing education. One project is expanded at a time; direct links use `#unreel`, `#hax`, and `#articulation`. A direct Writing Sample link stays in the navigation.
+`/ucsc-portfolio/` presents a continuous portfolio with a slim sticky navigation: Unreel, Chess with AI, and Transfer courses. Direct links use `#unreel`, `#hax`, and `#transfer`; old `#articulation` and `#chess` anchors remain compatible. Writing Sample and CV links stay in the masthead.
 
 The artifacts include a native-source Unreel intervention illustration, the HAX modeling pipeline and a saved tutor benchmark, and a course-review interface with original document text and verified evidence highlights. Run `python3 scripts/export-portfolio-evidence.py` to regenerate the six course-review cases from the frozen local CCSC release and saved CIC evaluations. Research data lives in `src/data/portfolio/`, with downloadable mirrors in `public/portfolio/data/`. See [the implementation notes](docs/ucsc-portfolio-implementation.md) for source files, privacy limits, validation and manuscript statuses.
 

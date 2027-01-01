@@ -2,15 +2,18 @@
   "sources": [
     {
       "file": "hal-chess-ai/phase_two_rowtrain_moveeval_no_cutoff.py",
-      "sha256": "ae50d1f6f05e2285120bfa5ad25e278b5cdf7b6df4ad111345e4f25a9b2c0af6"
+      "sha256": "ae50d1f6f05e2285120bfa5ad25e278b5cdf7b6df4ad111345e4f25a9b2c0af6",
+      "scope": "Earlier local experiments; not the v2 published CatBoost implementation."
     },
     {
       "file": "hal-chess-ai/phase_two_lopo_temporal_eval.py",
-      "sha256": "df91fffb991cf0dc25cd13d072b17edbd365906a07549096ef6d5fdea516f381"
+      "sha256": "df91fffb991cf0dc25cd13d072b17edbd365906a07549096ef6d5fdea516f381",
+      "scope": "Earlier local experiments; not the v2 published CatBoost implementation."
     },
     {
       "file": "hal-chess-ai/PHASE_TWO_ROWTRAIN_MOVEEVAL_MODEL.md",
-      "sha256": "cec4f5a943c319e38d233a8b82982d8fcfb4c50b20e319d86ffab8ebf6cc7506"
+      "sha256": "cec4f5a943c319e38d233a8b82982d8fcfb4c50b20e319d86ffab8ebf6cc7506",
+      "scope": "Earlier local experiments; not the v2 published CatBoost implementation."
     },
     {
       "file": "HAX chess tutor/chesscoach/results/single_turn_followup/first_turn_replies.json",
@@ -31,9 +34,15 @@
   ],
   "notes": [
     "No participant-level records or model predictions exported.",
-    "The chess-state pipeline is ongoing experimental work, separate from the published behavioral PR-AUC.",
+    "The displayed pipeline follows arXiv v2; Maia embeddings are included in its reported model.",
     "The displayed tutor reply is verbatim S2 / llama-4-maverick-17b-instruct from the saved benchmark.",
     "Native Unreel threshold: pilot 180 seconds; current development checkout 8 seconds. Vibration 5 seconds, sound 10 seconds.",
     "The puzzle uses the native ContentView fallback question and answer (75); it is not a recorded participant puzzle."
-  ]
+  ],
+  "publishedPaper": {
+    "url": "https://arxiv.org/abs/2509.20666v2",
+    "section": "4.6",
+    "table": 2,
+    "model": "CatBoost"
+  }
 }

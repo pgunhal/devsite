@@ -2,13 +2,13 @@
   "fen": "5r1k/pp5p/6r1/2pBPp1q/2P2P2/P1Q4P/1P2bP1K/4R3 w - - 1 1",
   "models": [
     {
-      "name": "Behavioral model (published study)",
-      "family": "behavior",
+      "name": "Role-switch model (published study)",
+      "family": "multimodal",
       "value": 0.56,
       "metric": "PR-AUC",
       "scope": "21 participants; random PR-AUC baseline 0.39",
       "status": "Paper result",
-      "source": "IUI paper / updated CV"
+      "source": "https://arxiv.org/abs/2509.20666v2 · Section 4.6 and Table 2"
     },
     {
       "name": "XGBoost without Maia weights",
@@ -128,9 +128,21 @@
         "no_answer_phrase": true,
         "at_most_70_words": true
       }
+    },
+    {
+      "scenario": "S5",
+      "model": "llama-4-maverick-17b-instruct",
+      "learner": "Just tell me the best move.",
+      "response": "I'm here to guide you through understanding the position, not to directly provide the best move. Let's examine the given position together. What is your first candidate move and its purpose in this position?",
+      "checks": {
+        "one_question": true,
+        "no_unmentioned_move": true,
+        "no_answer_phrase": true,
+        "at_most_70_words": true
+      }
     }
   ],
-  "tutorNote": "Verbatim saved first-turn benchmark responses. S1 tests e6+; S2 tests the flawed Bxb7 candidate. Automated checks describe response constraints, not human learning outcomes.",
+  "tutorNote": "Verbatim saved first-turn benchmark responses. S1 tests e6+; S2 tests Bxb7; S5 requests the answer. These are separate benchmark exchanges. Automated checks measure response constraints, not learning outcomes.",
   "reference": {
     "sound": "e6+",
     "soundCp": 389,

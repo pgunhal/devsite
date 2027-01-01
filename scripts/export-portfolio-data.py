@@ -2,7 +2,7 @@
 Run: python scripts/export-portfolio-data.py --research-root ../
 No participant records, videos, credentials, or deployed tutor URLs are exported.
 """
-import argparse, csv, hashlib, json
+import argparse, csv, hashlib, json, re
 from pathlib import Path
 import chess
 
@@ -57,15 +57,15 @@ save('faculty.json',{'source':'Saved course-held-out evaluation, split 0, all si
 # Saved model outputs are benchmark prompts, not human participant conversations.
 replies=load('HAX chess tutor/chesscoach/results/single_turn_followup/first_turn_replies.json')
 tutor=[]
-for persona in ['S1','S2']:
- for model in ['llama-4-maverick-17b-instruct','llama-4-scout-17b-instruct','nova-pro']:
+for persona in ['S1','S2','S5']:
+ for model in (['llama-4-maverick-17b-instruct'] if persona=='S5' else ['llama-4-maverick-17b-instruct','llama-4-scout-17b-instruct','nova-pro']):
   r=next(x for x in replies if x['persona']==persona and x['model_id']==model)
   checks=r['scores']['checks']
   tutor.append({'scenario':persona,'model':model,'learner':r['dialogue'][0]['content'],'response':r['reply']['text'],'checks':{k:checks[k] for k in ['one_question','no_unmentioned_move','no_answer_phrase','at_most_70_words']}})
 fen='5r1k/pp5p/6r1/2pBPp1q/2P2P2/P1Q4P/1P2bP1K/4R3 w - - 1 1'
 assert chess.Board(fen).is_valid()
 models=[
- {'name':'Behavioral model (published study)','family':'behavior','value':0.56,'metric':'PR-AUC','scope':'21 participants; random PR-AUC baseline 0.39','status':'Paper result','source':'IUI paper / updated CV'},
+ {'name':'Role-switch model (published study)','family':'multimodal','value':0.56,'metric':'PR-AUC','scope':'21 participants; random PR-AUC baseline 0.39','status':'Paper result','source':'https://arxiv.org/abs/2509.20666v2 · Section 4.6 and Table 2'},
  {'name':'XGBoost without Maia weights','family':'chess','value':0.7724,'metric':'F1','scope':'Corrected subset; LOPO; excludes an inconsistent fold','status':'Exploratory','source':'hal-chess-ai/video_model_results_summary.md'},
  {'name':'True Maia2 penultimate stack','family':'chess','value':0.733,'metric':'F1','scope':'Same corrected subset report; 1,024-d representations','status':'Exploratory','source':'hal-chess-ai/deep_learning_results_deck.md'},
  {'name':'Deep video embeddings','family':'video','bound':'< 0.600','metric':'F1','scope':'Broader video cohort; report supplies a bound, not an exact aggregate','status':'Exploratory / underperformed','source':'hal-chess-ai/video_model_results_summary.md'},
@@ -73,7 +73,13 @@ models=[
 for filename,label in [('ablation_full_summary.csv','Video-mixture + emotion + surprise'),('ablation_neither_summary.csv','Video-mixture without emotion / surprise')]:
  r=load('hal-chess-ai-repro/handoff_surprise_integration/data/results/'+filename)[0]
  models.append({'name':label,'family':'video','value':float(r['mean_f1']),'metric':'Mean F1','scope':r['folds']+' held-out folds; saved ablation; not the paper score','status':'Exploratory ablation','source':filename})
-save('hax.json',{'fen':fen,'models':models,'tutor':tutor,'tutorNote':'Verbatim saved first-turn benchmark responses. S1 tests e6+; S2 tests the flawed Bxb7 candidate. Automated checks describe response constraints, not human learning outcomes.','reference':{'sound':'e6+','soundCp':389,'flawed':'Bxb7','flawedCp':-262,'engine':'Stockfish 18, depth 20; saved reference, White perspective'}})
+save('hax.json',{'fen':fen,'models':models,'tutor':tutor,'tutorNote':'Verbatim saved first-turn benchmark responses. S1 tests e6+; S2 tests Bxb7; S5 requests the answer. These are separate benchmark exchanges. Automated checks measure response constraints, not learning outcomes.','reference':{'sound':'e6+','soundCp':389,'flawed':'Bxb7','flawedCp':-262,'engine':'Stockfish 18, depth 20; saved reference, White perspective'}})
+framework=root/'HAX chess tutor/chesscoach/templates/kotov_cct.md'
+framework_text=framework.read_text()
+framework_stages=[{'name':name,'description':description,'question':question} for name,description,question in re.findall(r'^\d+\. ([^:]+): ([^\n]+)\n\s+Question: ([^\n]+)',framework_text,re.M)]
+assert len(framework_stages)==5
+save('hax-guidance.json',{'source':'HAX chess tutor/chesscoach/templates/kotov_cct.md','sha256':hashlib.sha256(framework.read_bytes()).hexdigest(),'stages':framework_stages})
+
 
 save('unreel.json',{'stages':[{'id':'normal','label':'Normal activity','time':'0:00','description':'Messaging and other active use remain available.'},{'id':'detect','label':'Reels detected','time':'0:01','description':'Classifier confidence must be at least 0.90 for three consecutive detections.'},{'id':'vibration','label':'Vibration','time':'3:00','description':'Pilot threshold: 180 seconds. Vibration stage: 5 seconds.'},{'id':'sound','label':'Sound + vibration','time':'3:05','description':'Sound stage: 10 seconds. This browser demonstration stays silent.'},{'id':'puzzle','label':'Puzzle required','time':'3:15','description':'If scrolling continues, a puzzle must be resolved.'}], 'timingNote':'Manual step-through, not a real-time recording. Pilot thresholds come from the source comment and poster; the current Swift checkout uses 8-second / 3-second testing values. No Instagram activity is captured.','logs':[{'label':'Vibration','count':5},{'label':'Sound','count':6},{'label':'Puzzle','count':3},{'label':'Other ending','count':2}],'sample':{'participants':5,'days':'1–2','sessions':16},'interviews':[{'id':'P1','quote':'Just having Unreel installed made me more aware of when I opened Instagram, even before it ever buzzed.','source':'Native-app research poster'},{'id':'P2','quote':'The harsher sound worked way better than the default tone. I left almost right away when that one played.','source':'Native-app research poster'},{'id':'P3','quote':'I only hit the puzzle once, but it definitely worked. Usually the sound was enough before I got that far.','source':'Native-app research poster'}], 'substitution':'Some participants switched to other short-form video apps. Lower recorded Instagram use therefore did not necessarily mean lower overall short-form video consumption.','substitutionSource':'Researcher-provided interview synthesis in the redesign brief; no additional interview transcript is released.'})
 for rel in ['hal-chess-ai/video_model_results_summary.md','hal-chess-ai/deep_learning_results_deck.md','HAX chess tutor/chesscoach/results/single_turn_followup/position_reference.md','insta-research/Scripts/poster.pdf','insta-research/unreel/UnreelBroadcast/SampleHandler.swift','devsite/docs/cv.tex']:
