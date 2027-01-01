@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
+import pilot from '../../data/portfolio/unreel.json';
 const base=process.env.NEXT_PUBLIC_BASE_PATH||'';
 const reels=[{scene:'coast',caption:'A moment by the water.'},{scene:'hills',caption:'Taking the scenic route.'},{scene:'studio',caption:'A study in shapes.'},{scene:'night',caption:'One more view.'}];
 const cues=['Scroll to the next reel.','Unreel is vibrating. Keep scrolling or leave Reels.','Unreel adds sound. Keep scrolling or leave Reels.','Unreel interrupts with a puzzle.'];
@@ -29,7 +30,11 @@ export default function UnreelArtifact({active=true}){
  function scroll(){const node=feed.current;if(!node||puzzle||view!=='reels')return;const next=Math.min(3,Math.max(0,Math.round(node.scrollTop/node.clientHeight)));setIndex(previous=>Math.max(previous,next));}
  function solve(event){event.preventDefault();if(!/^-?\d+$/.test(answer.trim()))setResult('Enter a number.');else if(Number(answer)===75){setResult('');setView('finished');}else{setAnswer('');setResult('Wrong. Slow down and try again.');}}
  return <>
- <p>I built Unreel to detect Instagram Reels and interrupt extended scrolling while keeping messaging usable.</p>
+ <header className="unreel-case-header"><h2>Unreel</h2><p className="caption">Interrupting Instagram Reels without blocking Instagram. iOS · 2026.</p></header>
+ <div className="unreel-case-section"><h3>Abstract</h3><p>Unreel detects continuous Instagram Reels scrolling on iOS and responds with escalating cues: vibration, sound, then a math puzzle. An on-device classifier identifies Reels so that messaging and other activities remain usable. In a small pilot, most logged sessions ended before the puzzle. Some participants moved to other short-video apps, so the study cannot establish a reduction in overall viewing.</p></div>
+ <div className="unreel-case-section"><h3>Research question</h3><p><em>Can a gradually escalating cue help people stop scrolling, while leaving the rest of the app usable?</em></p></div>
+ <div className="unreel-case-section"><h3>My role</h3><p>I built the detection system and iOS app, designed the interventions, and ran the pilot.</p></div>
+ <div className="unreel-case-section"><h3>Demo</h3>
  <figure className="reels-demo">
   <div className={`reels-phone intervention-${index}${vibrating?' is-vibrating':''}`}>
    <div className="reels-status"><span>9:41</span><span>••• ▰</span></div>
@@ -48,10 +53,14 @@ export default function UnreelArtifact({active=true}){
    <div className="reels-homebar"/>
   </div>
   <div className="reels-demo-controls"><p role="status" aria-live="polite">{view==='reels'?cues[index]:view==='home'?'Start on the feed, or open Messages. Tap Reels to try Unreel.':view==='messages'?'Messaging stays available. Tap Reels to try Unreel.':'Puzzle resolved. The intervention has ended.'}</p>{view==='reels'&&!puzzle&&<button type="button" onClick={advance}>Next reel ↓</button>}<p className="caption">Tap Reels at the bottom of the phone, then swipe up, scroll, or use Next reel. The phone shakes at the vibration stage; sound is optional via the speaker button.</p></div>
-  <figcaption>Illustrative Reels feed with compressed time: the pilot’s 3:00 → 3:05 → 3:15 sequence advances as you scroll. The puzzle comes from the native app. Haptics work where supported.</figcaption>
+  <figcaption>In the pilot, vibration began after 3 minutes, sound joined 5 seconds later, and the puzzle followed 10 seconds after that. This illustrative feed compresses time: each new reel advances a stage. The puzzle comes from the native app.</figcaption>
  </figure>
  <noscript><p>The interactive feed requires JavaScript. The original app screens and poster are available below.</p></noscript>
- <p>I ran a five-person feasibility pilot over 1–2 days per participant, comparing logs with interviews. Eleven of 16 logged sessions ended at vibration or sound. Some participants moved to short videos in other apps, so an ended Instagram session did not necessarily mean less overall viewing.</p>
+ </div>
+ <div className="unreel-case-section"><h3>Results</h3><p>{pilot.sample.participants} participants used Unreel for {pilot.sample.days} days each. I compared session logs with interviews. Eleven of {pilot.sample.sessions} logged sessions ended during vibration or sound, before reaching the puzzle.</p>
+ <table className="unreel-results"><caption>Where the {pilot.sample.sessions} logged sessions ended</caption><thead><tr><th scope="col">Stage</th><th scope="col">Sessions</th></tr></thead><tbody>{pilot.logs.map(row=><tr key={row.label}><th scope="row">{row.label==='Other ending'?'Other':row.label}</th><td>{row.count}</td></tr>)}</tbody></table>
+ <blockquote className="unreel-quote"><p>{pilot.interviews[0].quote}</p><cite>— {pilot.interviews[0].id}, pilot participant</cite></blockquote></div>
+ <div className="unreel-case-section"><h3>Limitations</h3><p>This was a short feasibility pilot with five participants and no comparison condition. The session endings do not establish which cue worked best or whether overall screen time fell. Some participants reported moving to other short-video apps, so stopping a recorded Instagram session did not necessarily mean stopping short-form viewing.</p><p>A larger, counterbalanced study could compare vibration alone with the full sequence and measure viewing across apps.</p></div>
  <details className="original-unreel"><summary>Original Unreel app screens</summary><a href={`${base}/portfolio/unreel-interface.png`}><img src={`${base}/portfolio/unreel-interface.png`} alt="Original Unreel home and intervention settings screens, showing example usage" width="1036" height="854"/></a></details>
  <p className="resource-links"><a href={`${base}/portfolio/unreel-poster.pdf`}>Poster</a><a href="https://github.com/pgunhal/unreel">Code · earlier prototype</a><a href={`${base}/portfolio/unreel-system.png`}>Native architecture</a></p>
  </>;
