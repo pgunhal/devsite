@@ -1,3 +1,13 @@
+# Current portfolio presentation (December 2026)
+
+The `/ucsc-portfolio/` page follows the user-supplied minimal HTML layout: a question-led introduction, Unreel, chess collaboration, transfer-course matching, and a CCSC writing sample. `ResearchConsole.jsx` renders the page with a small React state interaction; `console.css` scopes the white/light and dark system-color presentation to this route. The control dots are conceptual illustrations, not measured scores. The Unreel button advances four textual stages without audio, device capture, or timers.
+
+The articulation manuscript is being revised for ITiCSE 2027 following rejection from SIGCSE. Current CV results are pooled F1 0.872 over 628 courses from 116 colleges. The writing-sample figure (34.5%) refers specifically to course-outline coverage of the 26 topics in the Fall 2026 CS 32 syllabus. The original source data, papers, and exhibit components remain available in the repository. The homepage and CV are unchanged.
+
+The notes below document the preceding implementation and source audit; its console UI has been superseded by the user-supplied layout.
+
+---
+
 # UCSC research console — implementation and provenance
 
 ## Audit and implementation plan
